@@ -8,9 +8,9 @@
 [![Check](https://github.com/bishrulhaq/pluginmeadow/actions/workflows/check.yml/badge.svg)](https://github.com/bishrulhaq/pluginmeadow/actions/workflows/check.yml)
 [![PRs welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](CONTRIBUTING.md)
 
-A community list of good skills, plugins, MCP servers and UI kits for coding agents. **Pull requests are welcome.** Browse it at [bishrulhaq.com/pluginmeadow](https://bishrulhaq.com/pluginmeadow).
+A community list of good skills, plugins, MCP servers and UI kits for coding agents. **Pull requests are welcome.** Browse it at [pluginmeadow.com](https://pluginmeadow.com).
 
-[![Ready-made kits on the Pluginmeadow page, with two tools ticked](assets/screenshot.jpg)](https://bishrulhaq.com/pluginmeadow)
+[![Ready-made kits on the Pluginmeadow page, with two tools ticked](assets/screenshot.jpg)](https://pluginmeadow.com)
 
 ## Let your agent set it up
 
