@@ -1428,6 +1428,85 @@
       "added": "2026-12-16",
       "stars": 2511,
       "updated": "2026-12-11"
+    },
+    {
+      "slug": "career-ops",
+      "type": "skill",
+      "name": "career-ops",
+      "by": "career-ops-hq",
+      "license": "MIT",
+      "summary": "Helps you job hunt: finds openings, scores how well they fit, adjusts your CV and tracks applications. You press submit.",
+      "repo": "https://github.com/career-ops-hq/career-ops",
+      "install": "npx @santifer/career-ops init",
+      "topic": "Product and projects",
+      "added": "2026-12-16",
+      "stars": 88885,
+      "needs": [
+        "local"
+      ],
+      "updated": "2026-12-16"
+    },
+    {
+      "slug": "avoid-ai-writing",
+      "type": "skill",
+      "name": "Avoid AI Writing",
+      "by": "conorbronsdon",
+      "license": "MIT",
+      "summary": "Finds wording that sounds machine-written and rewrites it, or only points it out if you prefer.",
+      "repo": "https://github.com/conorbronsdon/avoid-ai-writing",
+      "install": "claude plugin marketplace add conorbronsdon/avoid-ai-writing\nclaude plugin install avoid-ai-writing@conorbronsdon-skills",
+      "topic": "Writing and research",
+      "agents": {
+        "other": "npx skills add conorbronsdon/avoid-ai-writing"
+      },
+      "added": "2026-12-16",
+      "stars": 6755,
+      "updated": "2026-12-16"
+    },
+    {
+      "slug": "vibesec",
+      "type": "skill",
+      "name": "VibeSec",
+      "by": "BehiSecc",
+      "license": "Apache-2.0",
+      "summary": "Teaches your agent to spot and avoid common security holes while it builds or reviews a web app.",
+      "repo": "https://github.com/BehiSecc/VibeSec-Skill",
+      "install": "npx skills add BehiSecc/VibeSec-Skill",
+      "topic": "Security",
+      "added": "2026-12-16",
+      "stars": 1459,
+      "updated": "2026-11-26"
+    },
+    {
+      "slug": "hashicorp-agent-skills",
+      "type": "skill",
+      "name": "HashiCorp agent skills",
+      "by": "hashicorp",
+      "license": "MPL-2.0",
+      "summary": "Official guides for Terraform and Packer, tools that set up servers and cloud services from code.",
+      "repo": "https://github.com/hashicorp/agent-skills",
+      "install": "claude plugin marketplace add hashicorp/agent-skills\nclaude plugin install terraform@hashicorp\nclaude plugin install packer@hashicorp",
+      "topic": "Coding",
+      "agents": {
+        "other": "npx skills add hashicorp/agent-skills"
+      },
+      "added": "2026-12-16",
+      "stars": 956,
+      "updated": "2026-11-04"
+    },
+    {
+      "slug": "qdrant-skills",
+      "type": "skill",
+      "name": "Qdrant skills",
+      "by": "qdrant",
+      "license": "Apache-2.0",
+      "summary": "Official advice for Qdrant, a database that searches by meaning: setup, speed, scaling and upgrades.",
+      "repo": "https://github.com/qdrant/skills",
+      "install": "npx skills add qdrant/skills",
+      "topic": "Data",
+      "added": "2026-12-16",
+      "stars": 273,
+      "updated": "2026-12-16"
     }
   ]
 }

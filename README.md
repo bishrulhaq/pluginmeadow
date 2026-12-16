@@ -64,6 +64,11 @@ Small sets that work well together.
 | [Interface Skills](https://github.com/jakubkrehel/skills) by jakubkrehel | Skills that help your agent get interface details right, such as type, colour and motion. | Design | MIT |
 | [Stitch Skills](https://github.com/google-labs-code/stitch-skills) by google-labs-code | Skills for designing with Google Stitch and turning the screens into code. Needs the Stitch MCP server. | Design | Apache-2.0 |
 | [Archify](https://github.com/tt-a1i/archify) by tt-a1i | Turns an idea, plan or codebase into an interactive diagram or a one-page answer. | Design | Apache-2.0 |
+| [career-ops](https://github.com/career-ops-hq/career-ops) by career-ops-hq | Helps you job hunt: finds openings, scores how well they fit, adjusts your CV and tracks applications. You press submit. | Product and projects | MIT |
+| [Avoid AI Writing](https://github.com/conorbronsdon/avoid-ai-writing) by conorbronsdon | Finds wording that sounds machine-written and rewrites it, or only points it out if you prefer. | Writing and research | MIT |
+| [VibeSec](https://github.com/BehiSecc/VibeSec-Skill) by BehiSecc | Teaches your agent to spot and avoid common security holes while it builds or reviews a web app. | Security | Apache-2.0 |
+| [HashiCorp agent skills](https://github.com/hashicorp/agent-skills) by hashicorp | Official guides for Terraform and Packer, tools that set up servers and cloud services from code. | Coding | MPL-2.0 |
+| [Qdrant skills](https://github.com/qdrant/skills) by qdrant | Official advice for Qdrant, a database that searches by meaning: setup, speed, scaling and upgrades. | Data | Apache-2.0 |
 
 ### Plugins
 
