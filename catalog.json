@@ -32,10 +32,11 @@
     {
       "slug": "mobile-app",
       "name": "Build a mobile app",
-      "summary": "From a Figma design to an Expo app with a database.",
+      "summary": "From a Figma design to an Expo app with a database, tested on a phone or simulator.",
       "tools": [
         "figma",
         "expo-skills",
+        "mobile-mcp",
         "supabase-skills",
         "context7"
       ]
@@ -71,6 +72,37 @@
         "anthropic-skills",
         "humanizer",
         "obsidian-skills"
+      ]
+    },
+    {
+      "slug": "backend",
+      "name": "Run a backend",
+      "summary": "A database, payments and error reports your agent can work with.",
+      "tools": [
+        "supabase-mcp",
+        "stripe",
+        "sentry",
+        "context7"
+      ]
+    },
+    {
+      "slug": "big-codebase",
+      "name": "Work in a big codebase",
+      "summary": "Find code by symbol and structure, and keep the plan between chats.",
+      "tools": [
+        "serena",
+        "codebase-memory",
+        "planning-with-files"
+      ]
+    },
+    {
+      "slug": "long-sessions",
+      "name": "Make long sessions last",
+      "summary": "Shorter replies, less tool output and a view of how full the context is.",
+      "tools": [
+        "caveman",
+        "context-mode",
+        "claude-hud"
       ]
     }
   ],
