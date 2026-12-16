@@ -9,7 +9,7 @@ SHARED = {"anthropics/claude-plugins-official"}
 with open("catalog.json", encoding="utf-8") as f:
     catalog = json.load(f)
 
-headers = {"User-Agent": "workbench"}
+headers = {"User-Agent": "toolmeadow"}
 if os.environ.get("GITHUB_TOKEN"):
     headers["Authorization"] = "Bearer " + os.environ["GITHUB_TOKEN"]
 

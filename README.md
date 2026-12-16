@@ -1,16 +1,21 @@
-# Workbench
+<h1 align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.webp">
+    <img src="assets/banner.webp" alt="Toolmeadow: good tools for coding agents, picked by people" width="100%">
+  </picture>
+</h1>
 
-[![Check](https://github.com/bishrulhaq/workbench/actions/workflows/check.yml/badge.svg)](https://github.com/bishrulhaq/workbench/actions/workflows/check.yml)
+[![Check](https://github.com/bishrulhaq/toolmeadow/actions/workflows/check.yml/badge.svg)](https://github.com/bishrulhaq/toolmeadow/actions/workflows/check.yml)
 [![PRs welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](CONTRIBUTING.md)
 
-A community list of good skills, plugins, MCP servers and UI kits for coding agents. **Pull requests are welcome.** Browse it at [bishrulhaq.com/workbench](https://bishrulhaq.com/workbench).
+A community list of good skills, plugins, MCP servers and UI kits for coding agents. **Pull requests are welcome.** Browse it at [bishrulhaq.com/toolmeadow](https://bishrulhaq.com/toolmeadow).
 
 ## Let your agent set it up
 
 Paste this into Claude Code or another agent:
 
 ```
-Read https://raw.githubusercontent.com/bishrulhaq/workbench/main/AGENT.md and help me choose and set up tools.
+Read https://raw.githubusercontent.com/bishrulhaq/toolmeadow/main/AGENT.md and help me choose and set up tools.
 ```
 
 ## The list
@@ -62,7 +67,7 @@ Read https://raw.githubusercontent.com/bishrulhaq/workbench/main/AGENT.md and he
 
 ## Contribute
 
-Add your project, or one you use and rate. See [CONTRIBUTING.md](CONTRIBUTING.md). Not comfortable with a pull request? [Open a suggestion](https://github.com/bishrulhaq/workbench/issues/new/choose).
+Add your project, or one you use and rate. See [CONTRIBUTING.md](CONTRIBUTING.md). Not comfortable with a pull request? [Open a suggestion](https://github.com/bishrulhaq/toolmeadow/issues/new/choose).
 
 ## Licence
 
