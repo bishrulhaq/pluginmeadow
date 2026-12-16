@@ -36,7 +36,7 @@ Thank you for adding to the list.
 
 People's agents run these, so they are read closely.
 
-- Copy the command from the project's own README.
+- Copy the command from the project's own README or official docs.
 - One command per line, separated with `\n`. Only `claude plugin`, `claude mcp add`, `npx` and `npm install` are accepted.
 - No pipes, chaining, redirects, `curl | sh`, tokens or keys.
 

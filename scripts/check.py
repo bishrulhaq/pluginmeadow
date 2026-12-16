@@ -17,7 +17,7 @@ with open("catalog.json", encoding="utf-8") as f:
 with open("README.md", encoding="utf-8") as f:
     readme = f.read()
 
-errors, slugs, repos = [], set(), {}
+errors, slugs, installs = [], set(), {}
 for number, item in enumerate(catalog["items"], 1):
     label = item.get("slug") or f"item {number}"
     missing = [k for k in REQUIRED if not isinstance(item.get(k), str) or not item[k].strip()]
@@ -35,6 +35,9 @@ for number, item in enumerate(catalog["items"], 1):
         errors.append(f"{label}: repo must be https://github.com/owner/name")
     if len(item["summary"]) > 160 or any(c in item["summary"] + item["name"] for c in "|<>\n"):
         errors.append(f"{label}: keep the name and summary plain, summary up to 160 characters")
+    if item["install"] in installs:
+        errors.append(f"{label}: same install command as {installs[item['install']]}")
+    installs[item["install"]] = label
     # People's agents run these lines, so only known installers and no shell tricks.
     for line in item["install"].split("\n"):
         if not line.startswith(COMMANDS) or re.search(r"[;&|`$<>\\]", line):

@@ -17,7 +17,7 @@
       "repo": "https://github.com/obra/superpowers",
       "install": "claude plugin marketplace add anthropics/claude-plugins-official\nclaude plugin install superpowers@claude-plugins-official",
       "topic": "Coding",
-      "stars": 338777
+      "stars": 338871
     },
     {
       "slug": "anthropic-skills",
@@ -29,31 +29,31 @@
       "repo": "https://github.com/anthropics/skills",
       "install": "claude plugin marketplace add anthropics/skills\nclaude plugin install document-skills@anthropic-agent-skills",
       "topic": "Writing and research",
-      "stars": 208538
+      "stars": 208569
     },
     {
       "slug": "vercel-skills",
       "type": "skill",
       "name": "Vercel Agent Skills",
       "by": "vercel-labs",
-      "license": "See repo",
+      "license": "MIT",
       "summary": "Vercel's collection of skills for web and React work.",
       "repo": "https://github.com/vercel-labs/agent-skills",
       "install": "npx skills add vercel-labs/agent-skills",
       "topic": "Coding",
-      "stars": 35985
+      "stars": 35989
     },
     {
       "slug": "remotion",
       "type": "skill",
       "name": "Remotion Skills",
       "by": "remotion-dev",
-      "license": "See repo",
+      "license": "Not stated",
       "summary": "Teaches your agent to make videos in React with Remotion.",
       "repo": "https://github.com/remotion-dev/skills",
       "install": "npx skills add remotion-dev/skills",
       "topic": "Video and 3D",
-      "stars": 9498
+      "stars": 9516
     },
     {
       "slug": "humanizer",
@@ -65,7 +65,7 @@
       "repo": "https://github.com/blader/humanizer",
       "install": "npx skills add blader/humanizer",
       "topic": "Writing and research",
-      "stars": 81218
+      "stars": 81268
     },
     {
       "slug": "frontend-design",
@@ -101,7 +101,7 @@
       "repo": "https://github.com/JuliusBrussee/caveman",
       "install": "claude plugin marketplace add JuliusBrussee/caveman\nclaude plugin install caveman@caveman",
       "topic": "Workflow",
-      "stars": 126961
+      "stars": 126988
     },
     {
       "slug": "playwright",
@@ -113,7 +113,7 @@
       "repo": "https://github.com/microsoft/playwright-mcp",
       "install": "claude mcp add playwright npx @playwright/mcp@latest",
       "topic": "Browser",
-      "stars": 41111
+      "stars": 41115
     },
     {
       "slug": "chrome-devtools",
@@ -125,7 +125,7 @@
       "repo": "https://github.com/ChromeDevTools/chrome-devtools-mcp",
       "install": "claude plugin marketplace add ChromeDevTools/chrome-devtools-mcp\nclaude plugin install chrome-devtools-mcp@chrome-devtools-plugins",
       "topic": "Browser",
-      "stars": 63766
+      "stars": 63772
     },
     {
       "slug": "context7",
@@ -137,7 +137,7 @@
       "repo": "https://github.com/upstash/context7",
       "install": "npx ctx7 setup",
       "topic": "Coding",
-      "stars": 66480
+      "stars": 66487
     },
     {
       "slug": "desktop-commander",
@@ -149,7 +149,7 @@
       "repo": "https://github.com/wonderwhy-er/DesktopCommanderMCP",
       "install": "claude mcp add --scope user desktop-commander -- npx -y @wonderwhy-er/desktop-commander@latest",
       "topic": "Workflow",
-      "stars": 10619
+      "stars": 10621
     },
     {
       "slug": "blender",
@@ -161,7 +161,7 @@
       "repo": "https://github.com/ahujasid/mcp-for-blender",
       "install": "claude mcp add blender uvx mcp-for-blender",
       "topic": "Video and 3D",
-      "stars": 39339
+      "stars": 39374
     },
     {
       "slug": "shadcn",
@@ -173,7 +173,7 @@
       "repo": "https://github.com/shadcn-ui/ui",
       "install": "npx shadcn@latest init",
       "topic": "Design",
-      "stars": 130723
+      "stars": 130740
     },
     {
       "slug": "magicui",
@@ -185,7 +185,7 @@
       "repo": "https://github.com/magicuidesign/magicui",
       "install": "npx shadcn@latest add @magicui/marquee",
       "topic": "Design",
-      "stars": 24238
+      "stars": 24246
     },
     {
       "slug": "react-bits",
@@ -197,7 +197,7 @@
       "repo": "https://github.com/DavidHDev/react-bits",
       "install": "npx shadcn@latest add @react-bits/SplitText-TS-TW",
       "topic": "Design",
-      "stars": 54340
+      "stars": 54346
     },
     {
       "slug": "daisyui",
@@ -221,7 +221,7 @@
       "repo": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
       "install": "claude plugin marketplace add nextlevelbuilder/ui-ux-pro-max-skill\nclaude plugin install ui-ux-pro-max@ui-ux-pro-max-skill",
       "topic": "Design",
-      "stars": 164261
+      "stars": 164321
     },
     {
       "slug": "taste-skill",
@@ -233,7 +233,7 @@
       "repo": "https://github.com/Leonxlnx/taste-skill",
       "install": "npx skills add https://github.com/Leonxlnx/taste-skill --skill \"design-taste-frontend\"",
       "topic": "Design",
-      "stars": 129764
+      "stars": 129805
     },
     {
       "slug": "last30days",
@@ -245,7 +245,7 @@
       "repo": "https://github.com/mvanhorn/last30days-skill",
       "install": "npx skills add mvanhorn/last30days-skill -g",
       "topic": "Writing and research",
-      "stars": 84880
+      "stars": 84910
     },
     {
       "slug": "hyperframes",
@@ -257,7 +257,7 @@
       "repo": "https://github.com/heygen-com/hyperframes",
       "install": "npx skills add heygen-com/hyperframes",
       "topic": "Video and 3D",
-      "stars": 107409
+      "stars": 107679
     },
     {
       "slug": "wshobson-agents",
@@ -269,7 +269,7 @@
       "repo": "https://github.com/wshobson/agents",
       "install": "claude plugin marketplace add wshobson/agents\nclaude plugin install python-development@claude-code-workflows",
       "topic": "Coding",
-      "stars": 43765
+      "stars": 43783
     },
     {
       "slug": "agent-browser",
@@ -281,7 +281,235 @@
       "repo": "https://github.com/vercel-labs/agent-browser",
       "install": "npm install -g agent-browser\nagent-browser install",
       "topic": "Browser",
-      "stars": 56363
+      "stars": 56369
+    },
+    {
+      "slug": "addy-agent-skills",
+      "type": "skill",
+      "topic": "Coding",
+      "name": "Agent Skills by Addy Osmani",
+      "by": "addyosmani",
+      "license": "MIT",
+      "summary": "Skills for each step of building software: spec, plan, build, test, review and ship.",
+      "repo": "https://github.com/addyosmani/agent-skills",
+      "install": "npx skills add addyosmani/agent-skills",
+      "stars": 125157
+    },
+    {
+      "slug": "emil-design-skills",
+      "type": "skill",
+      "topic": "Design",
+      "name": "Skills by Emil Kowalski",
+      "by": "emilkowalski",
+      "license": "MIT",
+      "summary": "Helps your agent make better choices about animation and interface design.",
+      "repo": "https://github.com/emilkowalski/skills",
+      "install": "npx skills@latest add emilkowalski/skills",
+      "stars": 65851
+    },
+    {
+      "slug": "diagram-design",
+      "type": "skill",
+      "topic": "Design",
+      "name": "Diagram Design",
+      "by": "cathrynlavery",
+      "license": "MIT",
+      "summary": "Draws clean diagrams for articles and docs, such as flowcharts and timelines.",
+      "repo": "https://github.com/cathrynlavery/diagram-design",
+      "install": "npx skills add cathrynlavery/diagram-design",
+      "stars": 82412
+    },
+    {
+      "slug": "planning-with-files",
+      "type": "skill",
+      "topic": "Workflow",
+      "name": "Planning with Files",
+      "by": "OthmanAdi",
+      "license": "MIT",
+      "summary": "Keeps the plan in Markdown files, so work can continue after the chat is cleared.",
+      "repo": "https://github.com/OthmanAdi/planning-with-files",
+      "install": "npx skills add OthmanAdi/planning-with-files --skill planning-with-files -g",
+      "stars": 28611
+    },
+    {
+      "slug": "obsidian-skills",
+      "type": "skill",
+      "topic": "Writing and research",
+      "name": "Obsidian Skills",
+      "by": "obsidianmd",
+      "license": "MIT",
+      "summary": "Teaches your agent to work with Obsidian notes, Bases and Canvas files.",
+      "repo": "https://github.com/obsidianmd/obsidian-skills",
+      "install": "claude plugin marketplace add obsidianmd/obsidian-skills\nclaude plugin install obsidian@obsidian-skills",
+      "stars": 58995
+    },
+    {
+      "slug": "marketing-skills",
+      "type": "skill",
+      "topic": "Marketing",
+      "name": "Marketing Skills",
+      "by": "coreyhaines31",
+      "license": "MIT",
+      "summary": "Copywriting, SEO, analytics and growth skills for selling what you build.",
+      "repo": "https://github.com/coreyhaines31/marketingskills",
+      "install": "npx skills add coreyhaines31/marketingskills",
+      "stars": 66634
+    },
+    {
+      "slug": "supabase-skills",
+      "type": "skill",
+      "topic": "Coding",
+      "name": "Supabase Skills",
+      "by": "supabase",
+      "license": "MIT",
+      "summary": "Supabase's own skills for its products and for good Postgres habits.",
+      "repo": "https://github.com/supabase/agent-skills",
+      "install": "npx skills add supabase/agent-skills",
+      "stars": 3242
+    },
+    {
+      "slug": "expo-skills",
+      "type": "skill",
+      "topic": "Coding",
+      "name": "Expo Skills",
+      "by": "expo",
+      "license": "MIT",
+      "summary": "Official skills for building, shipping, upgrading and debugging Expo mobile apps.",
+      "repo": "https://github.com/expo/skills",
+      "install": "npx skills@latest add expo/skills --skill '*'",
+      "stars": 4412
+    },
+    {
+      "slug": "claude-hud",
+      "type": "plugin",
+      "topic": "Workflow",
+      "name": "Claude HUD",
+      "by": "jarrodwatts",
+      "license": "MIT",
+      "summary": "Shows context use, active tools, running agents and to-dos below your input. Run /hud after installing.",
+      "repo": "https://github.com/jarrodwatts/claude-hud",
+      "install": "claude plugin marketplace add jarrodwatts/claude-hud\nclaude plugin install claude-hud@claude-hud",
+      "stars": 29399
+    },
+    {
+      "slug": "compound-engineering",
+      "type": "plugin",
+      "topic": "Coding",
+      "name": "Compound Engineering",
+      "by": "EveryInc",
+      "license": "MIT",
+      "summary": "Brainstorm, plan, build and review, then write down what was learned for next time.",
+      "repo": "https://github.com/EveryInc/compound-engineering-plugin",
+      "install": "claude plugin marketplace add EveryInc/compound-engineering-plugin\nclaude plugin install compound-engineering@compound-engineering-plugin",
+      "stars": 26465
+    },
+    {
+      "slug": "security-guidance",
+      "type": "plugin",
+      "topic": "Security",
+      "name": "Security Guidance",
+      "by": "anthropics",
+      "license": "Apache-2.0",
+      "summary": "Checks the code Claude writes for security problems and warns about risky edits.",
+      "repo": "https://github.com/anthropics/claude-plugins-official",
+      "install": "claude plugin marketplace add anthropics/claude-plugins-official\nclaude plugin install security-guidance@claude-plugins-official",
+      "stars": null
+    },
+    {
+      "slug": "trailofbits-skills",
+      "type": "plugin",
+      "topic": "Security",
+      "name": "Trail of Bits Skills",
+      "by": "trailofbits",
+      "license": "CC-BY-SA-4.0",
+      "summary": "Security review plugins from an audit firm. This installs the one that reviews code changes.",
+      "repo": "https://github.com/trailofbits/skills",
+      "install": "claude plugin marketplace add trailofbits/skills\nclaude plugin install differential-review@trailofbits",
+      "stars": 8962
+    },
+    {
+      "slug": "impeccable",
+      "type": "plugin",
+      "topic": "Design",
+      "name": "Impeccable",
+      "by": "pbakaus",
+      "license": "Apache-2.0",
+      "summary": "Commands to critique, polish and audit the interfaces your agent builds. Run it in your project folder.",
+      "repo": "https://github.com/pbakaus/impeccable",
+      "install": "npx impeccable install",
+      "stars": 127109
+    },
+    {
+      "slug": "notion",
+      "type": "mcp",
+      "topic": "Workflow",
+      "name": "Notion MCP",
+      "by": "makenotion",
+      "license": "MIT",
+      "summary": "Lets your agent search, read and edit your Notion pages. You sign in to Notion in the browser.",
+      "repo": "https://github.com/makenotion/notion-mcp-server",
+      "install": "claude mcp add --transport http notion https://mcp.notion.com/mcp",
+      "stars": 4749
+    },
+    {
+      "slug": "figma",
+      "type": "mcp",
+      "topic": "Design",
+      "name": "Figma MCP",
+      "by": "figma",
+      "license": "Figma Developer Terms",
+      "summary": "Gives your agent the layout and styles of a Figma design. You sign in to Figma in the browser.",
+      "repo": "https://github.com/figma/mcp-server-guide",
+      "install": "claude mcp add --transport http figma https://mcp.figma.com/mcp",
+      "stars": 2637
+    },
+    {
+      "slug": "heroui",
+      "type": "ui",
+      "topic": "Design",
+      "name": "HeroUI",
+      "by": "heroui-inc",
+      "license": "Apache-2.0",
+      "summary": "React components built on React Aria and Tailwind CSS, with keyboard and screen reader support.",
+      "repo": "https://github.com/heroui-inc/heroui",
+      "install": "npm install @heroui/styles @heroui/react",
+      "stars": 31442
+    },
+    {
+      "slug": "assistant-ui",
+      "type": "ui",
+      "topic": "Coding",
+      "name": "assistant-ui",
+      "by": "assistant-ui",
+      "license": "MIT",
+      "summary": "React components for adding an AI chat to your app.",
+      "repo": "https://github.com/assistant-ui/assistant-ui",
+      "install": "npx assistant-ui@latest init",
+      "stars": 13657
+    },
+    {
+      "slug": "ai-elements",
+      "type": "ui",
+      "topic": "Coding",
+      "name": "AI Elements",
+      "by": "vercel",
+      "license": "Apache-2.0",
+      "summary": "Vercel's chat and message components for AI apps, built on shadcn/ui.",
+      "repo": "https://github.com/vercel/ai-elements",
+      "install": "npx ai-elements@latest",
+      "stars": 2551
+    },
+    {
+      "slug": "coss-ui",
+      "type": "ui",
+      "topic": "Design",
+      "name": "coss ui",
+      "by": "cosscom",
+      "license": "MIT",
+      "summary": "The design system of Cal.com. Built on Base UI, and you copy the code into your project.",
+      "repo": "https://github.com/cosscom/ui",
+      "install": "npx shadcn@latest add @coss/ui",
+      "stars": 11348
     }
   ]
 }
