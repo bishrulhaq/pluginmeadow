@@ -53,6 +53,14 @@ Small sets that work well together.
 | [Marketing Skills](https://github.com/coreyhaines31/marketingskills) by coreyhaines31 | Copywriting, SEO, analytics and growth skills for selling what you build. | Marketing | MIT |
 | [Supabase Skills](https://github.com/supabase/agent-skills) by supabase | Supabase's own skills for its products and for good Postgres habits. | Coding | MIT |
 | [Expo Skills](https://github.com/expo/skills) by expo | Official skills for building, shipping, upgrading and debugging Expo mobile apps. | Coding | MIT |
+| [Matt Pocock Skills](https://github.com/mattpocock/skills) by mattpocock | Small engineering skills for planning, testing, debugging and design that you can pick one at a time. | Coding | MIT |
+| [Skills CLI](https://github.com/vercel-labs/skills) by vercel-labs | The npx skills tool, with a skill that helps your agent find and install other skills. | Workflow | MIT |
+| [Google Skills](https://github.com/google/skills) by google | Google's own skills for its products and technologies, including Google Cloud. | Coding | Apache-2.0 |
+| [Android Skills](https://github.com/android/skills) by android | Google's skills for Android development, following its current guidance. | Coding | Apache-2.0 |
+| [Scientific Agent Skills](https://github.com/K-Dense-AI/scientific-agent-skills) by K-Dense-AI | A large library of skills for research work, from biology and chemistry to data analysis. | Writing and research | MIT |
+| [Interface Skills](https://github.com/jakubkrehel/skills) by jakubkrehel | Skills that help your agent get interface details right, such as type, colour and motion. | Design | MIT |
+| [Stitch Skills](https://github.com/google-labs-code/stitch-skills) by google-labs-code | Skills for designing with Google Stitch and turning the screens into code. Needs the Stitch MCP server. | Design | Apache-2.0 |
+| [Archify](https://github.com/tt-a1i/archify) by tt-a1i | Turns an idea, plan or codebase into an interactive diagram or a one-page answer. | Design | Apache-2.0 |
 
 ### Plugins
 
@@ -67,6 +75,14 @@ Small sets that work well together.
 | [Security Guidance](https://github.com/anthropics/claude-plugins-official) by anthropics | Checks the code Claude writes for security problems and warns about risky edits. | Security | Apache-2.0 |
 | [Trail of Bits Skills](https://github.com/trailofbits/skills) by trailofbits | Security review plugins from an audit firm. This installs the one that reviews code changes. | Security | CC-BY-SA-4.0 |
 | [Impeccable](https://github.com/pbakaus/impeccable) by pbakaus | Commands to critique, polish and audit the interfaces your agent builds. Run it in your project folder. | Design | Apache-2.0 |
+| [Skill Creator](https://github.com/anthropics/claude-plugins-official) by anthropics | Helps you write new skills, improve them and test how well they work. | Workflow | Apache-2.0 |
+| [Feature Dev](https://github.com/anthropics/claude-plugins-official) by anthropics | A step-by-step way to build a feature: read the code, design it, build it and review it. | Coding | Apache-2.0 |
+| [Ponytail](https://github.com/DietrichGebert/ponytail) by DietrichGebert | Pushes your agent to write the least code that does the job. | Coding | MIT |
+| [I Have ADHD](https://github.com/ayghri/i-have-adhd) by ayghri | Makes your agent put the answer first and keep replies easy to scan. | Workflow | MIT |
+| [Claude-Mem](https://github.com/thedotmack/claude-mem) by thedotmack | Saves what your agent did and brings the useful parts back in later sessions. | Workflow | Apache-2.0 |
+| [Context Mode](https://github.com/mksglu/context-mode) by mksglu | Keeps large tool output out of the context window, so long sessions last longer. | Workflow | Elastic-2.0 |
+| [Codex for Claude Code](https://github.com/openai/codex-plugin-cc) by openai | OpenAI's plugin to get a Codex review or hand it a task from Claude Code. Needs a Codex account. | Coding | Apache-2.0 |
+| [PM Skills](https://github.com/phuryn/pm-skills) by phuryn | Product management skills. This installs the one for discovery; the repo has more. | Writing and research | MIT |
 
 ### MCP and tools
 
@@ -80,6 +96,19 @@ Small sets that work well together.
 | [Agent Browser](https://github.com/vercel-labs/agent-browser) by vercel-labs | A browser your agent controls from the command line. | Browser | Apache-2.0 |
 | [Notion MCP](https://github.com/makenotion/notion-mcp-server) by makenotion | Lets your agent search, read and edit your Notion pages. You sign in to Notion in the browser. | Workflow | MIT |
 | [Figma MCP](https://github.com/figma/mcp-server-guide) by figma | Gives your agent the layout and styles of a Figma design. You sign in to Figma in the browser. | Design | Figma Developer Terms |
+| [GitHub MCP Server](https://github.com/github/github-mcp-server) by github | GitHub's official server for repositories, issues and pull requests. Needs a GitHub token. | Coding | MIT |
+| [Serena](https://github.com/oraios/serena) by oraios | Lets your agent find and edit code by symbol, like an IDE does. | Coding | MIT and GPL-3.0 |
+| [Supabase MCP](https://github.com/supabase/mcp) by supabase | Connects your agent to your Supabase projects. It can change data, so use a test project. | Coding | Apache-2.0 |
+| [Sentry](https://github.com/getsentry/plugin-claude) by getsentry | Lets your agent read your Sentry errors and help fix them. | Coding | MIT |
+| [Stripe](https://github.com/stripe/ai) by stripe | Stripe's own tools and skills for adding payments. | Coding | MIT |
+| [Cloudflare MCP](https://github.com/cloudflare/mcp) by cloudflare | Cloudflare's server for working with its API. It can change your account. | Coding | Apache-2.0 |
+| [Atlassian MCP](https://github.com/atlassian/atlassian-mcp-server) by atlassian | Atlassian's official server for Jira and Confluence. | Workflow | Apache-2.0 |
+| [Firecrawl](https://github.com/firecrawl/firecrawl-mcp-server) by firecrawl | Searches, scrapes and crawls web pages. Needs a Firecrawl account for most uses. | Browser | MIT |
+| [Exa](https://github.com/exa-labs/exa-mcp-server) by exa-labs | Web search and page fetching made for agents, through Exa's service. | Writing and research | MIT |
+| [Mobile MCP](https://github.com/mobile-next/mobile-mcp) by mobile-next | Lets your agent drive iOS and Android apps on simulators, emulators and real devices. | Coding | Apache-2.0 |
+| [MobileBuild MCP](https://github.com/getsentry/MobileBuildMCP) by getsentry | Builds, runs and debugs iOS and macOS apps from your agent. Needs a Mac with Xcode. | Coding | MIT |
+| [n8n MCP](https://github.com/czlonkowski/n8n-mcp) by czlonkowski | Helps your agent build and check n8n workflows. It can edit live workflows if you connect them. | Workflow | MIT |
+| [Codebase Memory](https://github.com/DeusData/codebase-memory-mcp) by DeusData | Indexes your code into a local graph, so your agent can look things up without reading every file. | Coding | MIT |
 
 ### UI kits
 
@@ -93,6 +122,14 @@ Small sets that work well together.
 | [assistant-ui](https://github.com/assistant-ui/assistant-ui) by assistant-ui | React components for adding an AI chat to your app. | Coding | MIT |
 | [AI Elements](https://github.com/vercel/ai-elements) by vercel | Vercel's chat and message components for AI apps, built on shadcn/ui. | Coding | Apache-2.0 |
 | [coss ui](https://github.com/cosscom/ui) by cosscom | The design system of Cal.com. Built on Base UI, and you copy the code into your project. | Design | MIT |
+| [Mantine](https://github.com/mantinedev/mantine) by mantinedev | A full React component library with hooks, forms and charts. | Design | MIT |
+| [Chakra UI](https://github.com/chakra-ui/chakra-ui) by chakra-ui | Accessible React components for building web apps quickly. | Design | MIT |
+| [shadcn-vue](https://github.com/unovue/shadcn-vue) by unovue | The Vue version of shadcn/ui: you copy the components into your project. | Design | MIT |
+| [shadcn-svelte](https://github.com/huntabyte/shadcn-svelte) by huntabyte | The Svelte version of shadcn/ui: you copy the components into your project. | Design | MIT |
+| [React Native Reusables](https://github.com/founded-labs/react-native-reusables) by founded-labs | shadcn/ui style components for React Native and Expo apps. | Design | MIT |
+| [Cult UI](https://github.com/nolly-studio/cult-ui) by nolly-studio | Animated React components you add through the shadcn tool. | Design | MIT |
+| [Prompt Kit](https://github.com/ibelick/prompt-kit) by ibelick | Ready parts for AI chat screens, such as inputs, messages and streaming text. | Coding | MIT |
+| [ElevenLabs UI](https://github.com/elevenlabs/ui) by elevenlabs | Components for voice and audio apps, such as players, waveforms and voice buttons. | Coding | MIT |
 <!-- list:end -->
 
 ## Contribute
