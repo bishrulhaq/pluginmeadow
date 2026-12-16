@@ -1,0 +1,20 @@
+{
+  "slug": "mobilebuild-mcp",
+  "type": "mcp",
+  "topic": "Mobile",
+  "tags": [
+    "ios",
+    "macos",
+    "mobile"
+  ],
+  "name": "MobileBuild MCP",
+  "by": "getsentry",
+  "license": "MIT",
+  "summary": "Builds, runs and debugs iOS and macOS apps from your agent. Needs a Mac with Xcode.",
+  "repo": "https://github.com/getsentry/MobileBuildMCP",
+  "install": "npm install -g mobilebuildmcp@latest",
+  "needs": [
+    "local"
+  ],
+  "added": "2026-12-16"
+}

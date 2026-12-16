@@ -1,0 +1,20 @@
+{
+  "slug": "vercel-skills-cli",
+  "type": "skill",
+  "topic": "Workflow",
+  "tags": [
+    "cli",
+    "skills"
+  ],
+  "name": "Skills CLI",
+  "by": "vercel-labs",
+  "license": "MIT",
+  "summary": "The npx skills tool, with a skill that helps your agent find and install other skills.",
+  "repo": "https://github.com/vercel-labs/skills",
+  "install": "npx skills add vercel-labs/skills",
+  "needs": [
+    "local",
+    "network"
+  ],
+  "added": "2026-12-16"
+}

@@ -1,0 +1,18 @@
+{
+  "slug": "react-bits",
+  "type": "ui",
+  "topic": "Design",
+  "tags": [
+    "components",
+    "animation",
+    "react"
+  ],
+  "name": "React Bits",
+  "by": "DavidHDev",
+  "license": "MIT + Commons Clause",
+  "summary": "Animated text, backgrounds and interactive pieces for React.",
+  "repo": "https://github.com/DavidHDev/react-bits",
+  "install": "npx shadcn@latest add @react-bits/SplitText-TS-TW",
+  "needs": [],
+  "added": "2026-12-16"
+}

@@ -1,0 +1,25 @@
+{
+  "slug": "mobile-mcp",
+  "type": "mcp",
+  "topic": "Mobile",
+  "tags": [
+    "mobile",
+    "testing",
+    "automation"
+  ],
+  "name": "Mobile MCP",
+  "by": "mobile-next",
+  "license": "Apache-2.0",
+  "summary": "Lets your agent drive iOS and Android apps on simulators, emulators and real devices.",
+  "repo": "https://github.com/mobile-next/mobile-mcp",
+  "install": "claude mcp add mobile-mcp -- npx -y @mobilenext/mobile-mcp@latest",
+  "agents": {
+    "codex": "codex mcp add mobile-mcp npx @mobilenext/mobile-mcp@latest",
+    "cursor": "{\"mcpServers\": {\"mobile-mcp\": {\"command\": \"npx\", \"args\": [\"-y\", \"@mobilenext/mobile-mcp@latest\"]}}}"
+  },
+  "needs": [
+    "local"
+  ],
+  "try": "list available devices",
+  "added": "2026-12-16"
+}

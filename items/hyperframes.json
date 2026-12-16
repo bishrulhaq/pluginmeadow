@@ -1,0 +1,21 @@
+{
+  "slug": "hyperframes",
+  "type": "skill",
+  "topic": "Video and 3D",
+  "tags": [
+    "video",
+    "html",
+    "animation"
+  ],
+  "name": "HyperFrames",
+  "by": "heygen-com",
+  "license": "Apache-2.0",
+  "summary": "Your agent writes HTML and renders it to MP4 video.",
+  "repo": "https://github.com/heygen-com/hyperframes",
+  "install": "npx skills add heygen-com/hyperframes",
+  "needs": [
+    "local"
+  ],
+  "try": "Using /hyperframes, create a 10-second product intro with a fade-in title, a background video, and subtle background music.",
+  "added": "2026-12-16"
+}

@@ -1,0 +1,18 @@
+{
+  "slug": "daisyui",
+  "type": "ui",
+  "topic": "Design",
+  "tags": [
+    "components",
+    "tailwind",
+    "themes"
+  ],
+  "name": "daisyUI",
+  "by": "saadeghi",
+  "license": "MIT",
+  "summary": "Ready-made component classes and themes for Tailwind CSS.",
+  "repo": "https://github.com/saadeghi/daisyui",
+  "install": "npm i -D daisyui@latest",
+  "needs": [],
+  "added": "2026-12-16"
+}

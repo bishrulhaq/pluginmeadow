@@ -1,0 +1,22 @@
+{
+  "slug": "anthropic-skills",
+  "type": "skill",
+  "topic": "Writing and research",
+  "tags": [
+    "documents",
+    "pdf",
+    "slides",
+    "spreadsheets"
+  ],
+  "name": "Anthropic Skills",
+  "by": "anthropics",
+  "license": "Mixed, see repo",
+  "summary": "Anthropic's own skills, including Word, PDF, slides and spreadsheets.",
+  "repo": "https://github.com/anthropics/skills",
+  "install": "claude plugin marketplace add anthropics/skills\nclaude plugin install document-skills@anthropic-agent-skills",
+  "needs": [
+    "local"
+  ],
+  "try": "Use the PDF skill to extract the form fields from path/to/some-file.pdf",
+  "added": "2026-12-16"
+}

@@ -1,0 +1,18 @@
+{
+  "slug": "vibesec",
+  "type": "skill",
+  "topic": "Security",
+  "tags": [
+    "security",
+    "web"
+  ],
+  "name": "VibeSec",
+  "by": "BehiSecc",
+  "license": "Apache-2.0",
+  "summary": "Teaches your agent to spot and avoid common security holes while it builds or reviews a web app.",
+  "repo": "https://github.com/BehiSecc/VibeSec-Skill",
+  "install": "npx skills add BehiSecc/VibeSec-Skill",
+  "needs": [],
+  "try": "Add a webhook callback endpoint and profile avatar upload. Follow VibeSec rules.",
+  "added": "2026-12-16"
+}

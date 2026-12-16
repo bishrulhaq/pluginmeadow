@@ -1,0 +1,20 @@
+{
+  "slug": "trailofbits-skills",
+  "type": "plugin",
+  "topic": "Security",
+  "tags": [
+    "security",
+    "code-review"
+  ],
+  "name": "Trail of Bits Skills",
+  "by": "trailofbits",
+  "license": "CC-BY-SA-4.0",
+  "summary": "Security review plugins from an audit firm. This installs the one that reviews code changes.",
+  "repo": "https://github.com/trailofbits/skills",
+  "install": "claude plugin marketplace add trailofbits/skills\nclaude plugin install differential-review@trailofbits",
+  "agents": {
+    "codex": "codex plugin marketplace add trailofbits/skills\ncodex plugin add differential-review@trailofbits"
+  },
+  "needs": [],
+  "added": "2026-12-16"
+}

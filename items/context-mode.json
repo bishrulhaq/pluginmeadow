@@ -1,0 +1,28 @@
+{
+  "slug": "context-mode",
+  "type": "plugin",
+  "topic": "Workflow",
+  "tags": [
+    "context",
+    "tokens"
+  ],
+  "name": "Context Mode",
+  "by": "mksglu",
+  "license": "Elastic-2.0",
+  "summary": "Keeps large tool output out of the context window, so long sessions last longer.",
+  "repo": "https://github.com/mksglu/context-mode",
+  "install": "claude plugin marketplace add mksglu/context-mode\nclaude plugin install context-mode@context-mode",
+  "agents": {
+    "codex": "codex plugin marketplace add mksglu/context-mode\ncodex plugin add context-mode@context-mode"
+  },
+  "needs": [
+    "hooks",
+    "local"
+  ],
+  "next": {
+    "say": "Restart your agent, then check that every part passes.",
+    "run": "/ctx-doctor"
+  },
+  "try": "Call ctx_stats and show me the report.",
+  "added": "2026-12-16"
+}

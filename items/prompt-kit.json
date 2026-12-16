@@ -1,0 +1,17 @@
+{
+  "slug": "prompt-kit",
+  "type": "ui",
+  "topic": "AI chat and voice",
+  "tags": [
+    "components",
+    "chat"
+  ],
+  "name": "Prompt Kit",
+  "by": "ibelick",
+  "license": "MIT",
+  "summary": "Ready parts for AI chat screens, such as inputs, messages and streaming text.",
+  "repo": "https://github.com/ibelick/prompt-kit",
+  "install": "npx shadcn@latest add prompt-kit/prompt-input",
+  "needs": [],
+  "added": "2026-12-16"
+}

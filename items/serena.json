@@ -1,0 +1,20 @@
+{
+  "slug": "serena",
+  "type": "mcp",
+  "topic": "Docs and code search",
+  "tags": [
+    "code-search",
+    "refactoring"
+  ],
+  "name": "Serena",
+  "by": "oraios",
+  "license": "MIT and GPL-3.0",
+  "summary": "Lets your agent find and edit code by symbol, like an IDE does.",
+  "repo": "https://github.com/oraios/serena",
+  "install": "claude plugin marketplace add anthropics/claude-plugins-official\nclaude plugin install serena@claude-plugins-official",
+  "needs": [
+    "local"
+  ],
+  "try": "Activate the current dir as project using serena",
+  "added": "2026-12-16"
+}

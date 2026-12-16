@@ -1,0 +1,24 @@
+{
+  "slug": "superpowers",
+  "type": "skill",
+  "topic": "Coding",
+  "tags": [
+    "planning",
+    "testing",
+    "code-review"
+  ],
+  "name": "Superpowers",
+  "by": "obra",
+  "license": "MIT",
+  "summary": "A full working method for coding agents: plan first, write tests, then review.",
+  "repo": "https://github.com/obra/superpowers",
+  "install": "claude plugin marketplace add anthropics/claude-plugins-official\nclaude plugin install superpowers@claude-plugins-official",
+  "agents": {
+    "cursor": "/add-plugin superpowers"
+  },
+  "needs": [
+    "hooks"
+  ],
+  "try": "Let's make a react todo list",
+  "added": "2026-12-16"
+}

@@ -1,0 +1,18 @@
+{
+  "slug": "ai-elements",
+  "type": "ui",
+  "topic": "AI chat and voice",
+  "tags": [
+    "components",
+    "chat",
+    "react"
+  ],
+  "name": "AI Elements",
+  "by": "vercel",
+  "license": "Apache-2.0",
+  "summary": "Vercel's chat and message components for AI apps, built on shadcn/ui.",
+  "repo": "https://github.com/vercel/ai-elements",
+  "install": "npx ai-elements@latest",
+  "needs": [],
+  "added": "2026-12-16"
+}

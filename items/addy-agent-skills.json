@@ -1,0 +1,18 @@
+{
+  "slug": "addy-agent-skills",
+  "type": "skill",
+  "topic": "Coding",
+  "tags": [
+    "planning",
+    "testing",
+    "code-review"
+  ],
+  "name": "Agent Skills by Addy Osmani",
+  "by": "addyosmani",
+  "license": "MIT",
+  "summary": "Skills for each step of building software: spec, plan, build, test, review and ship.",
+  "repo": "https://github.com/addyosmani/agent-skills",
+  "install": "npx skills add addyosmani/agent-skills",
+  "needs": [],
+  "added": "2026-12-16"
+}

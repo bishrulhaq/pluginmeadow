@@ -1,0 +1,23 @@
+{
+  "slug": "hashicorp-agent-skills",
+  "type": "skill",
+  "topic": "Backend and cloud",
+  "tags": [
+    "terraform",
+    "devops",
+    "cloud"
+  ],
+  "name": "HashiCorp agent skills",
+  "by": "hashicorp",
+  "license": "MPL-2.0",
+  "summary": "Official guides for Terraform and Packer, tools that set up servers and cloud services from code.",
+  "repo": "https://github.com/hashicorp/agent-skills",
+  "install": "claude plugin marketplace add hashicorp/agent-skills\nclaude plugin install terraform@hashicorp\nclaude plugin install packer@hashicorp",
+  "agents": {
+    "other": "npx skills add hashicorp/agent-skills"
+  },
+  "needs": [
+    "local"
+  ],
+  "added": "2026-12-16"
+}

@@ -1,0 +1,17 @@
+{
+  "slug": "mantine",
+  "type": "ui",
+  "topic": "Design",
+  "tags": [
+    "components",
+    "react"
+  ],
+  "name": "Mantine",
+  "by": "mantinedev",
+  "license": "MIT",
+  "summary": "A full React component library with hooks, forms and charts.",
+  "repo": "https://github.com/mantinedev/mantine",
+  "install": "npm install @mantine/core @mantine/hooks",
+  "needs": [],
+  "added": "2026-12-16"
+}

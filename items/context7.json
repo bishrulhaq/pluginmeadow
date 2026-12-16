@@ -1,0 +1,22 @@
+{
+  "slug": "context7",
+  "type": "mcp",
+  "topic": "Docs and code search",
+  "tags": [
+    "docs",
+    "context"
+  ],
+  "name": "Context7",
+  "by": "upstash",
+  "license": "MIT",
+  "summary": "Pulls current library docs into the chat, so the code is not out of date.",
+  "repo": "https://github.com/upstash/context7",
+  "install": "npx ctx7 setup",
+  "needs": [
+    "key",
+    "local",
+    "network"
+  ],
+  "try": "Configure a Cloudflare Worker script to cache JSON API responses for five minutes. use context7",
+  "added": "2026-12-16"
+}

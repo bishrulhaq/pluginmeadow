@@ -1,0 +1,18 @@
+{
+  "slug": "qdrant-skills",
+  "type": "skill",
+  "topic": "Backend and cloud",
+  "tags": [
+    "database",
+    "vector-search"
+  ],
+  "name": "Qdrant skills",
+  "by": "qdrant",
+  "license": "Apache-2.0",
+  "summary": "Official advice for Qdrant, a database that searches by meaning: setup, speed, scaling and upgrades.",
+  "repo": "https://github.com/qdrant/skills",
+  "install": "npx skills add qdrant/skills",
+  "needs": [],
+  "try": "I have 50M vectors on a single node and search is slow, should I add more nodes?",
+  "added": "2026-12-16"
+}

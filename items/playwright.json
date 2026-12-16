@@ -1,0 +1,24 @@
+{
+  "slug": "playwright",
+  "type": "mcp",
+  "topic": "Browser",
+  "tags": [
+    "browser",
+    "testing",
+    "automation"
+  ],
+  "name": "Playwright MCP",
+  "by": "microsoft",
+  "license": "Apache-2.0",
+  "summary": "Lets your agent drive a real browser: click, type and check pages.",
+  "repo": "https://github.com/microsoft/playwright-mcp",
+  "install": "claude mcp add playwright npx @playwright/mcp@latest",
+  "agents": {
+    "codex": "codex mcp add playwright -- npx @playwright/mcp@latest",
+    "cursor": "{\"mcpServers\": {\"playwright\": {\"command\": \"npx\", \"args\": [\"@playwright/mcp@latest\"]}}}"
+  },
+  "needs": [
+    "local"
+  ],
+  "added": "2026-12-16"
+}

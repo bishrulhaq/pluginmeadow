@@ -1,0 +1,22 @@
+{
+  "slug": "expo-skills",
+  "type": "skill",
+  "topic": "Mobile",
+  "tags": [
+    "mobile",
+    "react-native",
+    "expo"
+  ],
+  "name": "Expo Skills",
+  "by": "expo",
+  "license": "MIT",
+  "summary": "Official skills for building, shipping, upgrading and debugging Expo mobile apps.",
+  "repo": "https://github.com/expo/skills",
+  "install": "npx skills@latest add expo/skills --skill '*'",
+  "needs": [
+    "key",
+    "local"
+  ],
+  "try": "Build a native-feeling Expo Router screen with tabs, modals, and animations.",
+  "added": "2026-12-16"
+}

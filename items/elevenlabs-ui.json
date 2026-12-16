@@ -1,0 +1,18 @@
+{
+  "slug": "elevenlabs-ui",
+  "type": "ui",
+  "topic": "AI chat and voice",
+  "tags": [
+    "components",
+    "audio",
+    "voice"
+  ],
+  "name": "ElevenLabs UI",
+  "by": "elevenlabs",
+  "license": "MIT",
+  "summary": "Components for voice and audio apps, such as players, waveforms and voice buttons.",
+  "repo": "https://github.com/elevenlabs/ui",
+  "install": "npx @elevenlabs/cli@latest components add orb",
+  "needs": [],
+  "added": "2026-12-16"
+}

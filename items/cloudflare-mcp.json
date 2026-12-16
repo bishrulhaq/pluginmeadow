@@ -1,0 +1,22 @@
+{
+  "slug": "cloudflare-mcp",
+  "type": "mcp",
+  "topic": "Backend and cloud",
+  "tags": [
+    "cloudflare",
+    "cloud",
+    "deployment"
+  ],
+  "name": "Cloudflare MCP",
+  "by": "cloudflare",
+  "license": "Apache-2.0",
+  "summary": "Cloudflare's server for working with its API. It can change your account.",
+  "repo": "https://github.com/cloudflare/mcp",
+  "install": "claude mcp add --transport http cloudflare-api https://mcp.cloudflare.com/mcp",
+  "needs": [
+    "key",
+    "network"
+  ],
+  "try": "List all my Workers",
+  "added": "2026-12-16"
+}

@@ -1,0 +1,21 @@
+{
+  "slug": "scientific-skills",
+  "type": "skill",
+  "topic": "Writing and research",
+  "tags": [
+    "science",
+    "research",
+    "data-analysis"
+  ],
+  "name": "Scientific Agent Skills",
+  "by": "K-Dense-AI",
+  "license": "MIT",
+  "summary": "A large library of skills for research work, from biology and chemistry to data analysis.",
+  "repo": "https://github.com/K-Dense-AI/scientific-agent-skills",
+  "install": "npx skills add K-Dense-AI/scientific-agent-skills",
+  "needs": [
+    "local",
+    "network"
+  ],
+  "added": "2026-12-16"
+}

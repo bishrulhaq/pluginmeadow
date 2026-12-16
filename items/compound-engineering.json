@@ -1,0 +1,29 @@
+{
+  "slug": "compound-engineering",
+  "type": "plugin",
+  "topic": "Coding",
+  "tags": [
+    "planning",
+    "code-review",
+    "memory"
+  ],
+  "name": "Compound Engineering",
+  "by": "EveryInc",
+  "license": "MIT",
+  "summary": "Brainstorm, plan, build and review, then write down what was learned for next time.",
+  "repo": "https://github.com/EveryInc/compound-engineering-plugin",
+  "install": "claude plugin marketplace add EveryInc/compound-engineering-plugin\nclaude plugin install compound-engineering@compound-engineering-plugin",
+  "agents": {
+    "codex": "codex plugin marketplace add EveryInc/compound-engineering-plugin\ncodex plugin add compound-engineering@compound-engineering-plugin",
+    "cursor": "/add-plugin compound-engineering"
+  },
+  "needs": [
+    "local"
+  ],
+  "next": {
+    "say": "Run this in your project to check optional tools and create its config.",
+    "run": "/ce-setup"
+  },
+  "try": "/ce-brainstorm make background job retries safer",
+  "added": "2026-12-16"
+}

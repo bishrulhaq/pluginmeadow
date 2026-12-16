@@ -1,0 +1,26 @@
+{
+  "slug": "mattpocock-skills",
+  "type": "skill",
+  "topic": "Coding",
+  "tags": [
+    "planning",
+    "testing",
+    "debugging"
+  ],
+  "name": "Matt Pocock Skills",
+  "by": "mattpocock",
+  "license": "MIT",
+  "summary": "Small engineering skills for planning, testing, debugging and design that you can pick one at a time.",
+  "repo": "https://github.com/mattpocock/skills",
+  "install": "claude plugin marketplace add anthropics/claude-plugins-official\nclaude plugin install mattpocock-skills@claude-plugins-official",
+  "agents": {
+    "codex": "codex plugin marketplace add mattpocock/skills\ncodex plugin add mattpocock-skills@mattpocock",
+    "other": "npx skills@latest add mattpocock/skills"
+  },
+  "needs": [],
+  "next": {
+    "say": "Run this once per repository to configure the engineering skills.",
+    "run": "/setup-matt-pocock-skills"
+  },
+  "added": "2026-12-16"
+}

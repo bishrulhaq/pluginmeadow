@@ -1,0 +1,24 @@
+{
+  "slug": "exa",
+  "type": "mcp",
+  "topic": "Writing and research",
+  "tags": [
+    "search",
+    "web",
+    "research"
+  ],
+  "name": "Exa",
+  "by": "exa-labs",
+  "license": "MIT",
+  "summary": "Web search and page fetching made for agents, through Exa's service.",
+  "repo": "https://github.com/exa-labs/exa-mcp-server",
+  "install": "claude plugin marketplace add anthropics/claude-plugins-official\nclaude plugin install exa@claude-plugins-official",
+  "agents": {
+    "codex": "codex mcp add exa --url https://mcp.exa.ai/mcp",
+    "cursor": "{\"mcpServers\": {\"exa\": {\"url\": \"https://mcp.exa.ai/mcp\"}}}"
+  },
+  "needs": [
+    "network"
+  ],
+  "added": "2026-12-16"
+}

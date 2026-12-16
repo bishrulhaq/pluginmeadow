@@ -1,0 +1,18 @@
+{
+  "slug": "magicui",
+  "type": "ui",
+  "topic": "Design",
+  "tags": [
+    "components",
+    "animation",
+    "landing-pages"
+  ],
+  "name": "Magic UI",
+  "by": "magicuidesign",
+  "license": "MIT",
+  "summary": "Animated components and effects for landing pages.",
+  "repo": "https://github.com/magicuidesign/magicui",
+  "install": "npx shadcn@latest add @magicui/marquee",
+  "needs": [],
+  "added": "2026-12-16"
+}

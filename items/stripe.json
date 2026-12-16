@@ -1,0 +1,24 @@
+{
+  "slug": "stripe",
+  "type": "mcp",
+  "topic": "Backend and cloud",
+  "tags": [
+    "payments"
+  ],
+  "name": "Stripe",
+  "by": "stripe",
+  "license": "MIT",
+  "summary": "Stripe's own tools and skills for adding payments.",
+  "repo": "https://github.com/stripe/ai",
+  "install": "claude plugin marketplace add anthropics/claude-plugins-official\nclaude plugin install stripe@claude-plugins-official",
+  "agents": {
+    "codex": "codex plugin add stripe@openai-curated",
+    "cursor": "/add-plugin stripe"
+  },
+  "needs": [
+    "key",
+    "hooks",
+    "network"
+  ],
+  "added": "2026-12-16"
+}

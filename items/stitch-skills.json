@@ -1,0 +1,23 @@
+{
+  "slug": "stitch-skills",
+  "type": "skill",
+  "topic": "Design",
+  "tags": [
+    "design",
+    "ui"
+  ],
+  "name": "Stitch Skills",
+  "by": "google-labs-code",
+  "license": "Apache-2.0",
+  "summary": "Skills for designing with Google Stitch and turning the screens into code. Needs the Stitch MCP server.",
+  "repo": "https://github.com/google-labs-code/stitch-skills",
+  "install": "npx skills add google-labs-code/stitch-skills",
+  "needs": [
+    "key",
+    "network"
+  ],
+  "next": {
+    "say": "Create a Stitch API key and add the stitch MCP server to your agent. The skills need it."
+  },
+  "added": "2026-12-16"
+}

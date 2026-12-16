@@ -1,0 +1,21 @@
+{
+  "slug": "planning-with-files",
+  "type": "skill",
+  "topic": "Workflow",
+  "tags": [
+    "planning",
+    "memory",
+    "context"
+  ],
+  "name": "Planning with Files",
+  "by": "OthmanAdi",
+  "license": "MIT",
+  "summary": "Keeps the plan in Markdown files, so work can continue after the chat is cleared.",
+  "repo": "https://github.com/OthmanAdi/planning-with-files",
+  "install": "npx skills add OthmanAdi/planning-with-files --skill planning-with-files -g",
+  "needs": [
+    "hooks"
+  ],
+  "try": "Use Planning with Files for this task.",
+  "added": "2026-12-16"
+}

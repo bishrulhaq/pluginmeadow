@@ -1,0 +1,20 @@
+{
+  "slug": "marketing-skills",
+  "type": "skill",
+  "topic": "Business and career",
+  "tags": [
+    "marketing",
+    "seo",
+    "copywriting"
+  ],
+  "name": "Marketing Skills",
+  "by": "coreyhaines31",
+  "license": "MIT",
+  "summary": "Copywriting, SEO, analytics and growth skills for selling what you build.",
+  "repo": "https://github.com/coreyhaines31/marketingskills",
+  "install": "npx skills add coreyhaines31/marketingskills",
+  "needs": [
+    "local"
+  ],
+  "added": "2026-12-16"
+}

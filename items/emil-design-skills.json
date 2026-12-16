@@ -1,0 +1,17 @@
+{
+  "slug": "emil-design-skills",
+  "type": "skill",
+  "topic": "Design",
+  "tags": [
+    "ui",
+    "animation"
+  ],
+  "name": "Skills by Emil Kowalski",
+  "by": "emilkowalski",
+  "license": "MIT",
+  "summary": "Helps your agent make better choices about animation and interface design.",
+  "repo": "https://github.com/emilkowalski/skills",
+  "install": "npx skills@latest add emilkowalski/skills",
+  "needs": [],
+  "added": "2026-12-16"
+}

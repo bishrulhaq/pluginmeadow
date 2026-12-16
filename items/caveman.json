@@ -1,0 +1,22 @@
+{
+  "slug": "caveman",
+  "type": "plugin",
+  "topic": "Workflow",
+  "tags": [
+    "tokens",
+    "context"
+  ],
+  "name": "Caveman",
+  "by": "JuliusBrussee",
+  "license": "Apache-2.0",
+  "summary": "Shorter answers and smaller tool output, so you spend fewer tokens.",
+  "repo": "https://github.com/JuliusBrussee/caveman",
+  "install": "claude plugin marketplace add JuliusBrussee/caveman\nclaude plugin install caveman@caveman",
+  "agents": {
+    "other": "npx skills add JuliusBrussee/caveman -g"
+  },
+  "needs": [
+    "hooks"
+  ],
+  "added": "2026-12-16"
+}

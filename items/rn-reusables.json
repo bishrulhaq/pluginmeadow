@@ -1,0 +1,18 @@
+{
+  "slug": "rn-reusables",
+  "type": "ui",
+  "topic": "Mobile",
+  "tags": [
+    "components",
+    "react-native",
+    "mobile"
+  ],
+  "name": "React Native Reusables",
+  "by": "founded-labs",
+  "license": "MIT",
+  "summary": "shadcn/ui style components for React Native and Expo apps.",
+  "repo": "https://github.com/founded-labs/react-native-reusables",
+  "install": "npx @react-native-reusables/cli@latest init",
+  "needs": [],
+  "added": "2026-12-16"
+}

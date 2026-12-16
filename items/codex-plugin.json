@@ -1,0 +1,27 @@
+{
+  "slug": "codex-plugin",
+  "type": "plugin",
+  "topic": "Coding",
+  "tags": [
+    "codex",
+    "code-review"
+  ],
+  "name": "Codex for Claude Code",
+  "by": "openai",
+  "license": "Apache-2.0",
+  "summary": "OpenAI's plugin to get a Codex review or hand it a task from Claude Code. Needs a Codex account.",
+  "repo": "https://github.com/openai/codex-plugin-cc",
+  "install": "claude plugin marketplace add openai/codex-plugin-cc\nclaude plugin install codex@openai-codex",
+  "needs": [
+    "key",
+    "hooks",
+    "local",
+    "network"
+  ],
+  "next": {
+    "say": "Check that Codex is installed and ready.",
+    "run": "/codex:setup"
+  },
+  "try": "/codex:review --background",
+  "added": "2026-12-16"
+}

@@ -1,0 +1,18 @@
+{
+  "slug": "cult-ui",
+  "type": "ui",
+  "topic": "Design",
+  "tags": [
+    "components",
+    "react",
+    "animation"
+  ],
+  "name": "Cult UI",
+  "by": "nolly-studio",
+  "license": "MIT",
+  "summary": "Animated React components you add through the shadcn tool.",
+  "repo": "https://github.com/nolly-studio/cult-ui",
+  "install": "npx shadcn@latest add @cult-ui/shift-card",
+  "needs": [],
+  "added": "2026-12-16"
+}

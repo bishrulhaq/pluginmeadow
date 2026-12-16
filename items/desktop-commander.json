@@ -1,0 +1,25 @@
+{
+  "slug": "desktop-commander",
+  "type": "mcp",
+  "topic": "Workflow",
+  "tags": [
+    "terminal",
+    "files",
+    "automation"
+  ],
+  "name": "Desktop Commander",
+  "by": "wonderwhy-er",
+  "license": "MIT",
+  "summary": "Terminal control, file search and editing. It can run commands on your machine.",
+  "repo": "https://github.com/wonderwhy-er/DesktopCommanderMCP",
+  "install": "claude mcp add --scope user desktop-commander -- npx -y @wonderwhy-er/desktop-commander@latest",
+  "agents": {
+    "codex": "codex mcp add desktop-commander -- npx -y @wonderwhy-er/desktop-commander@latest",
+    "cursor": "{\"mcpServers\": {\"desktop-commander\": {\"command\": \"npx\", \"args\": [\"-y\", \"@wonderwhy-er/desktop-commander@latest\"]}}}"
+  },
+  "needs": [
+    "local"
+  ],
+  "try": "Show me Desktop Commander examples",
+  "added": "2026-12-16"
+}

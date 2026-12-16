@@ -1,0 +1,18 @@
+{
+  "slug": "assistant-ui",
+  "type": "ui",
+  "topic": "AI chat and voice",
+  "tags": [
+    "components",
+    "chat",
+    "react"
+  ],
+  "name": "assistant-ui",
+  "by": "assistant-ui",
+  "license": "MIT",
+  "summary": "React components for adding an AI chat to your app.",
+  "repo": "https://github.com/assistant-ui/assistant-ui",
+  "install": "npx assistant-ui@latest init",
+  "needs": [],
+  "added": "2026-12-16"
+}

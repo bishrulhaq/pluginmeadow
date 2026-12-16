@@ -1,0 +1,109 @@
+{
+  "version": 2,
+  "launched": "2026-12-16",
+  "types": {
+    "skill": "Skills",
+    "plugin": "Plugins",
+    "mcp": "MCP and tools",
+    "ui": "UI kits"
+  },
+  "kits": [
+    {
+      "slug": "website",
+      "name": "Build a website",
+      "summary": "Design it, build it from ready parts, polish it and test it in a browser.",
+      "tools": [
+        "frontend-design",
+        "shadcn",
+        "impeccable",
+        "playwright"
+      ]
+    },
+    {
+      "slug": "video",
+      "name": "Make videos",
+      "summary": "Write videos in code and bring in 3D scenes.",
+      "tools": [
+        "remotion",
+        "hyperframes",
+        "blender"
+      ]
+    },
+    {
+      "slug": "mobile-app",
+      "name": "Build a mobile app",
+      "summary": "From a Figma design to an Expo app with a database, tested on a phone or simulator.",
+      "tools": [
+        "figma",
+        "expo-skills",
+        "mobile-mcp",
+        "supabase-skills",
+        "context7"
+      ]
+    },
+    {
+      "slug": "ai-chat",
+      "name": "Add an AI chat",
+      "summary": "Chat screens for your app, with current docs at hand.",
+      "tools": [
+        "assistant-ui",
+        "ai-elements",
+        "vercel-skills",
+        "context7"
+      ]
+    },
+    {
+      "slug": "safer-code",
+      "name": "Ship safer code",
+      "summary": "Plan first, then review each change for bugs and security.",
+      "tools": [
+        "superpowers",
+        "code-review",
+        "security-guidance",
+        "trailofbits-skills"
+      ]
+    },
+    {
+      "slug": "writing",
+      "name": "Research and write",
+      "summary": "Find what people say, write it up and keep it sounding human.",
+      "tools": [
+        "last30days",
+        "anthropic-skills",
+        "humanizer",
+        "obsidian-skills"
+      ]
+    },
+    {
+      "slug": "backend",
+      "name": "Run a backend",
+      "summary": "A database, payments and error reports your agent can work with.",
+      "tools": [
+        "supabase-mcp",
+        "stripe",
+        "sentry",
+        "context7"
+      ]
+    },
+    {
+      "slug": "big-codebase",
+      "name": "Work in a big codebase",
+      "summary": "Find code by symbol and structure, and keep the plan between chats.",
+      "tools": [
+        "serena",
+        "codebase-memory",
+        "planning-with-files"
+      ]
+    },
+    {
+      "slug": "long-sessions",
+      "name": "Make long sessions last",
+      "summary": "Shorter replies, less tool output and a view of how full the context is.",
+      "tools": [
+        "caveman",
+        "context-mode",
+        "claude-hud"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "slug": "vercel-skills",
+  "type": "skill",
+  "topic": "Coding",
+  "tags": [
+    "web",
+    "react"
+  ],
+  "name": "Vercel Agent Skills",
+  "by": "vercel-labs",
+  "license": "MIT",
+  "summary": "Vercel's collection of skills for web and React work.",
+  "repo": "https://github.com/vercel-labs/agent-skills",
+  "install": "npx skills add vercel-labs/agent-skills",
+  "needs": [
+    "key",
+    "local",
+    "network"
+  ],
+  "try": "Review this React component for performance issues",
+  "added": "2026-12-16"
+}

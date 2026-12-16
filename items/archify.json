@@ -1,0 +1,20 @@
+{
+  "slug": "archify",
+  "type": "skill",
+  "topic": "Design",
+  "tags": [
+    "diagrams",
+    "planning"
+  ],
+  "name": "Archify",
+  "by": "tt-a1i",
+  "license": "Apache-2.0",
+  "summary": "Turns an idea, plan or codebase into an interactive diagram or a one-page answer.",
+  "repo": "https://github.com/tt-a1i/archify",
+  "install": "npx skills add tt-a1i/archify",
+  "needs": [
+    "local"
+  ],
+  "try": "Use Archify to diagram a web request: Browser calls the API, the API checks Redis, and a cache miss queries PostgreSQL and fills the cache.",
+  "added": "2026-12-16"
+}

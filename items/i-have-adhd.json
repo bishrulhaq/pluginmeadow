@@ -1,0 +1,24 @@
+{
+  "slug": "i-have-adhd",
+  "type": "plugin",
+  "topic": "Workflow",
+  "tags": [
+    "writing",
+    "focus"
+  ],
+  "name": "I Have ADHD",
+  "by": "ayghri",
+  "license": "MIT",
+  "summary": "Makes your agent put the answer first and keep replies easy to scan.",
+  "repo": "https://github.com/ayghri/i-have-adhd",
+  "install": "claude plugin marketplace add ayghri/i-have-adhd\nclaude plugin install i-have-adhd@i-have-adhd",
+  "agents": {
+    "codex": "codex plugin marketplace add ayghri/i-have-adhd --ref main\ncodex plugin add i-have-adhd@i-have-adhd",
+    "cursor": "npx skills add ayghri/i-have-adhd -a cursor -y",
+    "other": "npx skills add ayghri/i-have-adhd"
+  },
+  "needs": [
+    "hooks"
+  ],
+  "added": "2026-12-16"
+}

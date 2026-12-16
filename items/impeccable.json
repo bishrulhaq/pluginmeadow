@@ -1,0 +1,25 @@
+{
+  "slug": "impeccable",
+  "type": "plugin",
+  "topic": "Design",
+  "tags": [
+    "ui",
+    "code-review"
+  ],
+  "name": "Impeccable",
+  "by": "pbakaus",
+  "license": "Apache-2.0",
+  "summary": "Commands to critique, polish and audit the interfaces your agent builds. Run it in your project folder.",
+  "repo": "https://github.com/pbakaus/impeccable",
+  "install": "npx impeccable install",
+  "needs": [
+    "hooks",
+    "local"
+  ],
+  "next": {
+    "say": "Reload your tool, then run this once per project ($impeccable init on Codex).",
+    "run": "/impeccable init"
+  },
+  "try": "/impeccable critique the pricing cards",
+  "added": "2026-12-16"
+}

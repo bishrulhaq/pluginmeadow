@@ -1,0 +1,18 @@
+{
+  "slug": "feature-dev",
+  "type": "plugin",
+  "topic": "Coding",
+  "tags": [
+    "planning",
+    "code-review"
+  ],
+  "name": "Feature Dev",
+  "by": "anthropics",
+  "license": "Apache-2.0",
+  "summary": "A step-by-step way to build a feature: read the code, design it, build it and review it.",
+  "repo": "https://github.com/anthropics/claude-plugins-official",
+  "install": "claude plugin marketplace add anthropics/claude-plugins-official\nclaude plugin install feature-dev@claude-plugins-official",
+  "needs": [],
+  "try": "/feature-dev Add user authentication with OAuth",
+  "added": "2026-12-16"
+}

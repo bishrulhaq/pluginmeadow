@@ -10,4 +10,32 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+        with:
+          fetch-depth: 2
+      - name: Keep catalog.json out of pull requests
+        if: github.event_name == 'pull_request'
+        run: |
+          if git diff --name-only HEAD^1 HEAD | grep -qx catalog.json; then
+            echo "catalog.json is built from items/. Undo your change to it and edit the file in items/ instead."
+            exit 1
+          fi
       - run: python3 scripts/check.py
+  # Rebuild catalog.json and the list in README.md after a merge
+  build:
+    if: github.event_name == 'push'
+    needs: check
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    concurrency: write-main
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - run: |
+          python3 scripts/check.py --write
+          git diff --quiet && exit 0
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -am "Rebuild the list"
+          git push

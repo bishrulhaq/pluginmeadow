@@ -1,0 +1,18 @@
+{
+  "slug": "humanizer",
+  "type": "skill",
+  "topic": "Writing and research",
+  "tags": [
+    "writing",
+    "editing"
+  ],
+  "name": "Humanizer",
+  "by": "blader",
+  "license": "MIT",
+  "summary": "Removes the signs of AI writing from your text.",
+  "repo": "https://github.com/blader/humanizer",
+  "install": "npx skills add blader/humanizer",
+  "needs": [],
+  "try": "Review this for AI writing patterns. Don't rewrite it.",
+  "added": "2026-12-16"
+}

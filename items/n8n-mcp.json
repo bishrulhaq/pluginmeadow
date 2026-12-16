@@ -1,0 +1,20 @@
+{
+  "slug": "n8n-mcp",
+  "type": "mcp",
+  "topic": "Workflow",
+  "tags": [
+    "n8n",
+    "automation",
+    "workflows"
+  ],
+  "name": "n8n MCP",
+  "by": "czlonkowski",
+  "license": "MIT",
+  "summary": "Helps your agent build and check n8n workflows. It can edit live workflows if you connect them.",
+  "repo": "https://github.com/czlonkowski/n8n-mcp",
+  "install": "claude mcp add n8n-mcp -- npx n8n-mcp",
+  "needs": [
+    "local"
+  ],
+  "added": "2026-12-16"
+}

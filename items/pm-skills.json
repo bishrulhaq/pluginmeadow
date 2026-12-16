@@ -1,0 +1,21 @@
+{
+  "slug": "pm-skills",
+  "type": "plugin",
+  "topic": "Business and career",
+  "tags": [
+    "product",
+    "research"
+  ],
+  "name": "PM Skills",
+  "by": "phuryn",
+  "license": "MIT",
+  "summary": "Product management skills. This installs the one for discovery; the repo has more.",
+  "repo": "https://github.com/phuryn/pm-skills",
+  "install": "claude plugin marketplace add phuryn/pm-skills\nclaude plugin install pm-product-discovery@pm-skills",
+  "agents": {
+    "codex": "codex plugin marketplace add phuryn/pm-skills\ncodex plugin add pm-product-discovery@pm-skills"
+  },
+  "needs": [],
+  "try": "/discover AI-powered meeting summarizer for remote teams",
+  "added": "2026-12-16"
+}

@@ -1,0 +1,18 @@
+{
+  "slug": "heroui",
+  "type": "ui",
+  "topic": "Design",
+  "tags": [
+    "components",
+    "react",
+    "tailwind"
+  ],
+  "name": "HeroUI",
+  "by": "heroui-inc",
+  "license": "Apache-2.0",
+  "summary": "React components built on React Aria and Tailwind CSS, with keyboard and screen reader support.",
+  "repo": "https://github.com/heroui-inc/heroui",
+  "install": "npm install @heroui/styles @heroui/react",
+  "needs": [],
+  "added": "2026-12-16"
+}

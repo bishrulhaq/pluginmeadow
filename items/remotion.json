@@ -1,0 +1,21 @@
+{
+  "slug": "remotion",
+  "type": "skill",
+  "topic": "Video and 3D",
+  "tags": [
+    "video",
+    "react",
+    "animation"
+  ],
+  "name": "Remotion Skills",
+  "by": "remotion-dev",
+  "license": "Not stated",
+  "summary": "Teaches your agent to make videos in React with Remotion.",
+  "repo": "https://github.com/remotion-dev/skills",
+  "install": "npx skills add remotion-dev/skills",
+  "needs": [
+    "local"
+  ],
+  "try": "/remotion-create Make a promo video for a record store",
+  "added": "2026-12-16"
+}

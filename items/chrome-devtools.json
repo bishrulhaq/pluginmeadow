@@ -1,0 +1,26 @@
+{
+  "slug": "chrome-devtools",
+  "type": "mcp",
+  "topic": "Browser",
+  "tags": [
+    "browser",
+    "debugging",
+    "performance"
+  ],
+  "name": "Chrome DevTools MCP",
+  "by": "ChromeDevTools",
+  "license": "BSD-3-Clause",
+  "summary": "Gives your agent the console, network and performance tools of Chrome.",
+  "repo": "https://github.com/ChromeDevTools/chrome-devtools-mcp",
+  "install": "claude plugin marketplace add ChromeDevTools/chrome-devtools-mcp\nclaude plugin install chrome-devtools-mcp@chrome-devtools-plugins",
+  "agents": {
+    "codex": "codex plugin marketplace add ChromeDevTools/chrome-devtools-mcp\ncodex plugin add chrome-devtools-mcp@chrome-devtools-plugins",
+    "cursor": "{\"mcpServers\": {\"chrome-devtools\": {\"command\": \"npx\", \"args\": [\"-y\", \"chrome-devtools-mcp@latest\"]}}}"
+  },
+  "needs": [
+    "local",
+    "network"
+  ],
+  "try": "Check the performance of https://developers.chrome.com",
+  "added": "2026-12-16"
+}

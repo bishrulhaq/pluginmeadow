@@ -1,0 +1,22 @@
+{
+  "slug": "firecrawl",
+  "type": "mcp",
+  "topic": "Browser",
+  "tags": [
+    "scraping",
+    "search",
+    "web"
+  ],
+  "name": "Firecrawl",
+  "by": "firecrawl",
+  "license": "MIT",
+  "summary": "Searches, scrapes and crawls web pages. Needs a Firecrawl account for most uses.",
+  "repo": "https://github.com/firecrawl/firecrawl-mcp-server",
+  "install": "claude plugin marketplace add anthropics/claude-plugins-official\nclaude plugin install firecrawl@claude-plugins-official",
+  "needs": [
+    "key",
+    "network"
+  ],
+  "try": "List all URLs on example.com.",
+  "added": "2026-12-16"
+}

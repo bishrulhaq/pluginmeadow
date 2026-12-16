@@ -1,0 +1,23 @@
+{
+  "slug": "android-skills",
+  "type": "skill",
+  "topic": "Mobile",
+  "tags": [
+    "android",
+    "mobile"
+  ],
+  "name": "Android Skills",
+  "by": "android",
+  "license": "Apache-2.0",
+  "summary": "Google's skills for Android development, following its current guidance.",
+  "repo": "https://github.com/android/skills",
+  "install": "claude plugin marketplace add android/skills\nclaude plugin install android-skills@android-skills",
+  "agents": {
+    "codex": "codex plugin marketplace add android/skills\ncodex plugin add android-skills@android-skills"
+  },
+  "needs": [
+    "local"
+  ],
+  "try": "Make my app UI edge-to-edge.",
+  "added": "2026-12-16"
+}

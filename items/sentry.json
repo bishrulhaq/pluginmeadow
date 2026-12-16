@@ -1,0 +1,25 @@
+{
+  "slug": "sentry",
+  "type": "mcp",
+  "topic": "Backend and cloud",
+  "tags": [
+    "errors",
+    "debugging",
+    "monitoring"
+  ],
+  "name": "Sentry",
+  "by": "getsentry",
+  "license": "MIT",
+  "summary": "Lets your agent read your Sentry errors and help fix them.",
+  "repo": "https://github.com/getsentry/plugin-claude",
+  "install": "claude plugin marketplace add anthropics/claude-plugins-official\nclaude plugin install sentry@claude-plugins-official",
+  "agents": {
+    "codex": "codex plugin marketplace add getsentry/plugin-codex\ncodex plugin add sentry@sentry-plugin-marketplace"
+  },
+  "needs": [
+    "key",
+    "network"
+  ],
+  "try": "Fix the recent Sentry errors",
+  "added": "2026-12-16"
+}

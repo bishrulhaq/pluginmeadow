@@ -1,0 +1,21 @@
+{
+  "slug": "codebase-memory",
+  "type": "mcp",
+  "topic": "Docs and code search",
+  "tags": [
+    "code-search",
+    "context",
+    "memory"
+  ],
+  "name": "Codebase Memory",
+  "by": "DeusData",
+  "license": "MIT",
+  "summary": "Indexes your code into a local graph, so your agent can look things up without reading every file.",
+  "repo": "https://github.com/DeusData/codebase-memory-mcp",
+  "install": "claude plugin marketplace add DeusData/codebase-memory-mcp\nclaude plugin install codebase-memory@codebase-memory",
+  "needs": [
+    "local"
+  ],
+  "try": "Index this project",
+  "added": "2026-12-16"
+}

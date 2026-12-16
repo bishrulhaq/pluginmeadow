@@ -1,0 +1,28 @@
+{
+  "slug": "atlassian-mcp",
+  "type": "mcp",
+  "topic": "Workflow",
+  "tags": [
+    "jira",
+    "confluence"
+  ],
+  "name": "Atlassian MCP",
+  "by": "atlassian",
+  "license": "Apache-2.0",
+  "summary": "Atlassian's official server for Jira and Confluence.",
+  "repo": "https://github.com/atlassian/atlassian-mcp-server",
+  "install": "claude plugin marketplace add anthropics/claude-plugins-official\nclaude plugin install atlassian@claude-plugins-official",
+  "agents": {
+    "codex": "codex mcp add atlassian --url https://mcp.atlassian.com/v2/mcp"
+  },
+  "needs": [
+    "key",
+    "network"
+  ],
+  "next": {
+    "say": "Sign in to Atlassian from inside a session.",
+    "run": "/mcp"
+  },
+  "try": "Find all open bugs in Project Alpha.",
+  "added": "2026-12-16"
+}

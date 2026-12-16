@@ -1,0 +1,25 @@
+{
+  "slug": "ui-ux-pro-max",
+  "type": "skill",
+  "topic": "Design",
+  "tags": [
+    "ui",
+    "ux",
+    "frontend"
+  ],
+  "name": "UI UX Pro Max",
+  "by": "nextlevelbuilder",
+  "license": "MIT",
+  "summary": "Design knowledge your agent can search while it builds screens.",
+  "repo": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
+  "install": "claude plugin marketplace add nextlevelbuilder/ui-ux-pro-max-skill\nclaude plugin install ui-ux-pro-max@ui-ux-pro-max-skill",
+  "agents": {
+    "codex": "npx ui-ux-pro-max-cli init --ai codex",
+    "cursor": "npx ui-ux-pro-max-cli init --ai cursor"
+  },
+  "needs": [
+    "local"
+  ],
+  "try": "Build a landing page for my SaaS product",
+  "added": "2026-12-16"
+}

@@ -1,0 +1,21 @@
+{
+  "slug": "code-review",
+  "type": "plugin",
+  "topic": "Coding",
+  "tags": [
+    "code-review",
+    "pull-requests"
+  ],
+  "name": "Code Review",
+  "by": "anthropics",
+  "license": "Apache-2.0",
+  "summary": "Reviews pull requests with several agents at once.",
+  "repo": "https://github.com/anthropics/claude-plugins-official",
+  "install": "claude plugin marketplace add anthropics/claude-plugins-official\nclaude plugin install code-review@claude-plugins-official",
+  "needs": [
+    "key",
+    "network"
+  ],
+  "try": "/code-review",
+  "added": "2026-12-16"
+}

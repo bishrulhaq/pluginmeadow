@@ -1,0 +1,24 @@
+{
+  "slug": "github-mcp",
+  "type": "mcp",
+  "topic": "Coding",
+  "tags": [
+    "github",
+    "git",
+    "pull-requests"
+  ],
+  "name": "GitHub MCP Server",
+  "by": "github",
+  "license": "MIT",
+  "summary": "GitHub's official server for repositories, issues and pull requests. Needs a GitHub token.",
+  "repo": "https://github.com/github/github-mcp-server",
+  "install": "claude plugin marketplace add anthropics/claude-plugins-official\nclaude plugin install github@claude-plugins-official",
+  "agents": {
+    "codex": "codex mcp add github --url https://api.githubcopilot.com/mcp/ --bearer-token-env-var GITHUB_PAT_TOKEN"
+  },
+  "needs": [
+    "key",
+    "network"
+  ],
+  "added": "2026-12-16"
+}

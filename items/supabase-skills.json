@@ -1,0 +1,23 @@
+{
+  "slug": "supabase-skills",
+  "type": "skill",
+  "topic": "Backend and cloud",
+  "tags": [
+    "supabase",
+    "postgres",
+    "database"
+  ],
+  "name": "Supabase Skills",
+  "by": "supabase",
+  "license": "MIT",
+  "summary": "Supabase's own skills for its products and for good Postgres habits.",
+  "repo": "https://github.com/supabase/agent-skills",
+  "install": "npx skills add supabase/agent-skills",
+  "needs": [
+    "key",
+    "local",
+    "network"
+  ],
+  "try": "Review my schema for performance issues",
+  "added": "2026-12-16"
+}

@@ -1,0 +1,21 @@
+{
+  "slug": "security-guidance",
+  "type": "plugin",
+  "topic": "Security",
+  "tags": [
+    "security",
+    "code-review"
+  ],
+  "name": "Security Guidance",
+  "by": "anthropics",
+  "license": "Apache-2.0",
+  "summary": "Checks the code Claude writes for security problems and warns about risky edits.",
+  "repo": "https://github.com/anthropics/claude-plugins-official",
+  "install": "claude plugin marketplace add anthropics/claude-plugins-official\nclaude plugin install security-guidance@claude-plugins-official",
+  "needs": [
+    "hooks",
+    "local",
+    "network"
+  ],
+  "added": "2026-12-16"
+}

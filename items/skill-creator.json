@@ -1,0 +1,19 @@
+{
+  "slug": "skill-creator",
+  "type": "plugin",
+  "topic": "Workflow",
+  "tags": [
+    "skills",
+    "testing"
+  ],
+  "name": "Skill Creator",
+  "by": "anthropics",
+  "license": "Apache-2.0",
+  "summary": "Helps you write new skills, improve them and test how well they work.",
+  "repo": "https://github.com/anthropics/claude-plugins-official",
+  "install": "claude plugin marketplace add anthropics/claude-plugins-official\nclaude plugin install skill-creator@claude-plugins-official",
+  "needs": [
+    "local"
+  ],
+  "added": "2026-12-16"
+}

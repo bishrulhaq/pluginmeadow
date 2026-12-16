@@ -1,0 +1,20 @@
+{
+  "slug": "google-skills",
+  "type": "skill",
+  "topic": "Backend and cloud",
+  "tags": [
+    "google",
+    "cloud"
+  ],
+  "name": "Google Skills",
+  "by": "google",
+  "license": "Apache-2.0",
+  "summary": "Google's own skills for its products and technologies, including Google Cloud.",
+  "repo": "https://github.com/google/skills",
+  "install": "npx skills add google/skills",
+  "needs": [
+    "key",
+    "local"
+  ],
+  "added": "2026-12-16"
+}

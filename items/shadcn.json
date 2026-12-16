@@ -1,0 +1,18 @@
+{
+  "slug": "shadcn",
+  "type": "ui",
+  "topic": "Design",
+  "tags": [
+    "components",
+    "react",
+    "tailwind"
+  ],
+  "name": "shadcn/ui",
+  "by": "shadcn-ui",
+  "license": "MIT",
+  "summary": "Accessible components whose code lives in your project, yours to change.",
+  "repo": "https://github.com/shadcn-ui/ui",
+  "install": "npx shadcn@latest init",
+  "needs": [],
+  "added": "2026-12-16"
+}

@@ -60,7 +60,7 @@ for item in catalog["items"]:
 # The workflow turns this file into an issue
 if problems:
     with open("problems.md", "w", encoding="utf-8") as f:
-        f.write("The weekly check found projects that need a look. Fix or remove them in `catalog.json`.\n\n")
+        f.write("The weekly check found projects that need a look. Fix or remove their files in `items/`.\n\n")
         f.write("\n".join(problems) + "\n")
 print("\n".join(problems) or f"{len(seen)} repositories OK")
 

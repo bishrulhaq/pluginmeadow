@@ -1,0 +1,24 @@
+{
+  "slug": "claude-hud",
+  "type": "plugin",
+  "topic": "Workflow",
+  "tags": [
+    "context",
+    "status-line"
+  ],
+  "name": "Claude HUD",
+  "by": "jarrodwatts",
+  "license": "MIT",
+  "summary": "Shows context use, active tools, running agents and to-dos below your input. Run /hud after installing.",
+  "repo": "https://github.com/jarrodwatts/claude-hud",
+  "install": "claude plugin marketplace add jarrodwatts/claude-hud\nclaude plugin install claude-hud@claude-hud",
+  "needs": [
+    "hooks",
+    "local"
+  ],
+  "next": {
+    "say": "Set up the status line. It asks before changing it.",
+    "run": "/hud"
+  },
+  "added": "2026-12-16"
+}

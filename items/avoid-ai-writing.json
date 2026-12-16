@@ -1,0 +1,22 @@
+{
+  "slug": "avoid-ai-writing",
+  "type": "skill",
+  "topic": "Writing and research",
+  "tags": [
+    "writing",
+    "editing"
+  ],
+  "name": "Avoid AI Writing",
+  "by": "conorbronsdon",
+  "license": "MIT",
+  "summary": "Finds wording that sounds machine-written and rewrites it, or only points it out if you prefer.",
+  "repo": "https://github.com/conorbronsdon/avoid-ai-writing",
+  "install": "claude plugin marketplace add conorbronsdon/avoid-ai-writing\nclaude plugin install avoid-ai-writing@conorbronsdon-skills",
+  "agents": {
+    "other": "npx skills add conorbronsdon/avoid-ai-writing"
+  },
+  "needs": [
+    "local"
+  ],
+  "added": "2026-12-16"
+}

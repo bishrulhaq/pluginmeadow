@@ -1,0 +1,20 @@
+{
+  "slug": "agent-browser",
+  "type": "mcp",
+  "topic": "Browser",
+  "tags": [
+    "browser",
+    "automation",
+    "cli"
+  ],
+  "name": "Agent Browser",
+  "by": "vercel-labs",
+  "license": "Apache-2.0",
+  "summary": "A browser your agent controls from the command line.",
+  "repo": "https://github.com/vercel-labs/agent-browser",
+  "install": "npm install -g agent-browser\nagent-browser install",
+  "needs": [
+    "local"
+  ],
+  "added": "2026-12-16"
+}

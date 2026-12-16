@@ -110,593 +110,634 @@
     {
       "slug": "superpowers",
       "type": "skill",
+      "topic": "Coding",
+      "tags": [
+        "planning",
+        "testing",
+        "code-review"
+      ],
       "name": "Superpowers",
       "by": "obra",
       "license": "MIT",
       "summary": "A full working method for coding agents: plan first, write tests, then review.",
       "repo": "https://github.com/obra/superpowers",
       "install": "claude plugin marketplace add anthropics/claude-plugins-official\nclaude plugin install superpowers@claude-plugins-official",
-      "topic": "Coding",
       "agents": {
         "cursor": "/add-plugin superpowers"
       },
-      "added": "2026-12-16",
-      "stars": 338922,
       "needs": [
         "hooks"
       ],
-      "updated": "2026-12-15",
-      "tags": [
-        "planning",
-        "testing",
-        "code-review"
-      ]
+      "try": "Let's make a react todo list",
+      "added": "2026-12-16",
+      "stars": 338922,
+      "updated": "2026-12-15"
     },
     {
       "slug": "anthropic-skills",
       "type": "skill",
+      "topic": "Writing and research",
+      "tags": [
+        "documents",
+        "pdf",
+        "slides",
+        "spreadsheets"
+      ],
       "name": "Anthropic Skills",
       "by": "anthropics",
       "license": "Mixed, see repo",
       "summary": "Anthropic's own skills, including Word, PDF, slides and spreadsheets.",
       "repo": "https://github.com/anthropics/skills",
       "install": "claude plugin marketplace add anthropics/skills\nclaude plugin install document-skills@anthropic-agent-skills",
-      "topic": "Writing and research",
-      "added": "2026-12-16",
-      "stars": 208582,
       "needs": [
         "local"
       ],
-      "updated": "2026-12-04",
-      "tags": [
-        "documents",
-        "pdf",
-        "slides",
-        "spreadsheets"
-      ]
+      "try": "Use the PDF skill to extract the form fields from path/to/some-file.pdf",
+      "added": "2026-12-16",
+      "stars": 208582,
+      "updated": "2026-12-04"
     },
     {
       "slug": "vercel-skills",
       "type": "skill",
+      "topic": "Coding",
+      "tags": [
+        "web",
+        "react"
+      ],
       "name": "Vercel Agent Skills",
       "by": "vercel-labs",
       "license": "MIT",
       "summary": "Vercel's collection of skills for web and React work.",
       "repo": "https://github.com/vercel-labs/agent-skills",
       "install": "npx skills add vercel-labs/agent-skills",
-      "topic": "Coding",
+      "needs": [
+        "key",
+        "local",
+        "network"
+      ],
+      "try": "Review this React component for performance issues",
       "added": "2026-12-16",
       "stars": 35993,
-      "updated": "2026-12-11",
-      "tags": [
-        "web",
-        "react"
-      ]
+      "updated": "2026-12-11"
     },
     {
       "slug": "remotion",
       "type": "skill",
+      "topic": "Video and 3D",
+      "tags": [
+        "video",
+        "react",
+        "animation"
+      ],
       "name": "Remotion Skills",
       "by": "remotion-dev",
       "license": "Not stated",
       "summary": "Teaches your agent to make videos in React with Remotion.",
       "repo": "https://github.com/remotion-dev/skills",
       "install": "npx skills add remotion-dev/skills",
-      "topic": "Video and 3D",
+      "needs": [
+        "local"
+      ],
+      "try": "/remotion-create Make a promo video for a record store",
       "added": "2026-12-16",
       "stars": 9519,
-      "updated": "2026-12-14",
-      "tags": [
-        "video",
-        "react",
-        "animation"
-      ],
-      "try": "/remotion-create Make a promo video for a record store"
+      "updated": "2026-12-14"
     },
     {
       "slug": "humanizer",
       "type": "skill",
+      "topic": "Writing and research",
+      "tags": [
+        "writing",
+        "editing"
+      ],
       "name": "Humanizer",
       "by": "blader",
       "license": "MIT",
       "summary": "Removes the signs of AI writing from your text.",
       "repo": "https://github.com/blader/humanizer",
       "install": "npx skills add blader/humanizer",
-      "topic": "Writing and research",
+      "needs": [],
+      "try": "Review this for AI writing patterns. Don't rewrite it.",
       "added": "2026-12-16",
       "stars": 81284,
-      "updated": "2026-12-13",
-      "tags": [
-        "writing",
-        "editing"
-      ]
+      "updated": "2026-12-13"
     },
     {
       "slug": "frontend-design",
       "type": "plugin",
+      "topic": "Design",
+      "tags": [
+        "ui",
+        "frontend"
+      ],
       "name": "Frontend Design",
       "by": "anthropics",
       "license": "Apache-2.0",
       "summary": "Helps Claude design interfaces that do not all look the same.",
       "repo": "https://github.com/anthropics/claude-plugins-official",
       "install": "claude plugin marketplace add anthropics/claude-plugins-official\nclaude plugin install frontend-design@claude-plugins-official",
-      "topic": "Design",
+      "needs": [],
+      "try": "Create a dashboard for a music streaming app",
       "added": "2026-12-16",
-      "stars": null,
-      "tags": [
-        "ui",
-        "frontend"
-      ]
+      "stars": null
     },
     {
       "slug": "code-review",
       "type": "plugin",
+      "topic": "Coding",
+      "tags": [
+        "code-review",
+        "pull-requests"
+      ],
       "name": "Code Review",
       "by": "anthropics",
       "license": "Apache-2.0",
       "summary": "Reviews pull requests with several agents at once.",
       "repo": "https://github.com/anthropics/claude-plugins-official",
       "install": "claude plugin marketplace add anthropics/claude-plugins-official\nclaude plugin install code-review@claude-plugins-official",
-      "topic": "Coding",
-      "added": "2026-12-16",
-      "stars": null,
       "needs": [
         "key",
         "network"
       ],
-      "tags": [
-        "code-review",
-        "pull-requests"
-      ]
+      "try": "/code-review",
+      "added": "2026-12-16",
+      "stars": null
     },
     {
       "slug": "caveman",
       "type": "plugin",
+      "topic": "Workflow",
+      "tags": [
+        "tokens",
+        "context"
+      ],
       "name": "Caveman",
       "by": "JuliusBrussee",
       "license": "Apache-2.0",
       "summary": "Shorter answers and smaller tool output, so you spend fewer tokens.",
       "repo": "https://github.com/JuliusBrussee/caveman",
       "install": "claude plugin marketplace add JuliusBrussee/caveman\nclaude plugin install caveman@caveman",
-      "topic": "Workflow",
       "agents": {
         "other": "npx skills add JuliusBrussee/caveman -g"
       },
-      "added": "2026-12-16",
-      "stars": 126998,
       "needs": [
         "hooks"
       ],
-      "updated": "2026-12-16",
-      "tags": [
-        "tokens",
-        "context"
-      ]
+      "added": "2026-12-16",
+      "stars": 126998,
+      "updated": "2026-12-16"
     },
     {
       "slug": "playwright",
       "type": "mcp",
+      "topic": "Browser",
+      "tags": [
+        "browser",
+        "testing",
+        "automation"
+      ],
       "name": "Playwright MCP",
       "by": "microsoft",
       "license": "Apache-2.0",
       "summary": "Lets your agent drive a real browser: click, type and check pages.",
       "repo": "https://github.com/microsoft/playwright-mcp",
       "install": "claude mcp add playwright npx @playwright/mcp@latest",
-      "topic": "Browser",
       "agents": {
         "codex": "codex mcp add playwright -- npx @playwright/mcp@latest",
         "cursor": "{\"mcpServers\": {\"playwright\": {\"command\": \"npx\", \"args\": [\"@playwright/mcp@latest\"]}}}"
       },
-      "added": "2026-12-16",
-      "stars": 41119,
       "needs": [
         "local"
       ],
-      "updated": "2026-12-15",
-      "tags": [
-        "browser",
-        "testing",
-        "automation"
-      ]
+      "added": "2026-12-16",
+      "stars": 41119,
+      "updated": "2026-12-15"
     },
     {
       "slug": "chrome-devtools",
       "type": "mcp",
+      "topic": "Browser",
+      "tags": [
+        "browser",
+        "debugging",
+        "performance"
+      ],
       "name": "Chrome DevTools MCP",
       "by": "ChromeDevTools",
       "license": "BSD-3-Clause",
       "summary": "Gives your agent the console, network and performance tools of Chrome.",
       "repo": "https://github.com/ChromeDevTools/chrome-devtools-mcp",
       "install": "claude plugin marketplace add ChromeDevTools/chrome-devtools-mcp\nclaude plugin install chrome-devtools-mcp@chrome-devtools-plugins",
-      "topic": "Browser",
       "agents": {
         "codex": "codex plugin marketplace add ChromeDevTools/chrome-devtools-mcp\ncodex plugin add chrome-devtools-mcp@chrome-devtools-plugins",
         "cursor": "{\"mcpServers\": {\"chrome-devtools\": {\"command\": \"npx\", \"args\": [\"-y\", \"chrome-devtools-mcp@latest\"]}}}"
       },
-      "added": "2026-12-16",
-      "stars": 63779,
       "needs": [
         "local",
         "network"
       ],
-      "updated": "2026-12-15",
-      "tags": [
-        "browser",
-        "debugging",
-        "performance"
-      ],
-      "try": "Check the performance of https://developers.chrome.com"
+      "try": "Check the performance of https://developers.chrome.com",
+      "added": "2026-12-16",
+      "stars": 63779,
+      "updated": "2026-12-15"
     },
     {
       "slug": "context7",
       "type": "mcp",
+      "topic": "Docs and code search",
+      "tags": [
+        "docs",
+        "context"
+      ],
       "name": "Context7",
       "by": "upstash",
       "license": "MIT",
       "summary": "Pulls current library docs into the chat, so the code is not out of date.",
       "repo": "https://github.com/upstash/context7",
       "install": "npx ctx7 setup",
-      "topic": "Coding",
-      "added": "2026-12-16",
-      "stars": 66492,
       "needs": [
         "key",
         "local",
         "network"
       ],
-      "updated": "2026-12-16",
-      "tags": [
-        "docs",
-        "context"
-      ],
-      "try": "Configure a Cloudflare Worker script to cache JSON API responses for five minutes. use context7"
+      "try": "Configure a Cloudflare Worker script to cache JSON API responses for five minutes. use context7",
+      "added": "2026-12-16",
+      "stars": 66492,
+      "updated": "2026-12-16"
     },
     {
       "slug": "desktop-commander",
       "type": "mcp",
+      "topic": "Workflow",
+      "tags": [
+        "terminal",
+        "files",
+        "automation"
+      ],
       "name": "Desktop Commander",
       "by": "wonderwhy-er",
       "license": "MIT",
       "summary": "Terminal control, file search and editing. It can run commands on your machine.",
       "repo": "https://github.com/wonderwhy-er/DesktopCommanderMCP",
       "install": "claude mcp add --scope user desktop-commander -- npx -y @wonderwhy-er/desktop-commander@latest",
-      "topic": "Workflow",
       "agents": {
         "codex": "codex mcp add desktop-commander -- npx -y @wonderwhy-er/desktop-commander@latest",
         "cursor": "{\"mcpServers\": {\"desktop-commander\": {\"command\": \"npx\", \"args\": [\"-y\", \"@wonderwhy-er/desktop-commander@latest\"]}}}"
       },
-      "added": "2026-12-16",
-      "stars": 10622,
       "needs": [
         "local"
       ],
-      "updated": "2026-12-16",
-      "tags": [
-        "terminal",
-        "files",
-        "automation"
-      ]
+      "try": "Show me Desktop Commander examples",
+      "added": "2026-12-16",
+      "stars": 10622,
+      "updated": "2026-12-16"
     },
     {
       "slug": "blender",
       "type": "mcp",
+      "topic": "Video and 3D",
+      "tags": [
+        "blender",
+        "3d",
+        "rendering"
+      ],
       "name": "MCP for Blender",
       "by": "ahujasid",
       "license": "GPL-3.0",
       "summary": "Control Blender from your agent; it runs code inside Blender. Install uv first, then add the add-on: uvx mcp-for-blender install-addon",
       "repo": "https://github.com/ahujasid/mcp-for-blender",
       "install": "claude mcp add blender uvx mcp-for-blender\nuvx mcp-for-blender install-addon",
-      "topic": "Video and 3D",
       "agents": {
         "codex": "codex mcp add blender -- uvx mcp-for-blender\nuvx mcp-for-blender install-addon",
         "cursor": "{\"mcpServers\": {\"blender\": {\"command\": \"uvx\", \"args\": [\"mcp-for-blender\"]}}}"
       },
-      "added": "2026-12-16",
-      "stars": 39383,
       "needs": [
         "local"
       ],
-      "updated": "2026-12-16",
-      "tags": [
-        "blender",
-        "3d",
-        "rendering"
-      ]
+      "next": {
+        "say": "In Blender, open Edit, Preferences, Add-ons and enable Interface: MCP for Blender."
+      },
+      "try": "Create a low poly scene in a dungeon, with a dragon guarding a pot of gold",
+      "added": "2026-12-16",
+      "stars": 39383,
+      "updated": "2026-12-16"
     },
     {
       "slug": "shadcn",
       "type": "ui",
+      "topic": "Design",
+      "tags": [
+        "components",
+        "react",
+        "tailwind"
+      ],
       "name": "shadcn/ui",
       "by": "shadcn-ui",
       "license": "MIT",
       "summary": "Accessible components whose code lives in your project, yours to change.",
       "repo": "https://github.com/shadcn-ui/ui",
       "install": "npx shadcn@latest init",
-      "topic": "Design",
+      "needs": [],
       "added": "2026-12-16",
       "stars": 130746,
-      "updated": "2026-12-15",
-      "tags": [
-        "components",
-        "react",
-        "tailwind"
-      ]
+      "updated": "2026-12-15"
     },
     {
       "slug": "magicui",
       "type": "ui",
+      "topic": "Design",
+      "tags": [
+        "components",
+        "animation",
+        "landing-pages"
+      ],
       "name": "Magic UI",
       "by": "magicuidesign",
       "license": "MIT",
       "summary": "Animated components and effects for landing pages.",
       "repo": "https://github.com/magicuidesign/magicui",
       "install": "npx shadcn@latest add @magicui/marquee",
-      "topic": "Design",
+      "needs": [],
       "added": "2026-12-16",
       "stars": 24246,
-      "updated": "2026-12-15",
-      "tags": [
-        "components",
-        "animation",
-        "landing-pages"
-      ]
+      "updated": "2026-12-15"
     },
     {
       "slug": "react-bits",
       "type": "ui",
+      "topic": "Design",
+      "tags": [
+        "components",
+        "animation",
+        "react"
+      ],
       "name": "React Bits",
       "by": "DavidHDev",
       "license": "MIT + Commons Clause",
       "summary": "Animated text, backgrounds and interactive pieces for React.",
       "repo": "https://github.com/DavidHDev/react-bits",
       "install": "npx shadcn@latest add @react-bits/SplitText-TS-TW",
-      "topic": "Design",
+      "needs": [],
       "added": "2026-12-16",
       "stars": 54350,
-      "updated": "2026-12-16",
-      "tags": [
-        "components",
-        "animation",
-        "react"
-      ]
+      "updated": "2026-12-16"
     },
     {
       "slug": "daisyui",
       "type": "ui",
+      "topic": "Design",
+      "tags": [
+        "components",
+        "tailwind",
+        "themes"
+      ],
       "name": "daisyUI",
       "by": "saadeghi",
       "license": "MIT",
       "summary": "Ready-made component classes and themes for Tailwind CSS.",
       "repo": "https://github.com/saadeghi/daisyui",
       "install": "npm i -D daisyui@latest",
-      "topic": "Design",
+      "needs": [],
       "added": "2026-12-16",
       "stars": 43209,
-      "updated": "2026-12-10",
-      "tags": [
-        "components",
-        "tailwind",
-        "themes"
-      ]
+      "updated": "2026-12-10"
     },
     {
       "slug": "ui-ux-pro-max",
       "type": "skill",
+      "topic": "Design",
+      "tags": [
+        "ui",
+        "ux",
+        "frontend"
+      ],
       "name": "UI UX Pro Max",
       "by": "nextlevelbuilder",
       "license": "MIT",
       "summary": "Design knowledge your agent can search while it builds screens.",
       "repo": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
       "install": "claude plugin marketplace add nextlevelbuilder/ui-ux-pro-max-skill\nclaude plugin install ui-ux-pro-max@ui-ux-pro-max-skill",
-      "topic": "Design",
       "agents": {
         "codex": "npx ui-ux-pro-max-cli init --ai codex",
         "cursor": "npx ui-ux-pro-max-cli init --ai cursor"
       },
-      "added": "2026-12-16",
-      "stars": 164336,
       "needs": [
         "local"
       ],
-      "updated": "2026-12-16",
-      "tags": [
-        "ui",
-        "ux",
-        "frontend"
-      ]
+      "try": "Build a landing page for my SaaS product",
+      "added": "2026-12-16",
+      "stars": 164336,
+      "updated": "2026-12-16"
     },
     {
       "slug": "taste-skill",
       "type": "skill",
+      "topic": "Design",
+      "tags": [
+        "ui",
+        "frontend",
+        "browser"
+      ],
       "name": "Taste Skill",
       "by": "Leonxlnx",
       "license": "MIT",
       "summary": "Art direction and a browser check, to avoid the generic AI page look.",
       "repo": "https://github.com/Leonxlnx/taste-skill",
       "install": "npx skills add https://github.com/Leonxlnx/taste-skill --skill \"design-taste-frontend\"",
-      "topic": "Design",
-      "added": "2026-12-16",
-      "stars": 129825,
       "needs": [
         "hooks",
         "local"
       ],
-      "updated": "2026-12-16",
-      "tags": [
-        "ui",
-        "frontend",
-        "browser"
-      ]
+      "added": "2026-12-16",
+      "stars": 129825,
+      "updated": "2026-12-16"
     },
     {
       "slug": "last30days",
       "type": "skill",
+      "topic": "Writing and research",
+      "tags": [
+        "research",
+        "social"
+      ],
       "name": "Last 30 Days",
       "by": "mvanhorn",
       "license": "MIT",
       "summary": "Researches what people said about a topic on Reddit, X, YouTube and more.",
       "repo": "https://github.com/mvanhorn/last30days-skill",
       "install": "npx skills add mvanhorn/last30days-skill -g",
-      "topic": "Writing and research",
-      "added": "2026-12-16",
-      "stars": 84927,
       "needs": [
         "local",
         "network"
       ],
-      "updated": "2026-12-16",
-      "tags": [
-        "research",
-        "social"
-      ]
+      "try": "/last30days Peter Steinberger",
+      "added": "2026-12-16",
+      "stars": 84927,
+      "updated": "2026-12-16"
     },
     {
       "slug": "hyperframes",
       "type": "skill",
+      "topic": "Video and 3D",
+      "tags": [
+        "video",
+        "html",
+        "animation"
+      ],
       "name": "HyperFrames",
       "by": "heygen-com",
       "license": "Apache-2.0",
       "summary": "Your agent writes HTML and renders it to MP4 video.",
       "repo": "https://github.com/heygen-com/hyperframes",
       "install": "npx skills add heygen-com/hyperframes",
-      "topic": "Video and 3D",
-      "added": "2026-12-16",
-      "stars": 107767,
       "needs": [
         "local"
       ],
-      "updated": "2026-12-16",
-      "tags": [
-        "video",
-        "html",
-        "animation"
-      ]
+      "try": "Using /hyperframes, create a 10-second product intro with a fade-in title, a background video, and subtle background music.",
+      "added": "2026-12-16",
+      "stars": 107767,
+      "updated": "2026-12-16"
     },
     {
       "slug": "wshobson-agents",
       "type": "plugin",
+      "topic": "Coding",
+      "tags": [
+        "agents",
+        "collection"
+      ],
       "name": "Agents by wshobson",
       "by": "wshobson",
       "license": "MIT",
       "summary": "A large set of plugins, agents and skills. Pick only the ones you need.",
       "repo": "https://github.com/wshobson/agents",
       "install": "claude plugin marketplace add wshobson/agents\nclaude plugin install python-development@claude-code-workflows",
-      "topic": "Coding",
       "agents": {
         "codex": "codex plugin marketplace add wshobson/agents\ncodex plugin add python-development@claude-code-workflows"
       },
+      "needs": [],
+      "try": "/python-development:python-scaffold Create a FastAPI service with tests",
       "added": "2026-12-16",
       "stars": 43793,
-      "updated": "2026-12-14",
-      "tags": [
-        "agents",
-        "collection"
-      ]
+      "updated": "2026-12-14"
     },
     {
       "slug": "agent-browser",
       "type": "mcp",
+      "topic": "Browser",
+      "tags": [
+        "browser",
+        "automation",
+        "cli"
+      ],
       "name": "Agent Browser",
       "by": "vercel-labs",
       "license": "Apache-2.0",
       "summary": "A browser your agent controls from the command line.",
       "repo": "https://github.com/vercel-labs/agent-browser",
       "install": "npm install -g agent-browser\nagent-browser install",
-      "topic": "Browser",
-      "added": "2026-12-16",
-      "stars": 56369,
       "needs": [
         "local"
       ],
-      "updated": "2026-12-16",
-      "tags": [
-        "browser",
-        "automation",
-        "cli"
-      ]
+      "added": "2026-12-16",
+      "stars": 56369,
+      "updated": "2026-12-16"
     },
     {
       "slug": "addy-agent-skills",
       "type": "skill",
       "topic": "Coding",
+      "tags": [
+        "planning",
+        "testing",
+        "code-review"
+      ],
       "name": "Agent Skills by Addy Osmani",
       "by": "addyosmani",
       "license": "MIT",
       "summary": "Skills for each step of building software: spec, plan, build, test, review and ship.",
       "repo": "https://github.com/addyosmani/agent-skills",
       "install": "npx skills add addyosmani/agent-skills",
+      "needs": [],
       "added": "2026-12-16",
       "stars": 125175,
-      "updated": "2026-12-03",
-      "tags": [
-        "planning",
-        "testing",
-        "code-review"
-      ]
+      "updated": "2026-12-03"
     },
     {
       "slug": "emil-design-skills",
       "type": "skill",
       "topic": "Design",
+      "tags": [
+        "ui",
+        "animation"
+      ],
       "name": "Skills by Emil Kowalski",
       "by": "emilkowalski",
       "license": "MIT",
       "summary": "Helps your agent make better choices about animation and interface design.",
       "repo": "https://github.com/emilkowalski/skills",
       "install": "npx skills@latest add emilkowalski/skills",
+      "needs": [],
       "added": "2026-12-16",
       "stars": 65877,
-      "updated": "2026-12-13",
-      "tags": [
-        "ui",
-        "animation"
-      ]
+      "updated": "2026-12-13"
     },
     {
       "slug": "diagram-design",
       "type": "skill",
       "topic": "Design",
+      "tags": [
+        "diagrams",
+        "docs"
+      ],
       "name": "Diagram Design",
       "by": "cathrynlavery",
       "license": "MIT",
       "summary": "Draws clean diagrams for articles and docs, such as flowcharts and timelines.",
       "repo": "https://github.com/cathrynlavery/diagram-design",
       "install": "npx skills add cathrynlavery/diagram-design",
+      "needs": [
+        "local"
+      ],
+      "try": "Make me an architecture diagram of my app: frontend, backend, database, Redis cache.",
       "added": "2026-12-16",
       "stars": 82420,
-      "updated": "2026-12-16",
-      "tags": [
-        "diagrams",
-        "docs"
-      ],
-      "try": "Make me an architecture diagram of my app: frontend, backend, database, Redis cache."
+      "updated": "2026-12-16"
     },
     {
       "slug": "planning-with-files",
       "type": "skill",
       "topic": "Workflow",
+      "tags": [
+        "planning",
+        "memory",
+        "context"
+      ],
       "name": "Planning with Files",
       "by": "OthmanAdi",
       "license": "MIT",
       "summary": "Keeps the plan in Markdown files, so work can continue after the chat is cleared.",
       "repo": "https://github.com/OthmanAdi/planning-with-files",
       "install": "npx skills add OthmanAdi/planning-with-files --skill planning-with-files -g",
-      "added": "2026-12-16",
-      "stars": 28613,
       "needs": [
         "hooks"
       ],
-      "updated": "2026-12-15",
-      "tags": [
-        "planning",
-        "memory",
-        "context"
-      ]
+      "try": "Use Planning with Files for this task.",
+      "added": "2026-12-16",
+      "stars": 28613,
+      "updated": "2026-12-15"
     },
     {
       "slug": "obsidian-skills",
       "type": "skill",
       "topic": "Writing and research",
+      "tags": [
+        "notes",
+        "obsidian",
+        "markdown"
+      ],
       "name": "Obsidian Skills",
       "by": "obsidianmd",
       "license": "MIT",
@@ -704,104 +745,122 @@
       "repo": "https://github.com/obsidianmd/obsidian-skills",
       "install": "claude plugin marketplace add obsidianmd/obsidian-skills\nclaude plugin install obsidian@obsidian-skills",
       "agents": {
-        "other": "npx skills add https://github.com/obsidianmd/obsidian-skills"
+        "other": "npx skills add https://github.com/obsidianmd/obsidian-skills",
+        "codex": "codex plugin marketplace add obsidianmd/obsidian-skills"
       },
+      "needs": [
+        "local"
+      ],
       "added": "2026-12-16",
       "stars": 59002,
-      "updated": "2026-12-14",
-      "tags": [
-        "notes",
-        "obsidian",
-        "markdown"
-      ]
+      "updated": "2026-12-14"
     },
     {
       "slug": "marketing-skills",
       "type": "skill",
-      "topic": "Marketing",
+      "topic": "Business and career",
+      "tags": [
+        "marketing",
+        "seo",
+        "copywriting"
+      ],
       "name": "Marketing Skills",
       "by": "coreyhaines31",
       "license": "MIT",
       "summary": "Copywriting, SEO, analytics and growth skills for selling what you build.",
       "repo": "https://github.com/coreyhaines31/marketingskills",
       "install": "npx skills add coreyhaines31/marketingskills",
+      "needs": [
+        "local"
+      ],
       "added": "2026-12-16",
       "stars": 66646,
-      "updated": "2026-12-16",
-      "tags": [
-        "marketing",
-        "seo",
-        "copywriting"
-      ]
+      "updated": "2026-12-16"
     },
     {
       "slug": "supabase-skills",
       "type": "skill",
-      "topic": "Coding",
+      "topic": "Backend and cloud",
+      "tags": [
+        "supabase",
+        "postgres",
+        "database"
+      ],
       "name": "Supabase Skills",
       "by": "supabase",
       "license": "MIT",
       "summary": "Supabase's own skills for its products and for good Postgres habits.",
       "repo": "https://github.com/supabase/agent-skills",
       "install": "npx skills add supabase/agent-skills",
+      "needs": [
+        "key",
+        "local",
+        "network"
+      ],
+      "try": "Review my schema for performance issues",
       "added": "2026-12-16",
       "stars": 3242,
-      "updated": "2026-12-13",
-      "tags": [
-        "supabase",
-        "postgres",
-        "database"
-      ]
+      "updated": "2026-12-13"
     },
     {
       "slug": "expo-skills",
       "type": "skill",
-      "topic": "Coding",
+      "topic": "Mobile",
+      "tags": [
+        "mobile",
+        "react-native",
+        "expo"
+      ],
       "name": "Expo Skills",
       "by": "expo",
       "license": "MIT",
       "summary": "Official skills for building, shipping, upgrading and debugging Expo mobile apps.",
       "repo": "https://github.com/expo/skills",
       "install": "npx skills@latest add expo/skills --skill '*'",
+      "needs": [
+        "key",
+        "local"
+      ],
+      "try": "Build a native-feeling Expo Router screen with tabs, modals, and animations.",
       "added": "2026-12-16",
       "stars": 4412,
-      "updated": "2026-12-12",
-      "tags": [
-        "mobile",
-        "react-native",
-        "expo"
-      ]
+      "updated": "2026-12-12"
     },
     {
       "slug": "claude-hud",
       "type": "plugin",
       "topic": "Workflow",
+      "tags": [
+        "context",
+        "status-line"
+      ],
       "name": "Claude HUD",
       "by": "jarrodwatts",
       "license": "MIT",
       "summary": "Shows context use, active tools, running agents and to-dos below your input. Run /hud after installing.",
       "repo": "https://github.com/jarrodwatts/claude-hud",
       "install": "claude plugin marketplace add jarrodwatts/claude-hud\nclaude plugin install claude-hud@claude-hud",
-      "added": "2026-12-16",
-      "stars": 29399,
       "needs": [
         "hooks",
         "local"
       ],
-      "updated": "2026-12-08",
-      "tags": [
-        "context",
-        "status-line"
-      ],
       "next": {
         "say": "Set up the status line. It asks before changing it.",
         "run": "/hud"
-      }
+      },
+      "added": "2026-12-16",
+      "stars": 29399,
+      "updated": "2026-12-08"
     },
     {
       "slug": "compound-engineering",
       "type": "plugin",
       "topic": "Coding",
+      "tags": [
+        "planning",
+        "code-review",
+        "memory"
+      ],
       "name": "Compound Engineering",
       "by": "EveryInc",
       "license": "MIT",
@@ -812,44 +871,48 @@
         "codex": "codex plugin marketplace add EveryInc/compound-engineering-plugin\ncodex plugin add compound-engineering@compound-engineering-plugin",
         "cursor": "/add-plugin compound-engineering"
       },
-      "added": "2026-12-16",
-      "stars": 26465,
-      "updated": "2026-12-15",
-      "tags": [
-        "planning",
-        "code-review",
-        "memory"
+      "needs": [
+        "local"
       ],
       "next": {
         "say": "Run this in your project to check optional tools and create its config.",
         "run": "/ce-setup"
-      }
+      },
+      "try": "/ce-brainstorm make background job retries safer",
+      "added": "2026-12-16",
+      "stars": 26465,
+      "updated": "2026-12-15"
     },
     {
       "slug": "security-guidance",
       "type": "plugin",
       "topic": "Security",
+      "tags": [
+        "security",
+        "code-review"
+      ],
       "name": "Security Guidance",
       "by": "anthropics",
       "license": "Apache-2.0",
       "summary": "Checks the code Claude writes for security problems and warns about risky edits.",
       "repo": "https://github.com/anthropics/claude-plugins-official",
       "install": "claude plugin marketplace add anthropics/claude-plugins-official\nclaude plugin install security-guidance@claude-plugins-official",
-      "added": "2026-12-16",
-      "stars": null,
       "needs": [
         "hooks",
-        "local"
+        "local",
+        "network"
       ],
-      "tags": [
-        "security",
-        "code-review"
-      ]
+      "added": "2026-12-16",
+      "stars": null
     },
     {
       "slug": "trailofbits-skills",
       "type": "plugin",
       "topic": "Security",
+      "tags": [
+        "security",
+        "code-review"
+      ],
       "name": "Trail of Bits Skills",
       "by": "trailofbits",
       "license": "CC-BY-SA-4.0",
@@ -859,44 +922,47 @@
       "agents": {
         "codex": "codex plugin marketplace add trailofbits/skills\ncodex plugin add differential-review@trailofbits"
       },
+      "needs": [],
       "added": "2026-12-16",
       "stars": 8965,
-      "updated": "2026-12-15",
-      "tags": [
-        "security",
-        "code-review"
-      ]
+      "updated": "2026-12-15"
     },
     {
       "slug": "impeccable",
       "type": "plugin",
       "topic": "Design",
+      "tags": [
+        "ui",
+        "code-review"
+      ],
       "name": "Impeccable",
       "by": "pbakaus",
       "license": "Apache-2.0",
       "summary": "Commands to critique, polish and audit the interfaces your agent builds. Run it in your project folder.",
       "repo": "https://github.com/pbakaus/impeccable",
       "install": "npx impeccable install",
-      "added": "2026-12-16",
-      "stars": 127127,
       "needs": [
         "hooks",
         "local"
       ],
-      "updated": "2026-12-16",
-      "tags": [
-        "ui",
-        "code-review"
-      ],
       "next": {
         "say": "Reload your tool, then run this once per project ($impeccable init on Codex).",
         "run": "/impeccable init"
-      }
+      },
+      "try": "/impeccable critique the pricing cards",
+      "added": "2026-12-16",
+      "stars": 127127,
+      "updated": "2026-12-16"
     },
     {
       "slug": "notion",
       "type": "mcp",
       "topic": "Workflow",
+      "tags": [
+        "notion",
+        "docs",
+        "notes"
+      ],
       "name": "Notion MCP",
       "by": "makenotion",
       "license": "MIT",
@@ -907,23 +973,22 @@
         "codex": "codex mcp add notion --url https://mcp.notion.com/mcp",
         "cursor": "{\"mcpServers\": {\"notion\": {\"url\": \"https://mcp.notion.com/mcp\"}}}"
       },
-      "added": "2026-12-16",
-      "stars": 4750,
       "needs": [
         "key",
         "network"
       ],
-      "updated": "2026-12-10",
-      "tags": [
-        "notion",
-        "docs",
-        "notes"
-      ]
+      "added": "2026-12-16",
+      "stars": 4750,
+      "updated": "2026-12-10"
     },
     {
       "slug": "figma",
       "type": "mcp",
       "topic": "Design",
+      "tags": [
+        "figma",
+        "design"
+      ],
       "name": "Figma MCP",
       "by": "figma",
       "license": "Figma Developer Terms",
@@ -934,996 +999,1069 @@
         "codex": "codex mcp add figma --url https://mcp.figma.com/mcp",
         "cursor": "/add-plugin figma"
       },
-      "added": "2026-12-16",
-      "stars": 2637,
       "needs": [
         "key",
         "network"
       ],
-      "updated": "2026-12-15",
-      "tags": [
-        "figma",
-        "design"
-      ]
+      "try": "Get the variable names and values used in this frame.",
+      "added": "2026-12-16",
+      "stars": 2637,
+      "updated": "2026-12-15"
     },
     {
       "slug": "heroui",
       "type": "ui",
       "topic": "Design",
+      "tags": [
+        "components",
+        "react",
+        "tailwind"
+      ],
       "name": "HeroUI",
       "by": "heroui-inc",
       "license": "Apache-2.0",
       "summary": "React components built on React Aria and Tailwind CSS, with keyboard and screen reader support.",
       "repo": "https://github.com/heroui-inc/heroui",
       "install": "npm install @heroui/styles @heroui/react",
+      "needs": [],
       "added": "2026-12-16",
       "stars": 31442,
-      "updated": "2026-12-15",
-      "tags": [
-        "components",
-        "react",
-        "tailwind"
-      ]
+      "updated": "2026-12-15"
     },
     {
       "slug": "assistant-ui",
       "type": "ui",
-      "topic": "Coding",
+      "topic": "AI chat and voice",
+      "tags": [
+        "components",
+        "chat",
+        "react"
+      ],
       "name": "assistant-ui",
       "by": "assistant-ui",
       "license": "MIT",
       "summary": "React components for adding an AI chat to your app.",
       "repo": "https://github.com/assistant-ui/assistant-ui",
       "install": "npx assistant-ui@latest init",
+      "needs": [],
       "added": "2026-12-16",
       "stars": 13658,
-      "updated": "2026-12-16",
-      "tags": [
-        "components",
-        "chat",
-        "react"
-      ]
+      "updated": "2026-12-16"
     },
     {
       "slug": "ai-elements",
       "type": "ui",
-      "topic": "Coding",
+      "topic": "AI chat and voice",
+      "tags": [
+        "components",
+        "chat",
+        "react"
+      ],
       "name": "AI Elements",
       "by": "vercel",
       "license": "Apache-2.0",
       "summary": "Vercel's chat and message components for AI apps, built on shadcn/ui.",
       "repo": "https://github.com/vercel/ai-elements",
       "install": "npx ai-elements@latest",
+      "needs": [],
       "added": "2026-12-16",
       "stars": 2551,
-      "updated": "2026-12-14",
-      "tags": [
-        "components",
-        "chat",
-        "react"
-      ]
+      "updated": "2026-12-14"
     },
     {
       "slug": "coss-ui",
       "type": "ui",
       "topic": "Design",
+      "tags": [
+        "components",
+        "tailwind"
+      ],
       "name": "coss ui",
       "by": "cosscom",
       "license": "MIT",
       "summary": "The design system of Cal.com. Built on Base UI, and you copy the code into your project.",
       "repo": "https://github.com/cosscom/ui",
       "install": "npx shadcn@latest add @coss/ui",
+      "needs": [],
       "added": "2026-12-16",
       "stars": 11348,
-      "updated": "2026-12-04",
-      "tags": [
-        "components",
-        "tailwind"
-      ]
+      "updated": "2026-12-04"
     },
     {
       "slug": "mattpocock-skills",
       "type": "skill",
+      "topic": "Coding",
+      "tags": [
+        "planning",
+        "testing",
+        "debugging"
+      ],
       "name": "Matt Pocock Skills",
       "by": "mattpocock",
       "license": "MIT",
       "summary": "Small engineering skills for planning, testing, debugging and design that you can pick one at a time.",
       "repo": "https://github.com/mattpocock/skills",
       "install": "claude plugin marketplace add anthropics/claude-plugins-official\nclaude plugin install mattpocock-skills@claude-plugins-official",
-      "topic": "Coding",
       "agents": {
         "codex": "codex plugin marketplace add mattpocock/skills\ncodex plugin add mattpocock-skills@mattpocock",
         "other": "npx skills@latest add mattpocock/skills"
       },
-      "added": "2026-12-16",
-      "stars": 348951,
-      "updated": "2026-12-16",
-      "tags": [
-        "planning",
-        "testing",
-        "debugging"
-      ],
+      "needs": [],
       "next": {
         "say": "Run this once per repository to configure the engineering skills.",
         "run": "/setup-matt-pocock-skills"
-      }
+      },
+      "added": "2026-12-16",
+      "stars": 348951,
+      "updated": "2026-12-16"
     },
     {
       "slug": "vercel-skills-cli",
       "type": "skill",
+      "topic": "Workflow",
+      "tags": [
+        "cli",
+        "skills"
+      ],
       "name": "Skills CLI",
       "by": "vercel-labs",
       "license": "MIT",
       "summary": "The npx skills tool, with a skill that helps your agent find and install other skills.",
       "repo": "https://github.com/vercel-labs/skills",
       "install": "npx skills add vercel-labs/skills",
-      "topic": "Workflow",
-      "added": "2026-12-16",
-      "stars": 43878,
       "needs": [
         "local",
         "network"
       ],
-      "updated": "2026-12-16",
-      "tags": [
-        "cli",
-        "skills"
-      ]
+      "added": "2026-12-16",
+      "stars": 43878,
+      "updated": "2026-12-16"
     },
     {
       "slug": "google-skills",
       "type": "skill",
+      "topic": "Backend and cloud",
+      "tags": [
+        "google",
+        "cloud"
+      ],
       "name": "Google Skills",
       "by": "google",
       "license": "Apache-2.0",
       "summary": "Google's own skills for its products and technologies, including Google Cloud.",
       "repo": "https://github.com/google/skills",
       "install": "npx skills add google/skills",
-      "topic": "Coding",
+      "needs": [
+        "key",
+        "local"
+      ],
       "added": "2026-12-16",
       "stars": 26161,
-      "updated": "2026-12-16",
-      "tags": [
-        "google",
-        "cloud"
-      ]
+      "updated": "2026-12-16"
     },
     {
       "slug": "android-skills",
       "type": "skill",
+      "topic": "Mobile",
+      "tags": [
+        "android",
+        "mobile"
+      ],
       "name": "Android Skills",
       "by": "android",
       "license": "Apache-2.0",
       "summary": "Google's skills for Android development, following its current guidance.",
       "repo": "https://github.com/android/skills",
       "install": "claude plugin marketplace add android/skills\nclaude plugin install android-skills@android-skills",
-      "topic": "Coding",
       "agents": {
         "codex": "codex plugin marketplace add android/skills\ncodex plugin add android-skills@android-skills"
       },
+      "needs": [
+        "local"
+      ],
+      "try": "Make my app UI edge-to-edge.",
       "added": "2026-12-16",
       "stars": 11033,
-      "updated": "2026-12-14",
-      "tags": [
-        "android",
-        "mobile"
-      ]
+      "updated": "2026-12-14"
     },
     {
       "slug": "scientific-skills",
       "type": "skill",
+      "topic": "Writing and research",
+      "tags": [
+        "science",
+        "research",
+        "data-analysis"
+      ],
       "name": "Scientific Agent Skills",
       "by": "K-Dense-AI",
       "license": "MIT",
       "summary": "A large library of skills for research work, from biology and chemistry to data analysis.",
       "repo": "https://github.com/K-Dense-AI/scientific-agent-skills",
       "install": "npx skills add K-Dense-AI/scientific-agent-skills",
-      "topic": "Writing and research",
+      "needs": [
+        "local",
+        "network"
+      ],
       "added": "2026-12-16",
       "stars": 60706,
-      "updated": "2026-12-14",
-      "tags": [
-        "science",
-        "research",
-        "data-analysis"
-      ]
+      "updated": "2026-12-14"
     },
     {
       "slug": "jakubkrehel-skills",
       "type": "skill",
+      "topic": "Design",
+      "tags": [
+        "ui",
+        "design",
+        "animation"
+      ],
       "name": "Interface Skills",
       "by": "jakubkrehel",
       "license": "MIT",
       "summary": "Skills that help your agent get interface details right, such as type, colour and motion.",
       "repo": "https://github.com/jakubkrehel/skills",
       "install": "npx skills add jakubkrehel/skills",
-      "topic": "Design",
+      "needs": [],
       "added": "2026-12-16",
       "stars": 14214,
-      "updated": "2026-12-12",
-      "tags": [
-        "ui",
-        "design",
-        "animation"
-      ]
+      "updated": "2026-12-12"
     },
     {
       "slug": "stitch-skills",
       "type": "skill",
+      "topic": "Design",
+      "tags": [
+        "design",
+        "ui"
+      ],
       "name": "Stitch Skills",
       "by": "google-labs-code",
       "license": "Apache-2.0",
       "summary": "Skills for designing with Google Stitch and turning the screens into code. Needs the Stitch MCP server.",
       "repo": "https://github.com/google-labs-code/stitch-skills",
       "install": "npx skills add google-labs-code/stitch-skills",
-      "topic": "Design",
-      "added": "2026-12-16",
-      "stars": 18241,
       "needs": [
         "key",
         "network"
       ],
-      "updated": "2026-12-15",
-      "tags": [
-        "design",
-        "ui"
-      ]
+      "next": {
+        "say": "Create a Stitch API key and add the stitch MCP server to your agent. The skills need it."
+      },
+      "added": "2026-12-16",
+      "stars": 18241,
+      "updated": "2026-12-15"
     },
     {
       "slug": "archify",
       "type": "skill",
+      "topic": "Design",
+      "tags": [
+        "diagrams",
+        "planning"
+      ],
       "name": "Archify",
       "by": "tt-a1i",
       "license": "Apache-2.0",
       "summary": "Turns an idea, plan or codebase into an interactive diagram or a one-page answer.",
       "repo": "https://github.com/tt-a1i/archify",
       "install": "npx skills add tt-a1i/archify",
-      "topic": "Design",
-      "added": "2026-12-16",
-      "stars": 111255,
       "needs": [
         "local"
       ],
-      "updated": "2026-12-16",
-      "tags": [
-        "diagrams",
-        "planning"
-      ]
+      "try": "Use Archify to diagram a web request: Browser calls the API, the API checks Redis, and a cache miss queries PostgreSQL and fills the cache.",
+      "added": "2026-12-16",
+      "stars": 111255,
+      "updated": "2026-12-16"
     },
     {
       "slug": "skill-creator",
       "type": "plugin",
+      "topic": "Workflow",
+      "tags": [
+        "skills",
+        "testing"
+      ],
       "name": "Skill Creator",
       "by": "anthropics",
       "license": "Apache-2.0",
       "summary": "Helps you write new skills, improve them and test how well they work.",
       "repo": "https://github.com/anthropics/claude-plugins-official",
       "install": "claude plugin marketplace add anthropics/claude-plugins-official\nclaude plugin install skill-creator@claude-plugins-official",
-      "topic": "Workflow",
-      "added": "2026-12-16",
-      "stars": null,
       "needs": [
         "local"
       ],
-      "tags": [
-        "skills",
-        "testing"
-      ]
+      "added": "2026-12-16",
+      "stars": null
     },
     {
       "slug": "feature-dev",
       "type": "plugin",
+      "topic": "Coding",
+      "tags": [
+        "planning",
+        "code-review"
+      ],
       "name": "Feature Dev",
       "by": "anthropics",
       "license": "Apache-2.0",
       "summary": "A step-by-step way to build a feature: read the code, design it, build it and review it.",
       "repo": "https://github.com/anthropics/claude-plugins-official",
       "install": "claude plugin marketplace add anthropics/claude-plugins-official\nclaude plugin install feature-dev@claude-plugins-official",
-      "topic": "Coding",
+      "needs": [],
+      "try": "/feature-dev Add user authentication with OAuth",
       "added": "2026-12-16",
-      "stars": null,
-      "tags": [
-        "planning",
-        "code-review"
-      ]
+      "stars": null
     },
     {
       "slug": "ponytail",
       "type": "plugin",
+      "topic": "Coding",
+      "tags": [
+        "simplicity",
+        "code-quality"
+      ],
       "name": "Ponytail",
       "by": "DietrichGebert",
       "license": "MIT",
       "summary": "Pushes your agent to write the least code that does the job.",
       "repo": "https://github.com/DietrichGebert/ponytail",
       "install": "claude plugin marketplace add DietrichGebert/ponytail\nclaude plugin install ponytail@ponytail",
-      "topic": "Coding",
       "agents": {
         "codex": "codex plugin marketplace add DietrichGebert/ponytail\ncodex plugin add ponytail@ponytail"
       },
-      "added": "2026-12-16",
-      "stars": 214330,
       "needs": [
         "hooks"
       ],
-      "updated": "2026-12-14",
-      "tags": [
-        "simplicity",
-        "code-quality"
-      ]
+      "added": "2026-12-16",
+      "stars": 214330,
+      "updated": "2026-12-14"
     },
     {
       "slug": "i-have-adhd",
       "type": "plugin",
+      "topic": "Workflow",
+      "tags": [
+        "writing",
+        "focus"
+      ],
       "name": "I Have ADHD",
       "by": "ayghri",
       "license": "MIT",
       "summary": "Makes your agent put the answer first and keep replies easy to scan.",
       "repo": "https://github.com/ayghri/i-have-adhd",
       "install": "claude plugin marketplace add ayghri/i-have-adhd\nclaude plugin install i-have-adhd@i-have-adhd",
-      "topic": "Workflow",
-      "added": "2026-12-16",
-      "stars": 66712,
+      "agents": {
+        "codex": "codex plugin marketplace add ayghri/i-have-adhd --ref main\ncodex plugin add i-have-adhd@i-have-adhd",
+        "cursor": "npx skills add ayghri/i-have-adhd -a cursor -y",
+        "other": "npx skills add ayghri/i-have-adhd"
+      },
       "needs": [
         "hooks"
       ],
-      "updated": "2026-12-10",
-      "tags": [
-        "writing",
-        "focus"
-      ]
+      "added": "2026-12-16",
+      "stars": 66712,
+      "updated": "2026-12-10"
     },
     {
       "slug": "claude-mem",
       "type": "plugin",
+      "topic": "Workflow",
+      "tags": [
+        "memory",
+        "context"
+      ],
       "name": "Claude-Mem",
       "by": "thedotmack",
       "license": "Apache-2.0",
       "summary": "Saves what your agent did and brings the useful parts back in later sessions.",
       "repo": "https://github.com/thedotmack/claude-mem",
       "install": "npx claude-mem install",
-      "topic": "Workflow",
-      "added": "2026-12-16",
-      "stars": 123075,
       "needs": [
         "hooks",
-        "local"
-      ],
-      "updated": "2026-12-16",
-      "tags": [
-        "memory",
-        "context"
+        "local",
+        "network"
       ],
       "next": {
         "say": "Optional: memory starts from your second session. This reads the whole repo up front (about 5 minutes).",
         "run": "/learn-codebase"
-      }
+      },
+      "added": "2026-12-16",
+      "stars": 123075,
+      "updated": "2026-12-16"
     },
     {
       "slug": "context-mode",
       "type": "plugin",
+      "topic": "Workflow",
+      "tags": [
+        "context",
+        "tokens"
+      ],
       "name": "Context Mode",
       "by": "mksglu",
       "license": "Elastic-2.0",
       "summary": "Keeps large tool output out of the context window, so long sessions last longer.",
       "repo": "https://github.com/mksglu/context-mode",
       "install": "claude plugin marketplace add mksglu/context-mode\nclaude plugin install context-mode@context-mode",
-      "topic": "Workflow",
       "agents": {
         "codex": "codex plugin marketplace add mksglu/context-mode\ncodex plugin add context-mode@context-mode"
       },
-      "added": "2026-12-16",
-      "stars": 41552,
       "needs": [
         "hooks",
         "local"
       ],
-      "updated": "2026-12-16",
-      "tags": [
-        "context",
-        "tokens"
-      ],
       "next": {
         "say": "Restart your agent, then check that every part passes.",
         "run": "/ctx-doctor"
-      }
+      },
+      "try": "Call ctx_stats and show me the report.",
+      "added": "2026-12-16",
+      "stars": 41552,
+      "updated": "2026-12-16"
     },
     {
       "slug": "codex-plugin",
       "type": "plugin",
+      "topic": "Coding",
+      "tags": [
+        "codex",
+        "code-review"
+      ],
       "name": "Codex for Claude Code",
       "by": "openai",
       "license": "Apache-2.0",
       "summary": "OpenAI's plugin to get a Codex review or hand it a task from Claude Code. Needs a Codex account.",
       "repo": "https://github.com/openai/codex-plugin-cc",
       "install": "claude plugin marketplace add openai/codex-plugin-cc\nclaude plugin install codex@openai-codex",
-      "topic": "Coding",
-      "added": "2026-12-16",
-      "stars": 35962,
       "needs": [
         "key",
         "hooks",
         "local",
         "network"
       ],
-      "updated": "2026-07-08",
-      "tags": [
-        "codex",
-        "code-review"
-      ],
       "next": {
         "say": "Check that Codex is installed and ready.",
         "run": "/codex:setup"
-      }
+      },
+      "try": "/codex:review --background",
+      "added": "2026-12-16",
+      "stars": 35962,
+      "updated": "2026-07-08"
     },
     {
       "slug": "pm-skills",
       "type": "plugin",
+      "topic": "Business and career",
+      "tags": [
+        "product",
+        "research"
+      ],
       "name": "PM Skills",
       "by": "phuryn",
       "license": "MIT",
       "summary": "Product management skills. This installs the one for discovery; the repo has more.",
       "repo": "https://github.com/phuryn/pm-skills",
       "install": "claude plugin marketplace add phuryn/pm-skills\nclaude plugin install pm-product-discovery@pm-skills",
-      "topic": "Writing and research",
+      "agents": {
+        "codex": "codex plugin marketplace add phuryn/pm-skills\ncodex plugin add pm-product-discovery@pm-skills"
+      },
+      "needs": [],
+      "try": "/discover AI-powered meeting summarizer for remote teams",
       "added": "2026-12-16",
       "stars": 28790,
-      "updated": "2026-11-08",
-      "tags": [
-        "product",
-        "research"
-      ]
+      "updated": "2026-11-08"
     },
     {
       "slug": "github-mcp",
       "type": "mcp",
+      "topic": "Coding",
+      "tags": [
+        "github",
+        "git",
+        "pull-requests"
+      ],
       "name": "GitHub MCP Server",
       "by": "github",
       "license": "MIT",
       "summary": "GitHub's official server for repositories, issues and pull requests. Needs a GitHub token.",
       "repo": "https://github.com/github/github-mcp-server",
       "install": "claude plugin marketplace add anthropics/claude-plugins-official\nclaude plugin install github@claude-plugins-official",
-      "topic": "Coding",
-      "added": "2026-12-16",
-      "stars": 35314,
+      "agents": {
+        "codex": "codex mcp add github --url https://api.githubcopilot.com/mcp/ --bearer-token-env-var GITHUB_PAT_TOKEN"
+      },
       "needs": [
         "key",
         "network"
       ],
-      "updated": "2026-12-15",
-      "tags": [
-        "github",
-        "git",
-        "pull-requests"
-      ]
+      "added": "2026-12-16",
+      "stars": 35314,
+      "updated": "2026-12-15"
     },
     {
       "slug": "serena",
       "type": "mcp",
+      "topic": "Docs and code search",
+      "tags": [
+        "code-search",
+        "refactoring"
+      ],
       "name": "Serena",
       "by": "oraios",
       "license": "MIT and GPL-3.0",
       "summary": "Lets your agent find and edit code by symbol, like an IDE does.",
       "repo": "https://github.com/oraios/serena",
       "install": "claude plugin marketplace add anthropics/claude-plugins-official\nclaude plugin install serena@claude-plugins-official",
-      "topic": "Coding",
-      "added": "2026-12-16",
-      "stars": 32292,
       "needs": [
         "local"
       ],
-      "updated": "2026-12-14",
-      "tags": [
-        "code-search",
-        "refactoring"
-      ]
+      "try": "Activate the current dir as project using serena",
+      "added": "2026-12-16",
+      "stars": 32292,
+      "updated": "2026-12-14"
     },
     {
       "slug": "supabase-mcp",
       "type": "mcp",
+      "topic": "Backend and cloud",
+      "tags": [
+        "supabase",
+        "postgres",
+        "database"
+      ],
       "name": "Supabase MCP",
       "by": "supabase",
       "license": "Apache-2.0",
       "summary": "Connects your agent to your Supabase projects. It can change data, so use a test project.",
       "repo": "https://github.com/supabase/mcp",
       "install": "claude plugin marketplace add anthropics/claude-plugins-official\nclaude plugin install supabase@claude-plugins-official",
-      "topic": "Coding",
-      "added": "2026-12-16",
-      "stars": 3060,
       "needs": [
         "key",
         "network"
       ],
-      "updated": "2026-12-16",
-      "tags": [
-        "supabase",
-        "postgres",
-        "database"
-      ]
+      "added": "2026-12-16",
+      "stars": 3060,
+      "updated": "2026-12-16"
     },
     {
       "slug": "sentry",
       "type": "mcp",
+      "topic": "Backend and cloud",
+      "tags": [
+        "errors",
+        "debugging",
+        "monitoring"
+      ],
       "name": "Sentry",
       "by": "getsentry",
       "license": "MIT",
       "summary": "Lets your agent read your Sentry errors and help fix them.",
       "repo": "https://github.com/getsentry/plugin-claude",
       "install": "claude plugin marketplace add anthropics/claude-plugins-official\nclaude plugin install sentry@claude-plugins-official",
-      "topic": "Coding",
-      "added": "2026-12-16",
-      "stars": 4,
+      "agents": {
+        "codex": "codex plugin marketplace add getsentry/plugin-codex\ncodex plugin add sentry@sentry-plugin-marketplace"
+      },
       "needs": [
         "key",
         "network"
       ],
-      "updated": "2026-12-11",
-      "tags": [
-        "errors",
-        "debugging",
-        "monitoring"
-      ]
+      "try": "Fix the recent Sentry errors",
+      "added": "2026-12-16",
+      "stars": 4,
+      "updated": "2026-12-11"
     },
     {
       "slug": "stripe",
       "type": "mcp",
+      "topic": "Backend and cloud",
+      "tags": [
+        "payments"
+      ],
       "name": "Stripe",
       "by": "stripe",
       "license": "MIT",
       "summary": "Stripe's own tools and skills for adding payments.",
       "repo": "https://github.com/stripe/ai",
       "install": "claude plugin marketplace add anthropics/claude-plugins-official\nclaude plugin install stripe@claude-plugins-official",
-      "topic": "Coding",
       "agents": {
-        "codex": "codex plugin add stripe@openai-curated"
+        "codex": "codex plugin add stripe@openai-curated",
+        "cursor": "/add-plugin stripe"
       },
-      "added": "2026-12-16",
-      "stars": 2137,
       "needs": [
         "key",
         "hooks",
         "network"
       ],
-      "updated": "2026-12-15",
-      "tags": [
-        "payments"
-      ]
+      "added": "2026-12-16",
+      "stars": 2137,
+      "updated": "2026-12-15"
     },
     {
       "slug": "cloudflare-mcp",
       "type": "mcp",
+      "topic": "Backend and cloud",
+      "tags": [
+        "cloudflare",
+        "cloud",
+        "deployment"
+      ],
       "name": "Cloudflare MCP",
       "by": "cloudflare",
       "license": "Apache-2.0",
       "summary": "Cloudflare's server for working with its API. It can change your account.",
       "repo": "https://github.com/cloudflare/mcp",
       "install": "claude mcp add --transport http cloudflare-api https://mcp.cloudflare.com/mcp",
-      "topic": "Coding",
-      "added": "2026-12-16",
-      "stars": 1270,
       "needs": [
         "key",
         "network"
       ],
-      "updated": "2026-12-16",
-      "tags": [
-        "cloudflare",
-        "cloud",
-        "deployment"
-      ]
+      "try": "List all my Workers",
+      "added": "2026-12-16",
+      "stars": 1270,
+      "updated": "2026-12-16"
     },
     {
       "slug": "atlassian-mcp",
       "type": "mcp",
+      "topic": "Workflow",
+      "tags": [
+        "jira",
+        "confluence"
+      ],
       "name": "Atlassian MCP",
       "by": "atlassian",
       "license": "Apache-2.0",
       "summary": "Atlassian's official server for Jira and Confluence.",
       "repo": "https://github.com/atlassian/atlassian-mcp-server",
       "install": "claude plugin marketplace add anthropics/claude-plugins-official\nclaude plugin install atlassian@claude-plugins-official",
-      "topic": "Workflow",
-      "added": "2026-12-16",
-      "stars": 1218,
+      "agents": {
+        "codex": "codex mcp add atlassian --url https://mcp.atlassian.com/v2/mcp"
+      },
       "needs": [
         "key",
         "network"
       ],
-      "updated": "2026-12-01",
-      "tags": [
-        "jira",
-        "confluence"
-      ],
       "next": {
         "say": "Sign in to Atlassian from inside a session.",
         "run": "/mcp"
-      }
+      },
+      "try": "Find all open bugs in Project Alpha.",
+      "added": "2026-12-16",
+      "stars": 1218,
+      "updated": "2026-12-01"
     },
     {
       "slug": "firecrawl",
       "type": "mcp",
+      "topic": "Browser",
+      "tags": [
+        "scraping",
+        "search",
+        "web"
+      ],
       "name": "Firecrawl",
       "by": "firecrawl",
       "license": "MIT",
       "summary": "Searches, scrapes and crawls web pages. Needs a Firecrawl account for most uses.",
       "repo": "https://github.com/firecrawl/firecrawl-mcp-server",
       "install": "claude plugin marketplace add anthropics/claude-plugins-official\nclaude plugin install firecrawl@claude-plugins-official",
-      "topic": "Browser",
-      "added": "2026-12-16",
-      "stars": 8072,
       "needs": [
         "key",
         "network"
       ],
-      "updated": "2026-12-16",
-      "tags": [
-        "scraping",
-        "search",
-        "web"
-      ],
-      "try": "List all URLs on example.com."
+      "try": "List all URLs on example.com.",
+      "added": "2026-12-16",
+      "stars": 8072,
+      "updated": "2026-12-16"
     },
     {
       "slug": "exa",
       "type": "mcp",
+      "topic": "Writing and research",
+      "tags": [
+        "search",
+        "web",
+        "research"
+      ],
       "name": "Exa",
       "by": "exa-labs",
       "license": "MIT",
       "summary": "Web search and page fetching made for agents, through Exa's service.",
       "repo": "https://github.com/exa-labs/exa-mcp-server",
       "install": "claude plugin marketplace add anthropics/claude-plugins-official\nclaude plugin install exa@claude-plugins-official",
-      "topic": "Writing and research",
       "agents": {
-        "codex": "codex mcp add exa --url https://mcp.exa.ai/mcp"
+        "codex": "codex mcp add exa --url https://mcp.exa.ai/mcp",
+        "cursor": "{\"mcpServers\": {\"exa\": {\"url\": \"https://mcp.exa.ai/mcp\"}}}"
       },
-      "added": "2026-12-16",
-      "stars": 5340,
       "needs": [
         "network"
       ],
-      "updated": "2026-12-13",
-      "tags": [
-        "search",
-        "web",
-        "research"
-      ]
+      "added": "2026-12-16",
+      "stars": 5340,
+      "updated": "2026-12-13"
     },
     {
       "slug": "mobile-mcp",
       "type": "mcp",
+      "topic": "Mobile",
+      "tags": [
+        "mobile",
+        "testing",
+        "automation"
+      ],
       "name": "Mobile MCP",
       "by": "mobile-next",
       "license": "Apache-2.0",
       "summary": "Lets your agent drive iOS and Android apps on simulators, emulators and real devices.",
       "repo": "https://github.com/mobile-next/mobile-mcp",
       "install": "claude mcp add mobile-mcp -- npx -y @mobilenext/mobile-mcp@latest",
-      "topic": "Coding",
       "agents": {
-        "codex": "codex mcp add mobile-mcp npx @mobilenext/mobile-mcp@latest"
+        "codex": "codex mcp add mobile-mcp npx @mobilenext/mobile-mcp@latest",
+        "cursor": "{\"mcpServers\": {\"mobile-mcp\": {\"command\": \"npx\", \"args\": [\"-y\", \"@mobilenext/mobile-mcp@latest\"]}}}"
       },
-      "added": "2026-12-16",
-      "stars": 11378,
       "needs": [
         "local"
       ],
-      "updated": "2026-12-15",
-      "tags": [
-        "mobile",
-        "testing",
-        "automation"
-      ],
-      "try": "list available devices"
+      "try": "list available devices",
+      "added": "2026-12-16",
+      "stars": 11378,
+      "updated": "2026-12-15"
     },
     {
       "slug": "mobilebuild-mcp",
       "type": "mcp",
+      "topic": "Mobile",
+      "tags": [
+        "ios",
+        "macos",
+        "mobile"
+      ],
       "name": "MobileBuild MCP",
       "by": "getsentry",
       "license": "MIT",
       "summary": "Builds, runs and debugs iOS and macOS apps from your agent. Needs a Mac with Xcode.",
       "repo": "https://github.com/getsentry/MobileBuildMCP",
       "install": "npm install -g mobilebuildmcp@latest",
-      "topic": "Coding",
-      "added": "2026-12-16",
-      "stars": 6656,
       "needs": [
         "local"
       ],
-      "updated": "2026-12-12",
-      "tags": [
-        "ios",
-        "macos",
-        "mobile"
-      ]
+      "added": "2026-12-16",
+      "stars": 6656,
+      "updated": "2026-12-12"
     },
     {
       "slug": "n8n-mcp",
       "type": "mcp",
+      "topic": "Workflow",
+      "tags": [
+        "n8n",
+        "automation",
+        "workflows"
+      ],
       "name": "n8n MCP",
       "by": "czlonkowski",
       "license": "MIT",
       "summary": "Helps your agent build and check n8n workflows. It can edit live workflows if you connect them.",
       "repo": "https://github.com/czlonkowski/n8n-mcp",
       "install": "claude mcp add n8n-mcp -- npx n8n-mcp",
-      "topic": "Workflow",
-      "added": "2026-12-16",
-      "stars": 23409,
       "needs": [
         "local"
       ],
-      "updated": "2026-12-14",
-      "tags": [
-        "n8n",
-        "automation",
-        "workflows"
-      ]
+      "added": "2026-12-16",
+      "stars": 23409,
+      "updated": "2026-12-14"
     },
     {
       "slug": "codebase-memory",
       "type": "mcp",
+      "topic": "Docs and code search",
+      "tags": [
+        "code-search",
+        "context",
+        "memory"
+      ],
       "name": "Codebase Memory",
       "by": "DeusData",
       "license": "MIT",
       "summary": "Indexes your code into a local graph, so your agent can look things up without reading every file.",
       "repo": "https://github.com/DeusData/codebase-memory-mcp",
       "install": "claude plugin marketplace add DeusData/codebase-memory-mcp\nclaude plugin install codebase-memory@codebase-memory",
-      "topic": "Coding",
-      "added": "2026-12-16",
-      "stars": 50073,
       "needs": [
         "local"
       ],
-      "updated": "2026-12-15",
-      "tags": [
-        "code-search",
-        "context",
-        "memory"
-      ]
+      "try": "Index this project",
+      "added": "2026-12-16",
+      "stars": 50073,
+      "updated": "2026-12-15"
     },
     {
       "slug": "mantine",
       "type": "ui",
+      "topic": "Design",
+      "tags": [
+        "components",
+        "react"
+      ],
       "name": "Mantine",
       "by": "mantinedev",
       "license": "MIT",
       "summary": "A full React component library with hooks, forms and charts.",
       "repo": "https://github.com/mantinedev/mantine",
       "install": "npm install @mantine/core @mantine/hooks",
-      "topic": "Design",
+      "needs": [],
       "added": "2026-12-16",
       "stars": 32122,
-      "updated": "2026-12-15",
-      "tags": [
-        "components",
-        "react"
-      ]
+      "updated": "2026-12-15"
     },
     {
       "slug": "chakra-ui",
       "type": "ui",
+      "topic": "Design",
+      "tags": [
+        "components",
+        "react"
+      ],
       "name": "Chakra UI",
       "by": "chakra-ui",
       "license": "MIT",
       "summary": "Accessible React components for building web apps quickly.",
       "repo": "https://github.com/chakra-ui/chakra-ui",
       "install": "npm i @chakra-ui/react @emotion/react",
-      "topic": "Design",
+      "needs": [],
       "added": "2026-12-16",
       "stars": 40803,
-      "updated": "2026-12-16",
-      "tags": [
-        "components",
-        "react"
-      ]
+      "updated": "2026-12-16"
     },
     {
       "slug": "shadcn-vue",
       "type": "ui",
+      "topic": "Design",
+      "tags": [
+        "components",
+        "vue"
+      ],
       "name": "shadcn-vue",
       "by": "unovue",
       "license": "MIT",
       "summary": "The Vue version of shadcn/ui: you copy the components into your project.",
       "repo": "https://github.com/unovue/shadcn-vue",
       "install": "npx shadcn-vue@latest init",
-      "topic": "Design",
+      "needs": [],
       "added": "2026-12-16",
       "stars": 10915,
-      "updated": "2026-12-16",
-      "tags": [
-        "components",
-        "vue"
-      ]
+      "updated": "2026-12-16"
     },
     {
       "slug": "shadcn-svelte",
       "type": "ui",
+      "topic": "Design",
+      "tags": [
+        "components",
+        "svelte"
+      ],
       "name": "shadcn-svelte",
       "by": "huntabyte",
       "license": "MIT",
       "summary": "The Svelte version of shadcn/ui: you copy the components into your project.",
       "repo": "https://github.com/huntabyte/shadcn-svelte",
       "install": "npx shadcn-svelte@latest init",
-      "topic": "Design",
+      "needs": [],
       "added": "2026-12-16",
       "stars": 9289,
-      "updated": "2026-12-15",
-      "tags": [
-        "components",
-        "svelte"
-      ]
+      "updated": "2026-12-15"
     },
     {
       "slug": "rn-reusables",
       "type": "ui",
+      "topic": "Mobile",
+      "tags": [
+        "components",
+        "react-native",
+        "mobile"
+      ],
       "name": "React Native Reusables",
       "by": "founded-labs",
       "license": "MIT",
       "summary": "shadcn/ui style components for React Native and Expo apps.",
       "repo": "https://github.com/founded-labs/react-native-reusables",
       "install": "npx @react-native-reusables/cli@latest init",
-      "topic": "Design",
+      "needs": [],
       "added": "2026-12-16",
       "stars": 8761,
-      "updated": "2026-11-17",
-      "tags": [
-        "components",
-        "react-native",
-        "mobile"
-      ]
+      "updated": "2026-11-17"
     },
     {
       "slug": "cult-ui",
       "type": "ui",
+      "topic": "Design",
+      "tags": [
+        "components",
+        "react",
+        "animation"
+      ],
       "name": "Cult UI",
       "by": "nolly-studio",
       "license": "MIT",
       "summary": "Animated React components you add through the shadcn tool.",
       "repo": "https://github.com/nolly-studio/cult-ui",
       "install": "npx shadcn@latest add @cult-ui/shift-card",
-      "topic": "Design",
+      "needs": [],
       "added": "2026-12-16",
       "stars": 8042,
-      "updated": "2026-10-29",
-      "tags": [
-        "components",
-        "react",
-        "animation"
-      ]
+      "updated": "2026-10-29"
     },
     {
       "slug": "prompt-kit",
       "type": "ui",
+      "topic": "AI chat and voice",
+      "tags": [
+        "components",
+        "chat"
+      ],
       "name": "Prompt Kit",
       "by": "ibelick",
       "license": "MIT",
       "summary": "Ready parts for AI chat screens, such as inputs, messages and streaming text.",
       "repo": "https://github.com/ibelick/prompt-kit",
       "install": "npx shadcn@latest add prompt-kit/prompt-input",
-      "topic": "Coding",
+      "needs": [],
       "added": "2026-12-16",
       "stars": 3211,
-      "updated": "2026-09-28",
-      "tags": [
-        "components",
-        "chat"
-      ]
+      "updated": "2026-09-28"
     },
     {
       "slug": "elevenlabs-ui",
       "type": "ui",
+      "topic": "AI chat and voice",
+      "tags": [
+        "components",
+        "audio",
+        "voice"
+      ],
       "name": "ElevenLabs UI",
       "by": "elevenlabs",
       "license": "MIT",
       "summary": "Components for voice and audio apps, such as players, waveforms and voice buttons.",
       "repo": "https://github.com/elevenlabs/ui",
       "install": "npx @elevenlabs/cli@latest components add orb",
-      "topic": "Coding",
+      "needs": [],
       "added": "2026-12-16",
       "stars": 2511,
-      "updated": "2026-12-11",
-      "tags": [
-        "components",
-        "audio",
-        "voice"
-      ]
+      "updated": "2026-12-11"
     },
     {
       "slug": "career-ops",
       "type": "skill",
+      "topic": "Business and career",
+      "tags": [
+        "jobs",
+        "cv"
+      ],
       "name": "career-ops",
       "by": "career-ops-hq",
       "license": "MIT",
       "summary": "Helps you job hunt: finds openings, scores how well they fit, adjusts your CV and tracks applications. You press submit.",
       "repo": "https://github.com/career-ops-hq/career-ops",
       "install": "npx @santifer/career-ops init",
-      "topic": "Product and projects",
+      "needs": [
+        "local",
+        "network"
+      ],
+      "next": {
+        "say": "Open your AI CLI inside the career-ops folder. It sets up your profile by chat."
+      },
       "added": "2026-12-16",
       "stars": 88885,
-      "needs": [
-        "local"
-      ],
-      "updated": "2026-12-16",
-      "tags": [
-        "jobs",
-        "cv"
-      ]
+      "updated": "2026-12-16"
     },
     {
       "slug": "avoid-ai-writing",
       "type": "skill",
+      "topic": "Writing and research",
+      "tags": [
+        "writing",
+        "editing"
+      ],
       "name": "Avoid AI Writing",
       "by": "conorbronsdon",
       "license": "MIT",
       "summary": "Finds wording that sounds machine-written and rewrites it, or only points it out if you prefer.",
       "repo": "https://github.com/conorbronsdon/avoid-ai-writing",
       "install": "claude plugin marketplace add conorbronsdon/avoid-ai-writing\nclaude plugin install avoid-ai-writing@conorbronsdon-skills",
-      "topic": "Writing and research",
       "agents": {
         "other": "npx skills add conorbronsdon/avoid-ai-writing"
       },
+      "needs": [
+        "local"
+      ],
       "added": "2026-12-16",
       "stars": 6755,
-      "updated": "2026-12-16",
-      "tags": [
-        "writing",
-        "editing"
-      ]
+      "updated": "2026-12-16"
     },
     {
       "slug": "vibesec",
       "type": "skill",
+      "topic": "Security",
+      "tags": [
+        "security",
+        "web"
+      ],
       "name": "VibeSec",
       "by": "BehiSecc",
       "license": "Apache-2.0",
       "summary": "Teaches your agent to spot and avoid common security holes while it builds or reviews a web app.",
       "repo": "https://github.com/BehiSecc/VibeSec-Skill",
       "install": "npx skills add BehiSecc/VibeSec-Skill",
-      "topic": "Security",
+      "needs": [],
+      "try": "Add a webhook callback endpoint and profile avatar upload. Follow VibeSec rules.",
       "added": "2026-12-16",
       "stars": 1459,
-      "updated": "2026-11-26",
-      "tags": [
-        "security",
-        "web"
-      ]
+      "updated": "2026-11-26"
     },
     {
       "slug": "hashicorp-agent-skills",
       "type": "skill",
+      "topic": "Backend and cloud",
+      "tags": [
+        "terraform",
+        "devops",
+        "cloud"
+      ],
       "name": "HashiCorp agent skills",
       "by": "hashicorp",
       "license": "MPL-2.0",
       "summary": "Official guides for Terraform and Packer, tools that set up servers and cloud services from code.",
       "repo": "https://github.com/hashicorp/agent-skills",
       "install": "claude plugin marketplace add hashicorp/agent-skills\nclaude plugin install terraform@hashicorp\nclaude plugin install packer@hashicorp",
-      "topic": "Coding",
       "agents": {
         "other": "npx skills add hashicorp/agent-skills"
       },
+      "needs": [
+        "local"
+      ],
       "added": "2026-12-16",
       "stars": 956,
-      "updated": "2026-11-04",
-      "tags": [
-        "terraform",
-        "devops",
-        "cloud"
-      ]
+      "updated": "2026-11-04"
     },
     {
       "slug": "qdrant-skills",
       "type": "skill",
+      "topic": "Backend and cloud",
+      "tags": [
+        "database",
+        "vector-search"
+      ],
       "name": "Qdrant skills",
       "by": "qdrant",
       "license": "Apache-2.0",
       "summary": "Official advice for Qdrant, a database that searches by meaning: setup, speed, scaling and upgrades.",
       "repo": "https://github.com/qdrant/skills",
       "install": "npx skills add qdrant/skills",
-      "topic": "Data",
+      "needs": [],
+      "try": "I have 50M vectors on a single node and search is slow, should I add more nodes?",
       "added": "2026-12-16",
       "stars": 273,
-      "updated": "2026-12-16",
-      "tags": [
-        "database",
-        "vector-search"
-      ]
+      "updated": "2026-12-16"
     }
   ]
 }

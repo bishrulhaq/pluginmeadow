@@ -1,0 +1,17 @@
+{
+  "slug": "chakra-ui",
+  "type": "ui",
+  "topic": "Design",
+  "tags": [
+    "components",
+    "react"
+  ],
+  "name": "Chakra UI",
+  "by": "chakra-ui",
+  "license": "MIT",
+  "summary": "Accessible React components for building web apps quickly.",
+  "repo": "https://github.com/chakra-ui/chakra-ui",
+  "install": "npm i @chakra-ui/react @emotion/react",
+  "needs": [],
+  "added": "2026-12-16"
+}

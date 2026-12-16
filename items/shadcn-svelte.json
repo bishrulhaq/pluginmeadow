@@ -1,0 +1,17 @@
+{
+  "slug": "shadcn-svelte",
+  "type": "ui",
+  "topic": "Design",
+  "tags": [
+    "components",
+    "svelte"
+  ],
+  "name": "shadcn-svelte",
+  "by": "huntabyte",
+  "license": "MIT",
+  "summary": "The Svelte version of shadcn/ui: you copy the components into your project.",
+  "repo": "https://github.com/huntabyte/shadcn-svelte",
+  "install": "npx shadcn-svelte@latest init",
+  "needs": [],
+  "added": "2026-12-16"
+}

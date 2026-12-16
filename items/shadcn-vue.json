@@ -1,0 +1,17 @@
+{
+  "slug": "shadcn-vue",
+  "type": "ui",
+  "topic": "Design",
+  "tags": [
+    "components",
+    "vue"
+  ],
+  "name": "shadcn-vue",
+  "by": "unovue",
+  "license": "MIT",
+  "summary": "The Vue version of shadcn/ui: you copy the components into your project.",
+  "repo": "https://github.com/unovue/shadcn-vue",
+  "install": "npx shadcn-vue@latest init",
+  "needs": [],
+  "added": "2026-12-16"
+}

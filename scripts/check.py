@@ -1,13 +1,16 @@
-"""Validate catalog.json and keep the list in README.md in step with it.
+"""Validate items/*.json and list.json, and build catalog.json and the list in README.md from them.
 
 python3 scripts/check.py          check (used on pull requests)
-python3 scripts/check.py --write  rewrite the list in README.md
+python3 scripts/check.py --write  also rebuild catalog.json and README.md (a workflow does this on main)
 """
 import datetime
 import json
+import pathlib
 import re
 import sys
 
+FIELDS = {"slug", "type", "topic", "tags", "name", "by", "license", "summary", "repo", "install", "agents",
+          "needs", "next", "try", "added"}
 REQUIRED = ("slug", "type", "topic", "name", "by", "license", "summary", "repo", "install", "added")
 COMMANDS = ("claude plugin marketplace add ", "claude plugin install ", "claude mcp add ",
             "npx ", "npm install ", "npm i ", "agent-browser install",
@@ -50,12 +53,38 @@ def valid_server(text):
         return False
 
 
-with open("catalog.json", encoding="utf-8") as f:
+def load():
+    """The items in the order the catalog already has, then new ones by date. Stars come from the weekly job."""
+    with open("catalog.json", encoding="utf-8") as f:
+        before = {item["slug"]: (place, item) for place, item in enumerate(json.load(f)["items"])}
+    items, problems = [], []
+    for path in sorted(pathlib.Path("items").glob("[!.]*")):
+        try:
+            item = json.loads(path.read_text(encoding="utf-8"))
+        except ValueError as error:
+            problems.append(f"{path}: not valid JSON: {error}")
+            continue
+        if not isinstance(item, dict) or path.name != f"{item.get('slug')}.json":
+            problems.append(f"{path}: the file must be named after its slug, such as my-thing.json")
+            continue
+        if set(item) - FIELDS:
+            problems.append(f"{path}: unknown fields: {', '.join(sorted(set(item) - FIELDS))}")
+        old = before.get(item["slug"], (None, {}))[1]
+        item["stars"] = old.get("stars") if old.get("repo") == item.get("repo") else None
+        if old.get("updated") and old.get("repo") == item.get("repo"):
+            item["updated"] = old["updated"]
+        items.append(item)
+    items.sort(key=lambda i: (0, before[i["slug"]][0], "") if i["slug"] in before else (1, 0, str(i.get("added")) + i["slug"]))
+    return items, problems
+
+
+with open("list.json", encoding="utf-8") as f:
     catalog = json.load(f)
+catalog["items"], errors = load()
 with open("README.md", encoding="utf-8") as f:
     readme = f.read()
 
-errors, slugs, installs = [], set(), {}
+slugs, installs = set(), {}
 for number, item in enumerate(catalog["items"], 1):
     label = item.get("slug") or f"item {number}"
     missing = [k for k in REQUIRED if not isinstance(item.get(k), str) or not item[k].strip()]
@@ -82,7 +111,9 @@ for number, item in enumerate(catalog["items"], 1):
             errors.append(f"{label}: install line not allowed: {line}")
     if not valid_date(item["added"]):
         errors.append(f"{label}: added must be a date like 2026-12-31, not in the future")
-    if not set(item.get("needs", [])) <= {"key", "hooks", "local", "network"}:
+    if "needs" not in item:
+        errors.append(f"{label}: add needs, or [] if you checked and it needs nothing")
+    elif not isinstance(item["needs"], list) or any(n not in ("key", "hooks", "local", "network") for n in item["needs"]):
         errors.append(f"{label}: needs may only hold key, hooks, local, network")
     if "updated" in item and not valid_date(item["updated"]):
         errors.append(f"{label}: updated must be a date like 2026-12-31, not in the future")
@@ -124,12 +155,12 @@ for key, title in catalog["types"].items():
 head, rest = readme.split(START)
 updated = head + START + "\n" + "\n".join(lines) + END + rest.split(END)[1]
 
-if "--write" in sys.argv:
-    with open("README.md", "w", encoding="utf-8") as f:
-        f.write(updated)
-elif updated != readme:
-    errors.append("README.md is out of date: run python3 scripts/check.py --write")
-
 if errors:
     sys.exit("\n".join(errors))
+if "--write" in sys.argv:
+    with open("catalog.json", "w", encoding="utf-8") as f:
+        json.dump(catalog, f, indent=2, ensure_ascii=False)
+        f.write("\n")
+    with open("README.md", "w", encoding="utf-8") as f:
+        f.write(updated)
 print(f"{len(slugs)} projects OK")

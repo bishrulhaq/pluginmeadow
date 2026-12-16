@@ -1,0 +1,17 @@
+{
+  "slug": "coss-ui",
+  "type": "ui",
+  "topic": "Design",
+  "tags": [
+    "components",
+    "tailwind"
+  ],
+  "name": "coss ui",
+  "by": "cosscom",
+  "license": "MIT",
+  "summary": "The design system of Cal.com. Built on Base UI, and you copy the code into your project.",
+  "repo": "https://github.com/cosscom/ui",
+  "install": "npx shadcn@latest add @coss/ui",
+  "needs": [],
+  "added": "2026-12-16"
+}

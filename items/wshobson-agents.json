@@ -1,0 +1,21 @@
+{
+  "slug": "wshobson-agents",
+  "type": "plugin",
+  "topic": "Coding",
+  "tags": [
+    "agents",
+    "collection"
+  ],
+  "name": "Agents by wshobson",
+  "by": "wshobson",
+  "license": "MIT",
+  "summary": "A large set of plugins, agents and skills. Pick only the ones you need.",
+  "repo": "https://github.com/wshobson/agents",
+  "install": "claude plugin marketplace add wshobson/agents\nclaude plugin install python-development@claude-code-workflows",
+  "agents": {
+    "codex": "codex plugin marketplace add wshobson/agents\ncodex plugin add python-development@claude-code-workflows"
+  },
+  "needs": [],
+  "try": "/python-development:python-scaffold Create a FastAPI service with tests",
+  "added": "2026-12-16"
+}

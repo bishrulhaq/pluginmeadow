@@ -1,0 +1,21 @@
+{
+  "slug": "supabase-mcp",
+  "type": "mcp",
+  "topic": "Backend and cloud",
+  "tags": [
+    "supabase",
+    "postgres",
+    "database"
+  ],
+  "name": "Supabase MCP",
+  "by": "supabase",
+  "license": "Apache-2.0",
+  "summary": "Connects your agent to your Supabase projects. It can change data, so use a test project.",
+  "repo": "https://github.com/supabase/mcp",
+  "install": "claude plugin marketplace add anthropics/claude-plugins-official\nclaude plugin install supabase@claude-plugins-official",
+  "needs": [
+    "key",
+    "network"
+  ],
+  "added": "2026-12-16"
+}

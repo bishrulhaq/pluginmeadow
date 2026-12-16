@@ -1,0 +1,20 @@
+{
+  "slug": "diagram-design",
+  "type": "skill",
+  "topic": "Design",
+  "tags": [
+    "diagrams",
+    "docs"
+  ],
+  "name": "Diagram Design",
+  "by": "cathrynlavery",
+  "license": "MIT",
+  "summary": "Draws clean diagrams for articles and docs, such as flowcharts and timelines.",
+  "repo": "https://github.com/cathrynlavery/diagram-design",
+  "install": "npx skills add cathrynlavery/diagram-design",
+  "needs": [
+    "local"
+  ],
+  "try": "Make me an architecture diagram of my app: frontend, backend, database, Redis cache.",
+  "added": "2026-12-16"
+}

@@ -1,0 +1,18 @@
+{
+  "slug": "frontend-design",
+  "type": "plugin",
+  "topic": "Design",
+  "tags": [
+    "ui",
+    "frontend"
+  ],
+  "name": "Frontend Design",
+  "by": "anthropics",
+  "license": "Apache-2.0",
+  "summary": "Helps Claude design interfaces that do not all look the same.",
+  "repo": "https://github.com/anthropics/claude-plugins-official",
+  "install": "claude plugin marketplace add anthropics/claude-plugins-official\nclaude plugin install frontend-design@claude-plugins-official",
+  "needs": [],
+  "try": "Create a dashboard for a music streaming app",
+  "added": "2026-12-16"
+}

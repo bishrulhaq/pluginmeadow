@@ -1,0 +1,24 @@
+{
+  "slug": "obsidian-skills",
+  "type": "skill",
+  "topic": "Writing and research",
+  "tags": [
+    "notes",
+    "obsidian",
+    "markdown"
+  ],
+  "name": "Obsidian Skills",
+  "by": "obsidianmd",
+  "license": "MIT",
+  "summary": "Teaches your agent to work with Obsidian notes, Bases and Canvas files.",
+  "repo": "https://github.com/obsidianmd/obsidian-skills",
+  "install": "claude plugin marketplace add obsidianmd/obsidian-skills\nclaude plugin install obsidian@obsidian-skills",
+  "agents": {
+    "other": "npx skills add https://github.com/obsidianmd/obsidian-skills",
+    "codex": "codex plugin marketplace add obsidianmd/obsidian-skills"
+  },
+  "needs": [
+    "local"
+  ],
+  "added": "2026-12-16"
+}

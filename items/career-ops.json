@@ -1,0 +1,23 @@
+{
+  "slug": "career-ops",
+  "type": "skill",
+  "topic": "Business and career",
+  "tags": [
+    "jobs",
+    "cv"
+  ],
+  "name": "career-ops",
+  "by": "career-ops-hq",
+  "license": "MIT",
+  "summary": "Helps you job hunt: finds openings, scores how well they fit, adjusts your CV and tracks applications. You press submit.",
+  "repo": "https://github.com/career-ops-hq/career-ops",
+  "install": "npx @santifer/career-ops init",
+  "needs": [
+    "local",
+    "network"
+  ],
+  "next": {
+    "say": "Open your AI CLI inside the career-ops folder. It sets up your profile by chat."
+  },
+  "added": "2026-12-16"
+}

@@ -1,0 +1,22 @@
+{
+  "slug": "ponytail",
+  "type": "plugin",
+  "topic": "Coding",
+  "tags": [
+    "simplicity",
+    "code-quality"
+  ],
+  "name": "Ponytail",
+  "by": "DietrichGebert",
+  "license": "MIT",
+  "summary": "Pushes your agent to write the least code that does the job.",
+  "repo": "https://github.com/DietrichGebert/ponytail",
+  "install": "claude plugin marketplace add DietrichGebert/ponytail\nclaude plugin install ponytail@ponytail",
+  "agents": {
+    "codex": "codex plugin marketplace add DietrichGebert/ponytail\ncodex plugin add ponytail@ponytail"
+  },
+  "needs": [
+    "hooks"
+  ],
+  "added": "2026-12-16"
+}

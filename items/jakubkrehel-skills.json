@@ -1,0 +1,18 @@
+{
+  "slug": "jakubkrehel-skills",
+  "type": "skill",
+  "topic": "Design",
+  "tags": [
+    "ui",
+    "design",
+    "animation"
+  ],
+  "name": "Interface Skills",
+  "by": "jakubkrehel",
+  "license": "MIT",
+  "summary": "Skills that help your agent get interface details right, such as type, colour and motion.",
+  "repo": "https://github.com/jakubkrehel/skills",
+  "install": "npx skills add jakubkrehel/skills",
+  "needs": [],
+  "added": "2026-12-16"
+}

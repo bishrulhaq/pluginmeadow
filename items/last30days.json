@@ -1,0 +1,21 @@
+{
+  "slug": "last30days",
+  "type": "skill",
+  "topic": "Writing and research",
+  "tags": [
+    "research",
+    "social"
+  ],
+  "name": "Last 30 Days",
+  "by": "mvanhorn",
+  "license": "MIT",
+  "summary": "Researches what people said about a topic on Reddit, X, YouTube and more.",
+  "repo": "https://github.com/mvanhorn/last30days-skill",
+  "install": "npx skills add mvanhorn/last30days-skill -g",
+  "needs": [
+    "local",
+    "network"
+  ],
+  "try": "/last30days Peter Steinberger",
+  "added": "2026-12-16"
+}

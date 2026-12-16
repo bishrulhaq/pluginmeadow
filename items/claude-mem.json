@@ -1,0 +1,25 @@
+{
+  "slug": "claude-mem",
+  "type": "plugin",
+  "topic": "Workflow",
+  "tags": [
+    "memory",
+    "context"
+  ],
+  "name": "Claude-Mem",
+  "by": "thedotmack",
+  "license": "Apache-2.0",
+  "summary": "Saves what your agent did and brings the useful parts back in later sessions.",
+  "repo": "https://github.com/thedotmack/claude-mem",
+  "install": "npx claude-mem install",
+  "needs": [
+    "hooks",
+    "local",
+    "network"
+  ],
+  "next": {
+    "say": "Optional: memory starts from your second session. This reads the whole repo up front (about 5 minutes).",
+    "run": "/learn-codebase"
+  },
+  "added": "2026-12-16"
+}

@@ -11,7 +11,7 @@ Thank you for adding to the list.
 ## Add a project
 
 1. Fork the repository and make a branch.
-2. Add an entry to `items` in `catalog.json`:
+2. Add one file, `items/my-thing.json`, named after its `slug`:
 
    ```json
    {
@@ -25,13 +25,13 @@ Thank you for adding to the list.
      "summary": "One or two plain sentences, up to 160 characters.",
      "repo": "https://github.com/github-owner/my-thing",
      "install": "npx skills add github-owner/my-thing",
-     "added": "2026-12-31",
-     "stars": null
+     "needs": [],
+     "added": "2026-12-31"
    }
    ```
 
-   `type` is `skill`, `plugin`, `mcp` or `ui`. Reuse an existing `topic` if one fits. `added` is today's date. Put the entry at the end of the list. Add 1 to 4 `tags` (lowercase, such as `browser` or `react`), and reuse existing tags before inventing one. Optionally add `needs`, a list of what using it involves: `key` (needs an API key or account), `hooks` (runs hooks), `local` (runs a program on your computer), `network` (sends your data out). Only list what the project's README or files show. Also optional: `next`, a step needed after installing (`{"say": "...", "run": "/setup"}`), and `try`, a harmless example request. Both must come from the project's own docs.
-3. Run `python3 scripts/check.py --write` to update the README, then `python3 scripts/check.py`.
+   `type` is `skill`, `plugin`, `mcp` or `ui`. Reuse an existing `topic` if one fits. `added` is today's date. Add 1 to 4 `tags` (lowercase, such as `browser` or `react`), and reuse existing tags before inventing one. `needs` lists what using it involves: `key` (needs an API key or account), `hooks` (runs hooks), `local` (runs a program on your computer), `network` (sends your data out). Only list what the project's README or files show, and use `[]` if you checked and none apply. Optional: `next`, a step needed after installing (`{"say": "...", "run": "/setup"}`), and `try`, a harmless example request. Both must come from the project's own docs.
+3. Run `python3 scripts/check.py`. Leave `catalog.json` and the list in `README.md` alone: they are built from `items/` after your pull request is merged, and star counts are filled in every week.
 4. Open a pull request. One project per pull request.
 
 ## Install commands
@@ -59,7 +59,7 @@ A command that starts with `npx` or `npm` is taken to work with any agent. If `i
 
 ## Kits
 
-`kits` in `catalog.json` are small sets for one job. To suggest one, add a `slug`, `name`, `summary` and the `tools` it holds.
+`kits` in `list.json` are small sets for one job. To suggest one, add a `slug`, `name`, `summary` and the `tools` it holds.
 
 ## Remove or fix
 

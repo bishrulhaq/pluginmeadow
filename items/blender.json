@@ -1,0 +1,28 @@
+{
+  "slug": "blender",
+  "type": "mcp",
+  "topic": "Video and 3D",
+  "tags": [
+    "blender",
+    "3d",
+    "rendering"
+  ],
+  "name": "MCP for Blender",
+  "by": "ahujasid",
+  "license": "GPL-3.0",
+  "summary": "Control Blender from your agent; it runs code inside Blender. Install uv first, then add the add-on: uvx mcp-for-blender install-addon",
+  "repo": "https://github.com/ahujasid/mcp-for-blender",
+  "install": "claude mcp add blender uvx mcp-for-blender\nuvx mcp-for-blender install-addon",
+  "agents": {
+    "codex": "codex mcp add blender -- uvx mcp-for-blender\nuvx mcp-for-blender install-addon",
+    "cursor": "{\"mcpServers\": {\"blender\": {\"command\": \"uvx\", \"args\": [\"mcp-for-blender\"]}}}"
+  },
+  "needs": [
+    "local"
+  ],
+  "next": {
+    "say": "In Blender, open Edit, Preferences, Add-ons and enable Interface: MCP for Blender."
+  },
+  "try": "Create a low poly scene in a dungeon, with a dragon guarding a pot of gold",
+  "added": "2026-12-16"
+}

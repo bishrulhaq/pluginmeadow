@@ -1,0 +1,21 @@
+{
+  "slug": "taste-skill",
+  "type": "skill",
+  "topic": "Design",
+  "tags": [
+    "ui",
+    "frontend",
+    "browser"
+  ],
+  "name": "Taste Skill",
+  "by": "Leonxlnx",
+  "license": "MIT",
+  "summary": "Art direction and a browser check, to avoid the generic AI page look.",
+  "repo": "https://github.com/Leonxlnx/taste-skill",
+  "install": "npx skills add https://github.com/Leonxlnx/taste-skill --skill \"design-taste-frontend\"",
+  "needs": [
+    "hooks",
+    "local"
+  ],
+  "added": "2026-12-16"
+}

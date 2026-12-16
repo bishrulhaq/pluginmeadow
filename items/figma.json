@@ -1,0 +1,25 @@
+{
+  "slug": "figma",
+  "type": "mcp",
+  "topic": "Design",
+  "tags": [
+    "figma",
+    "design"
+  ],
+  "name": "Figma MCP",
+  "by": "figma",
+  "license": "Figma Developer Terms",
+  "summary": "Gives your agent the layout and styles of a Figma design. You sign in to Figma in the browser.",
+  "repo": "https://github.com/figma/mcp-server-guide",
+  "install": "claude mcp add --transport http figma https://mcp.figma.com/mcp",
+  "agents": {
+    "codex": "codex mcp add figma --url https://mcp.figma.com/mcp",
+    "cursor": "/add-plugin figma"
+  },
+  "needs": [
+    "key",
+    "network"
+  ],
+  "try": "Get the variable names and values used in this frame.",
+  "added": "2026-12-16"
+}

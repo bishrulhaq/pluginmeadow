@@ -1,0 +1,25 @@
+{
+  "slug": "notion",
+  "type": "mcp",
+  "topic": "Workflow",
+  "tags": [
+    "notion",
+    "docs",
+    "notes"
+  ],
+  "name": "Notion MCP",
+  "by": "makenotion",
+  "license": "MIT",
+  "summary": "Lets your agent search, read and edit your Notion pages. You sign in to Notion in the browser.",
+  "repo": "https://github.com/makenotion/notion-mcp-server",
+  "install": "claude mcp add --transport http notion https://mcp.notion.com/mcp",
+  "agents": {
+    "codex": "codex mcp add notion --url https://mcp.notion.com/mcp",
+    "cursor": "{\"mcpServers\": {\"notion\": {\"url\": \"https://mcp.notion.com/mcp\"}}}"
+  },
+  "needs": [
+    "key",
+    "network"
+  ],
+  "added": "2026-12-16"
+}
