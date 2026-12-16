@@ -11,7 +11,7 @@ People's agents run the install commands in this list, so please report anything
 
 ## How to report
 
-Use [Report a vulnerability](https://github.com/bishrulhaq/toolmeadow/security/advisories/new). Only the maintainer can see it. Please do not open a public issue for a problem that people could still exploit.
+Use [Report a vulnerability](https://github.com/bishrulhaq/pluginmeadow/security/advisories/new). Only the maintainer can see it. Please do not open a public issue for a problem that people could still exploit.
 
 Include the project or file, what happens, and how to see it for yourself. If the report is right, the entry is removed or fixed first and looked into afterwards.
 

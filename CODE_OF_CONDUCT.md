@@ -1,6 +1,6 @@
 # Code of conduct
 
-Toolmeadow is open to everyone. This applies in issues, pull requests and every other space of the project.
+Pluginmeadow is open to everyone. This applies in issues, pull requests and every other space of the project.
 
 ## What we expect
 

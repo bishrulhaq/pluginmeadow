@@ -1,8 +1,8 @@
-# Toolmeadow setup guide (for AI agents)
+# Pluginmeadow setup guide (for AI agents)
 
-A person pasted a link to this page so you can help them set up tools from Toolmeadow.
+A person pasted a link to this page so you can help them set up tools from Pluginmeadow.
 
-1. Fetch the list: https://raw.githubusercontent.com/bishrulhaq/toolmeadow/main/catalog.json
+1. Fetch the list: https://raw.githubusercontent.com/bishrulhaq/pluginmeadow/main/catalog.json
 2. If their message names items by `slug`, use those. If not, ask what they want to do, then offer matching items as choices they can tick. `kits` in the list are ready-made sets; offer one if it fits. Use your question tool if you have one, otherwise a numbered list. Show each name, one line on what it does, who made it and its licence.
 3. Check their setup: which agent you are, and whether `git`, `node` and `npx` are present.
 4. Show every command you plan to run and say what it changes. Wait for a clear yes.
