@@ -1,7 +1,7 @@
 name: Weekly refresh and health check
 on:
   schedule:
-    - cron: "17 3 * * 1"
+    - cron: "17 3 * * 1" # Mondays, 03:17 UTC
   workflow_dispatch:
 permissions:
   contents: write
