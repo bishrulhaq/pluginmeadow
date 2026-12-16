@@ -31,6 +31,10 @@ def valid_date(text):
         return False
 
 
+def plain(text):
+    return isinstance(text, str) and 0 < len(text) <= 160 and not any(c in text for c in "|<>\n")
+
+
 def valid_server(text):
     """Cursor has no install command for MCP servers, so its entry is the JSON for .cursor/mcp.json."""
     try:
@@ -86,6 +90,12 @@ for number, item in enumerate(catalog["items"], 1):
     if (not isinstance(tags, list) or not 1 <= len(tags) <= 4
             or any(not isinstance(t, str) or not re.fullmatch(r"[a-z0-9-]{2,24}", t) for t in tags)):
         errors.append(f"{label}: give 1 to 4 tags, using a-z, 0-9 and hyphens")
+    step = item.get("next")
+    if step is not None and (not isinstance(step, dict) or not set(step) <= {"say", "run"}
+            or not plain(step.get("say")) or ("run" in step and not re.fullmatch(r"/[\w:-]+( [\w.-]+)*", str(step["run"])))):
+        errors.append(f"{label}: next needs a plain 'say' and, if given, one slash command as 'run'")
+    if "try" in item and not plain(item["try"]):
+        errors.append(f"{label}: try must be one plain line, up to 160 characters")
     for agent, command in item.get("agents", {}).items():
         if agent not in AGENTS or not isinstance(command, str):
             errors.append(f"{label}: agents may only hold {', '.join(AGENTS)}")

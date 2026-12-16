@@ -7,7 +7,7 @@ A person pasted a link to this page so you can help them set up tools from Plugi
 3. Check their setup: which agent you are, and whether `git`, `node` and `npx` are present.
 4. Show every command you plan to run and say what it changes. Wait for a clear yes.
 5. Run the commands one at a time. Stop at the first error and show it.
-6. Finish with what was installed, how to try it, and how to remove it.
+6. Finish with what was installed, how to try it, and how to remove it. If an item has `next`, tell them that step. If it has `try`, offer it as an example.
 
 ## Rules
 
