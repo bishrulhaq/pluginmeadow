@@ -1,0 +1,137 @@
+{
+  "version": 1,
+  "types": {
+    "skill": "Skills",
+    "plugin": "Plugins",
+    "3d": "3D scenes"
+  },
+  "items": [
+    {
+      "slug": "placeforge-skill",
+      "type": "skill",
+      "name": "PlaceForge Landmark",
+      "summary": "Give it photos, a map pin and a radius. It rebuilds the place in Blender and as a web 3D viewer.",
+      "image": "previews/placeforge-skill.webp",
+      "repo": "https://github.com/bishrulhaq/placeforge-landmark",
+      "link": "https://bishrulhaq.com/posts/rebuild-any-landmark-in-3d",
+      "install": "git clone https://github.com/bishrulhaq/placeforge-landmark ~/.claude/skills/placeforge-landmark"
+    },
+    {
+      "slug": "placeforge-plugin",
+      "type": "plugin",
+      "name": "PlaceForge for Claude Code",
+      "summary": "The same skill packaged as a Claude Code plugin, so updates come through the marketplace.",
+      "image": "previews/placeforge-plugin.webp",
+      "repo": "https://github.com/bishrulhaq/placeforge-landmark",
+      "install": "/plugin marketplace add bishrulhaq/placeforge-landmark\n/plugin install placeforge-landmark@placeforge"
+    },
+    {
+      "slug": "lotus-tower",
+      "type": "3d",
+      "name": "Lotus Tower, Colombo",
+      "summary": "Orbit it in your browser. Built with PlaceForge on OpenStreetMap data.",
+      "image": "previews/lotus-tower.webp",
+      "link": "https://bishrulhaq.com/demos/lotus-tower-3d.html",
+      "repo": "https://github.com/bishrulhaq/placeforge-landmark/tree/master/examples/lotus-tower"
+    },
+    {
+      "slug": "burj-khalifa",
+      "type": "3d",
+      "name": "Burj Khalifa, Dubai",
+      "summary": "Orbit it in your browser. Built with PlaceForge on OpenStreetMap data.",
+      "image": "previews/burj-khalifa.webp",
+      "link": "https://bishrulhaq.com/demos/burj-khalifa-3d.html",
+      "repo": "https://github.com/bishrulhaq/placeforge-landmark/tree/master/examples/burj-khalifa"
+    },
+    {
+      "slug": "eiffel-tower",
+      "type": "3d",
+      "name": "Eiffel Tower, Paris",
+      "summary": "Orbit it in your browser. Built with PlaceForge on OpenStreetMap data.",
+      "image": "previews/eiffel-tower.webp",
+      "link": "https://bishrulhaq.com/demos/eiffel-tower-3d.html",
+      "repo": "https://github.com/bishrulhaq/placeforge-landmark/tree/master/examples/eiffel-tower"
+    },
+    {
+      "slug": "oriental-pearl",
+      "type": "3d",
+      "name": "Oriental Pearl, Shanghai",
+      "summary": "Orbit it in your browser. Built with PlaceForge on OpenStreetMap data.",
+      "image": "previews/oriental-pearl.webp",
+      "link": "https://bishrulhaq.com/demos/oriental-pearl-3d.html",
+      "repo": "https://github.com/bishrulhaq/placeforge-landmark/tree/master/examples/oriental-pearl"
+    },
+    {
+      "slug": "taj-mahal",
+      "type": "3d",
+      "name": "Taj Mahal, Agra",
+      "summary": "Orbit it in your browser. Built with PlaceForge on OpenStreetMap data.",
+      "image": "previews/taj-mahal.webp",
+      "link": "https://bishrulhaq.com/demos/taj-mahal-3d.html",
+      "repo": "https://github.com/bishrulhaq/placeforge-landmark/tree/master/examples/taj-mahal"
+    },
+    {
+      "slug": "golden-gate-bridge",
+      "type": "3d",
+      "name": "Golden Gate Bridge",
+      "summary": "Orbit it in your browser. Built with PlaceForge on OpenStreetMap data.",
+      "image": "previews/golden-gate-bridge.webp",
+      "link": "https://bishrulhaq.com/demos/golden-gate-bridge-3d.html",
+      "repo": "https://github.com/bishrulhaq/placeforge-landmark/tree/master/examples/golden-gate-bridge"
+    },
+    {
+      "slug": "sydney-opera-house",
+      "type": "3d",
+      "name": "Sydney Opera House",
+      "summary": "Orbit it in your browser. Built with PlaceForge on OpenStreetMap data.",
+      "image": "previews/sydney-opera-house.webp",
+      "link": "https://bishrulhaq.com/demos/sydney-opera-house-3d.html",
+      "repo": "https://github.com/bishrulhaq/placeforge-landmark/tree/master/examples/sydney-opera-house"
+    },
+    {
+      "slug": "petronas-towers",
+      "type": "3d",
+      "name": "Petronas Towers, Kuala Lumpur",
+      "summary": "Orbit it in your browser. Built with PlaceForge on OpenStreetMap data.",
+      "image": "previews/petronas-towers.webp",
+      "link": "https://bishrulhaq.com/demos/petronas-towers-3d.html",
+      "repo": "https://github.com/bishrulhaq/placeforge-landmark/tree/master/examples/petronas-towers"
+    },
+    {
+      "slug": "colosseum",
+      "type": "3d",
+      "name": "Colosseum, Rome",
+      "summary": "Orbit it in your browser. Built with PlaceForge on OpenStreetMap data.",
+      "image": "previews/colosseum.webp",
+      "link": "https://bishrulhaq.com/demos/colosseum-3d.html",
+      "repo": "https://github.com/bishrulhaq/placeforge-landmark/tree/master/examples/colosseum"
+    },
+    {
+      "slug": "montreal-biosphere",
+      "type": "3d",
+      "name": "Montreal Biosphere",
+      "summary": "Orbit it in your browser. Built with PlaceForge on OpenStreetMap data.",
+      "image": "previews/montreal-biosphere.webp",
+      "link": "https://bishrulhaq.com/demos/montreal-biosphere-3d.html",
+      "repo": "https://github.com/bishrulhaq/placeforge-landmark/tree/master/examples/montreal-biosphere"
+    },
+    {
+      "slug": "kiyomizu-dera",
+      "type": "3d",
+      "name": "Kiyomizu-dera, Kyoto",
+      "summary": "Orbit it in your browser. Built with PlaceForge on OpenStreetMap data.",
+      "image": "previews/kiyomizu-dera.webp",
+      "link": "https://bishrulhaq.com/demos/kiyomizu-dera-3d.html",
+      "repo": "https://github.com/bishrulhaq/placeforge-landmark/tree/master/examples/kiyomizu-dera"
+    },
+    {
+      "slug": "machu-picchu",
+      "type": "3d",
+      "name": "Machu Picchu",
+      "summary": "Orbit it in your browser. Built with PlaceForge on OpenStreetMap data.",
+      "image": "previews/machu-picchu.webp",
+      "link": "https://bishrulhaq.com/demos/machu-picchu-3d.html",
+      "repo": "https://github.com/bishrulhaq/placeforge-landmark/tree/master/examples/machu-picchu"
+    }
+  ]
+}
