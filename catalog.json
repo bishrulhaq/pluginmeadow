@@ -3,7 +3,7 @@
   "types": {
     "skill": "Skills",
     "plugin": "Plugins",
-    "mcp": "MCP servers",
+    "mcp": "MCP and tools",
     "ui": "UI kits"
   },
   "items": [
@@ -15,7 +15,9 @@
       "license": "MIT",
       "summary": "A full working method for coding agents: plan first, write tests, then review.",
       "repo": "https://github.com/obra/superpowers",
-      "install": "claude plugin marketplace add anthropics/claude-plugins-official\nclaude plugin install superpowers@claude-plugins-official"
+      "install": "claude plugin marketplace add anthropics/claude-plugins-official\nclaude plugin install superpowers@claude-plugins-official",
+      "topic": "Coding",
+      "stars": 338768
     },
     {
       "slug": "anthropic-skills",
@@ -25,7 +27,9 @@
       "license": "Mixed, see repo",
       "summary": "Anthropic's own skills, including Word, PDF, slides and spreadsheets.",
       "repo": "https://github.com/anthropics/skills",
-      "install": "claude plugin marketplace add anthropics/skills\nclaude plugin install document-skills@anthropic-agent-skills"
+      "install": "claude plugin marketplace add anthropics/skills\nclaude plugin install document-skills@anthropic-agent-skills",
+      "topic": "Writing and research",
+      "stars": 208530
     },
     {
       "slug": "vercel-skills",
@@ -35,7 +39,9 @@
       "license": "See repo",
       "summary": "Vercel's collection of skills for web and React work.",
       "repo": "https://github.com/vercel-labs/agent-skills",
-      "install": "npx skills add vercel-labs/agent-skills"
+      "install": "npx skills add vercel-labs/agent-skills",
+      "topic": "Coding",
+      "stars": 35985
     },
     {
       "slug": "remotion",
@@ -45,7 +51,9 @@
       "license": "See repo",
       "summary": "Teaches your agent to make videos in React with Remotion.",
       "repo": "https://github.com/remotion-dev/skills",
-      "install": "npx skills add remotion-dev/skills"
+      "install": "npx skills add remotion-dev/skills",
+      "topic": "Video and 3D",
+      "stars": 9498
     },
     {
       "slug": "humanizer",
@@ -55,7 +63,9 @@
       "license": "MIT",
       "summary": "Removes the signs of AI writing from your text.",
       "repo": "https://github.com/blader/humanizer",
-      "install": "npx skills add blader/humanizer"
+      "install": "npx skills add blader/humanizer",
+      "topic": "Writing and research",
+      "stars": 81217
     },
     {
       "slug": "frontend-design",
@@ -65,7 +75,9 @@
       "license": "Apache-2.0",
       "summary": "Helps Claude design interfaces that do not all look the same.",
       "repo": "https://github.com/anthropics/claude-plugins-official",
-      "install": "claude plugin marketplace add anthropics/claude-plugins-official\nclaude plugin install frontend-design@claude-plugins-official"
+      "install": "claude plugin marketplace add anthropics/claude-plugins-official\nclaude plugin install frontend-design@claude-plugins-official",
+      "topic": "Design",
+      "stars": null
     },
     {
       "slug": "code-review",
@@ -75,7 +87,9 @@
       "license": "Apache-2.0",
       "summary": "Reviews pull requests with several agents at once.",
       "repo": "https://github.com/anthropics/claude-plugins-official",
-      "install": "claude plugin marketplace add anthropics/claude-plugins-official\nclaude plugin install code-review@claude-plugins-official"
+      "install": "claude plugin marketplace add anthropics/claude-plugins-official\nclaude plugin install code-review@claude-plugins-official",
+      "topic": "Coding",
+      "stars": null
     },
     {
       "slug": "caveman",
@@ -85,7 +99,9 @@
       "license": "Apache-2.0",
       "summary": "Shorter answers and smaller tool output, so you spend fewer tokens.",
       "repo": "https://github.com/JuliusBrussee/caveman",
-      "install": "claude plugin marketplace add JuliusBrussee/caveman\nclaude plugin install caveman@caveman"
+      "install": "claude plugin marketplace add JuliusBrussee/caveman\nclaude plugin install caveman@caveman",
+      "topic": "Workflow",
+      "stars": 126958
     },
     {
       "slug": "playwright",
@@ -95,7 +111,9 @@
       "license": "Apache-2.0",
       "summary": "Lets your agent drive a real browser: click, type and check pages.",
       "repo": "https://github.com/microsoft/playwright-mcp",
-      "install": "claude mcp add playwright npx @playwright/mcp@latest"
+      "install": "claude mcp add playwright npx @playwright/mcp@latest",
+      "topic": "Browser",
+      "stars": 41109
     },
     {
       "slug": "chrome-devtools",
@@ -105,7 +123,9 @@
       "license": "BSD-3-Clause",
       "summary": "Gives your agent the console, network and performance tools of Chrome.",
       "repo": "https://github.com/ChromeDevTools/chrome-devtools-mcp",
-      "install": "claude plugin marketplace add ChromeDevTools/chrome-devtools-mcp\nclaude plugin install chrome-devtools-mcp@chrome-devtools-plugins"
+      "install": "claude plugin marketplace add ChromeDevTools/chrome-devtools-mcp\nclaude plugin install chrome-devtools-mcp@chrome-devtools-plugins",
+      "topic": "Browser",
+      "stars": 63764
     },
     {
       "slug": "context7",
@@ -115,7 +135,9 @@
       "license": "MIT",
       "summary": "Pulls current library docs into the chat, so the code is not out of date.",
       "repo": "https://github.com/upstash/context7",
-      "install": "npx ctx7 setup"
+      "install": "npx ctx7 setup",
+      "topic": "Coding",
+      "stars": 66480
     },
     {
       "slug": "desktop-commander",
@@ -125,7 +147,9 @@
       "license": "MIT",
       "summary": "Terminal control, file search and editing. It can run commands on your machine.",
       "repo": "https://github.com/wonderwhy-er/DesktopCommanderMCP",
-      "install": "claude mcp add --scope user desktop-commander -- npx -y @wonderwhy-er/desktop-commander@latest"
+      "install": "claude mcp add --scope user desktop-commander -- npx -y @wonderwhy-er/desktop-commander@latest",
+      "topic": "Workflow",
+      "stars": 10619
     },
     {
       "slug": "blender",
@@ -135,7 +159,9 @@
       "license": "GPL-3.0",
       "summary": "Control Blender from your agent. Needs the Blender add-on too, and runs code inside Blender.",
       "repo": "https://github.com/ahujasid/mcp-for-blender",
-      "install": "claude mcp add blender uvx mcp-for-blender"
+      "install": "claude mcp add blender uvx mcp-for-blender",
+      "topic": "Video and 3D",
+      "stars": 39336
     },
     {
       "slug": "shadcn",
@@ -145,7 +171,9 @@
       "license": "MIT",
       "summary": "Accessible components whose code lives in your project, yours to change.",
       "repo": "https://github.com/shadcn-ui/ui",
-      "install": "npx shadcn@latest init"
+      "install": "npx shadcn@latest init",
+      "topic": "Design",
+      "stars": 130722
     },
     {
       "slug": "magicui",
@@ -155,7 +183,9 @@
       "license": "MIT",
       "summary": "Animated components and effects for landing pages.",
       "repo": "https://github.com/magicuidesign/magicui",
-      "install": "npx shadcn@latest add @magicui/marquee"
+      "install": "npx shadcn@latest add @magicui/marquee",
+      "topic": "Design",
+      "stars": 24238
     },
     {
       "slug": "react-bits",
@@ -165,7 +195,9 @@
       "license": "MIT + Commons Clause",
       "summary": "Animated text, backgrounds and interactive pieces for React.",
       "repo": "https://github.com/DavidHDev/react-bits",
-      "install": "npx shadcn@latest add @react-bits/SplitText-TS-TW"
+      "install": "npx shadcn@latest add @react-bits/SplitText-TS-TW",
+      "topic": "Design",
+      "stars": 54339
     },
     {
       "slug": "daisyui",
@@ -175,7 +207,81 @@
       "license": "MIT",
       "summary": "Ready-made component classes and themes for Tailwind CSS.",
       "repo": "https://github.com/saadeghi/daisyui",
-      "install": "npm i -D daisyui@latest"
+      "install": "npm i -D daisyui@latest",
+      "topic": "Design",
+      "stars": 43209
+    },
+    {
+      "slug": "ui-ux-pro-max",
+      "type": "skill",
+      "name": "UI UX Pro Max",
+      "by": "nextlevelbuilder",
+      "license": "MIT",
+      "summary": "Design knowledge your agent can search while it builds screens.",
+      "repo": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
+      "install": "claude plugin marketplace add nextlevelbuilder/ui-ux-pro-max-skill\nclaude plugin install ui-ux-pro-max@ui-ux-pro-max-skill",
+      "topic": "Design",
+      "stars": 164254
+    },
+    {
+      "slug": "taste-skill",
+      "type": "skill",
+      "name": "Taste Skill",
+      "by": "Leonxlnx",
+      "license": "MIT",
+      "summary": "Art direction and a browser check, to avoid the generic AI page look.",
+      "repo": "https://github.com/Leonxlnx/taste-skill",
+      "install": "npx skills add https://github.com/Leonxlnx/taste-skill --skill \"design-taste-frontend\"",
+      "topic": "Design",
+      "stars": 129764
+    },
+    {
+      "slug": "last30days",
+      "type": "skill",
+      "name": "Last 30 Days",
+      "by": "mvanhorn",
+      "license": "MIT",
+      "summary": "Researches what people said about a topic on Reddit, X, YouTube and more.",
+      "repo": "https://github.com/mvanhorn/last30days-skill",
+      "install": "npx skills add mvanhorn/last30days-skill -g",
+      "topic": "Writing and research",
+      "stars": 84877
+    },
+    {
+      "slug": "hyperframes",
+      "type": "skill",
+      "name": "HyperFrames",
+      "by": "heygen-com",
+      "license": "Apache-2.0",
+      "summary": "Your agent writes HTML and renders it to MP4 video.",
+      "repo": "https://github.com/heygen-com/hyperframes",
+      "install": "npx skills add heygen-com/hyperframes",
+      "topic": "Video and 3D",
+      "stars": 107397
+    },
+    {
+      "slug": "wshobson-agents",
+      "type": "plugin",
+      "name": "Agents by wshobson",
+      "by": "wshobson",
+      "license": "MIT",
+      "summary": "A large set of plugins, agents and skills. Pick only the ones you need.",
+      "repo": "https://github.com/wshobson/agents",
+      "install": "claude plugin marketplace add wshobson/agents\nclaude plugin install python-development@claude-code-workflows",
+      "topic": "Coding",
+      "stars": 43765
+    },
+    {
+      "slug": "agent-browser",
+      "type": "mcp",
+      "name": "Agent Browser",
+      "by": "vercel-labs",
+      "license": "Apache-2.0",
+      "summary": "A browser your agent controls from the command line.",
+      "repo": "https://github.com/vercel-labs/agent-browser",
+      "install": "npm install -g agent-browser\nagent-browser install",
+      "topic": "Browser",
+      "stars": 56361
     }
   ]
 }
