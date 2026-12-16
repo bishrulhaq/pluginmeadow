@@ -24,11 +24,12 @@ Thank you for adding to the list.
      "summary": "One or two plain sentences, up to 160 characters.",
      "repo": "https://github.com/github-owner/my-thing",
      "install": "npx skills add github-owner/my-thing",
+     "added": "2026-12-31",
      "stars": null
    }
    ```
 
-   `type` is `skill`, `plugin`, `mcp` or `ui`. Reuse an existing `topic` if one fits.
+   `type` is `skill`, `plugin`, `mcp` or `ui`. Reuse an existing `topic` if one fits. `added` is today's date. Put the entry at the end of the list.
 3. Run `python3 scripts/check.py --write` to update the README, then `python3 scripts/check.py`.
 4. Open a pull request. One project per pull request.
 
@@ -39,6 +40,25 @@ People's agents run these, so they are read closely.
 - Copy the command from the project's own README or official docs.
 - One command per line, separated with `\n`. Only `claude plugin`, `claude mcp add`, `npx` and `npm install` are accepted.
 - No pipes, chaining, redirects, `curl | sh`, tokens or keys.
+
+## Other agents
+
+A command that starts with `npx` or `npm` is taken to work with any agent. If `install` starts with `claude`, you can add `agents` with the commands the project gives for others:
+
+```json
+"agents": {
+  "codex": "codex mcp add my-thing -- npx my-thing@latest",
+  "cursor": "{\"mcpServers\": {\"my-thing\": {\"command\": \"npx\", \"args\": [\"my-thing@latest\"]}}}"
+}
+```
+
+- `codex`: `codex plugin`, `codex mcp add` or `npx` commands.
+- `cursor`: an `/add-plugin` or `npx` command, or the JSON for `.cursor/mcp.json`.
+- `other`: an `npx` installer that asks which agent you use.
+
+## Kits
+
+`kits` in `catalog.json` are small sets for one job. To suggest one, add a `slug`, `name`, `summary` and the `tools` it holds.
 
 ## Remove or fix
 

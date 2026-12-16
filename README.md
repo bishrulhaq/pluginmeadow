@@ -21,6 +21,17 @@ Read https://raw.githubusercontent.com/bishrulhaq/toolmeadow/main/AGENT.md and h
 ## The list
 
 <!-- list:start -->
+### Kits
+
+Small sets that work well together.
+
+- **Build a website:** Frontend Design, shadcn/ui, Impeccable, Playwright MCP
+- **Make videos:** Remotion Skills, HyperFrames, MCP for Blender
+- **Build a mobile app:** Figma MCP, Expo Skills, Supabase Skills, Context7
+- **Add an AI chat:** assistant-ui, AI Elements, Vercel Agent Skills, Context7
+- **Ship safer code:** Superpowers, Code Review, Security Guidance, Trail of Bits Skills
+- **Research and write:** Last 30 Days, Anthropic Skills, Humanizer, Obsidian Skills
+
 ### Skills
 
 | Project | What it does | Topic | Licence |

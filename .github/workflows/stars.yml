@@ -1,10 +1,11 @@
-name: Refresh star counts
+name: Weekly refresh and health check
 on:
   schedule:
     - cron: "17 3 * * 1"
   workflow_dispatch:
 permissions:
   contents: write
+  issues: write
 jobs:
   stars:
     runs-on: ubuntu-latest
@@ -15,7 +16,20 @@ jobs:
           GITHUB_TOKEN: ${{ github.token }}
       - run: |
           git diff --quiet && exit 0
+          python3 scripts/check.py
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git commit -am "Refresh star counts"
           git push
+      - name: Open, update or close the issue about unhealthy projects
+        if: always()
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          title="Projects that need a look"
+          number=$(gh issue list --state open --search "\"$title\" in:title author:app/github-actions" --json number --jq '.[0].number // empty')
+          if [ -f problems.md ]; then
+            if [ -n "$number" ]; then gh issue edit "$number" --body-file problems.md; else gh issue create --title "$title" --body-file problems.md; fi
+          elif [ -n "$number" ] && [ "${{ job.status }}" = "success" ]; then
+            gh issue close "$number" --comment "All listed projects look healthy again."
+          fi

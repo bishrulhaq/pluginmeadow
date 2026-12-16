@@ -3,14 +3,46 @@
 python3 scripts/check.py          check (used on pull requests)
 python3 scripts/check.py --write  rewrite the list in README.md
 """
+import datetime
 import json
 import re
 import sys
 
-REQUIRED = ("slug", "type", "topic", "name", "by", "license", "summary", "repo", "install")
+REQUIRED = ("slug", "type", "topic", "name", "by", "license", "summary", "repo", "install", "added")
 COMMANDS = ("claude plugin marketplace add ", "claude plugin install ", "claude mcp add ",
             "npx ", "npm install ", "npm i ", "agent-browser install")
+# Commands for other agents. "other" is for an installer that asks which agent you use.
+AGENTS = {
+    "codex": ("codex plugin marketplace add ", "codex plugin add ", "codex mcp add ", "npx "),
+    "cursor": ("/add-plugin ", "npx "),
+    "other": ("npx ",),
+}
+UNSAFE = r"[;&|`$<>\\]"
 START, END = "<!-- list:start -->", "<!-- list:end -->"
+
+
+
+def valid_date(text):
+    try:
+        return datetime.date.fromisoformat(text) <= datetime.date.today() + datetime.timedelta(days=1)
+    except ValueError:
+        return False
+
+
+def valid_server(text):
+    """Cursor has no install command for MCP servers, so its entry is the JSON for .cursor/mcp.json."""
+    try:
+        servers = json.loads(text)["mcpServers"]
+        for server in servers.values():
+            parts = [server["url"]] if set(server) == {"url"} else server["args"]
+            known = server.get("url", "").startswith("https://") or (
+                set(server) == {"command", "args"} and server["command"] in ("npx", "uvx"))
+            if not known or any(not isinstance(p, str) or re.search(UNSAFE, p) for p in parts):
+                return False
+        return len(servers) == 1
+    except (ValueError, KeyError, TypeError, AttributeError):
+        return False
+
 
 with open("catalog.json", encoding="utf-8") as f:
     catalog = json.load(f)
@@ -40,10 +72,30 @@ for number, item in enumerate(catalog["items"], 1):
     installs[item["install"]] = label
     # People's agents run these lines, so only known installers and no shell tricks.
     for line in item["install"].split("\n"):
-        if not line.startswith(COMMANDS) or re.search(r"[;&|`$<>\\]", line):
+        if not line.startswith(COMMANDS) or re.search(UNSAFE, line):
             errors.append(f"{label}: install line not allowed: {line}")
+    if not valid_date(item["added"]):
+        errors.append(f"{label}: added must be a date like 2026-12-31, not in the future")
+    for agent, command in item.get("agents", {}).items():
+        if agent not in AGENTS or not isinstance(command, str):
+            errors.append(f"{label}: agents may only hold {', '.join(AGENTS)}")
+        elif not (agent == "cursor" and valid_server(command)):
+            for line in command.split("\n"):
+                if not line.startswith(AGENTS[agent]) or re.search(UNSAFE, line):
+                    errors.append(f"{label}: {agent} line not allowed: {line}")
 
-lines = []
+kit_slugs = [kit["slug"] for kit in catalog["kits"]]
+if len(kit_slugs) != len(set(kit_slugs)):
+    errors.append("kits: a slug is used twice")
+for kit in catalog["kits"]:
+    unknown = [slug for slug in kit["tools"] if slug not in slugs]
+    if unknown or len(kit["tools"]) < 2:
+        errors.append(f"kit {kit['slug']}: needs two or more listed projects, unknown: {', '.join(unknown) or 'none'}")
+
+names = {i.get("slug"): i.get("name") for i in catalog["items"]}
+lines = ["### Kits", "", "Small sets that work well together.", ""]
+lines += [f"- **{kit['name']}:** {', '.join(str(names.get(slug, slug)) for slug in kit['tools'])}" for kit in catalog["kits"]]
+lines.append("")
 for key, title in catalog["types"].items():
     lines += [f"### {title}", "", "| Project | What it does | Topic | Licence |", "| --- | --- | --- | --- |"]
     lines += [f"| [{i['name']}]({i['repo']}) by {i['by']} | {i['summary']} | {i['topic']} | {i['license']} |"
