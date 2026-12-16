@@ -17,7 +17,7 @@
       "repo": "https://github.com/obra/superpowers",
       "install": "claude plugin marketplace add anthropics/claude-plugins-official\nclaude plugin install superpowers@claude-plugins-official",
       "topic": "Coding",
-      "stars": 338768
+      "stars": 338777
     },
     {
       "slug": "anthropic-skills",
@@ -29,7 +29,7 @@
       "repo": "https://github.com/anthropics/skills",
       "install": "claude plugin marketplace add anthropics/skills\nclaude plugin install document-skills@anthropic-agent-skills",
       "topic": "Writing and research",
-      "stars": 208530
+      "stars": 208538
     },
     {
       "slug": "vercel-skills",
@@ -65,7 +65,7 @@
       "repo": "https://github.com/blader/humanizer",
       "install": "npx skills add blader/humanizer",
       "topic": "Writing and research",
-      "stars": 81217
+      "stars": 81218
     },
     {
       "slug": "frontend-design",
@@ -101,7 +101,7 @@
       "repo": "https://github.com/JuliusBrussee/caveman",
       "install": "claude plugin marketplace add JuliusBrussee/caveman\nclaude plugin install caveman@caveman",
       "topic": "Workflow",
-      "stars": 126958
+      "stars": 126961
     },
     {
       "slug": "playwright",
@@ -113,7 +113,7 @@
       "repo": "https://github.com/microsoft/playwright-mcp",
       "install": "claude mcp add playwright npx @playwright/mcp@latest",
       "topic": "Browser",
-      "stars": 41109
+      "stars": 41111
     },
     {
       "slug": "chrome-devtools",
@@ -125,7 +125,7 @@
       "repo": "https://github.com/ChromeDevTools/chrome-devtools-mcp",
       "install": "claude plugin marketplace add ChromeDevTools/chrome-devtools-mcp\nclaude plugin install chrome-devtools-mcp@chrome-devtools-plugins",
       "topic": "Browser",
-      "stars": 63764
+      "stars": 63766
     },
     {
       "slug": "context7",
@@ -161,7 +161,7 @@
       "repo": "https://github.com/ahujasid/mcp-for-blender",
       "install": "claude mcp add blender uvx mcp-for-blender",
       "topic": "Video and 3D",
-      "stars": 39336
+      "stars": 39339
     },
     {
       "slug": "shadcn",
@@ -173,7 +173,7 @@
       "repo": "https://github.com/shadcn-ui/ui",
       "install": "npx shadcn@latest init",
       "topic": "Design",
-      "stars": 130722
+      "stars": 130723
     },
     {
       "slug": "magicui",
@@ -197,7 +197,7 @@
       "repo": "https://github.com/DavidHDev/react-bits",
       "install": "npx shadcn@latest add @react-bits/SplitText-TS-TW",
       "topic": "Design",
-      "stars": 54339
+      "stars": 54340
     },
     {
       "slug": "daisyui",
@@ -221,7 +221,7 @@
       "repo": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
       "install": "claude plugin marketplace add nextlevelbuilder/ui-ux-pro-max-skill\nclaude plugin install ui-ux-pro-max@ui-ux-pro-max-skill",
       "topic": "Design",
-      "stars": 164254
+      "stars": 164261
     },
     {
       "slug": "taste-skill",
@@ -245,7 +245,7 @@
       "repo": "https://github.com/mvanhorn/last30days-skill",
       "install": "npx skills add mvanhorn/last30days-skill -g",
       "topic": "Writing and research",
-      "stars": 84877
+      "stars": 84880
     },
     {
       "slug": "hyperframes",
@@ -257,7 +257,7 @@
       "repo": "https://github.com/heygen-com/hyperframes",
       "install": "npx skills add heygen-com/hyperframes",
       "topic": "Video and 3D",
-      "stars": 107397
+      "stars": 107409
     },
     {
       "slug": "wshobson-agents",
@@ -281,7 +281,7 @@
       "repo": "https://github.com/vercel-labs/agent-browser",
       "install": "npm install -g agent-browser\nagent-browser install",
       "topic": "Browser",
-      "stars": 56361
+      "stars": 56363
     }
   ]
 }
