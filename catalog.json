@@ -1,137 +1,181 @@
 {
-  "version": 1,
+  "version": 2,
   "types": {
     "skill": "Skills",
     "plugin": "Plugins",
-    "3d": "3D scenes"
+    "mcp": "MCP servers",
+    "ui": "UI kits"
   },
   "items": [
     {
-      "slug": "placeforge-skill",
+      "slug": "superpowers",
       "type": "skill",
-      "name": "PlaceForge Landmark",
-      "summary": "Give it photos, a map pin and a radius. It rebuilds the place in Blender and as a web 3D viewer.",
-      "image": "previews/placeforge-skill.webp",
-      "repo": "https://github.com/bishrulhaq/placeforge-landmark",
-      "link": "https://bishrulhaq.com/posts/rebuild-any-landmark-in-3d",
-      "install": "git clone https://github.com/bishrulhaq/placeforge-landmark ~/.claude/skills/placeforge-landmark"
+      "name": "Superpowers",
+      "by": "obra",
+      "license": "MIT",
+      "summary": "A full working method for coding agents: plan first, write tests, then review.",
+      "repo": "https://github.com/obra/superpowers",
+      "install": "claude plugin marketplace add anthropics/claude-plugins-official\nclaude plugin install superpowers@claude-plugins-official"
     },
     {
-      "slug": "placeforge-plugin",
+      "slug": "anthropic-skills",
+      "type": "skill",
+      "name": "Anthropic Skills",
+      "by": "anthropics",
+      "license": "Mixed, see repo",
+      "summary": "Anthropic's own skills, including Word, PDF, slides and spreadsheets.",
+      "repo": "https://github.com/anthropics/skills",
+      "install": "claude plugin marketplace add anthropics/skills\nclaude plugin install document-skills@anthropic-agent-skills"
+    },
+    {
+      "slug": "vercel-skills",
+      "type": "skill",
+      "name": "Vercel Agent Skills",
+      "by": "vercel-labs",
+      "license": "See repo",
+      "summary": "Vercel's collection of skills for web and React work.",
+      "repo": "https://github.com/vercel-labs/agent-skills",
+      "install": "npx skills add vercel-labs/agent-skills"
+    },
+    {
+      "slug": "remotion",
+      "type": "skill",
+      "name": "Remotion Skills",
+      "by": "remotion-dev",
+      "license": "See repo",
+      "summary": "Teaches your agent to make videos in React with Remotion.",
+      "repo": "https://github.com/remotion-dev/skills",
+      "install": "npx skills add remotion-dev/skills"
+    },
+    {
+      "slug": "humanizer",
+      "type": "skill",
+      "name": "Humanizer",
+      "by": "blader",
+      "license": "MIT",
+      "summary": "Removes the signs of AI writing from your text.",
+      "repo": "https://github.com/blader/humanizer",
+      "install": "npx skills add blader/humanizer"
+    },
+    {
+      "slug": "frontend-design",
       "type": "plugin",
-      "name": "PlaceForge for Claude Code",
-      "summary": "The same skill packaged as a Claude Code plugin, so updates come through the marketplace.",
-      "image": "previews/placeforge-plugin.webp",
-      "repo": "https://github.com/bishrulhaq/placeforge-landmark",
-      "install": "/plugin marketplace add bishrulhaq/placeforge-landmark\n/plugin install placeforge-landmark@placeforge"
+      "name": "Frontend Design",
+      "by": "anthropics",
+      "license": "Apache-2.0",
+      "summary": "Helps Claude design interfaces that do not all look the same.",
+      "repo": "https://github.com/anthropics/claude-plugins-official",
+      "install": "claude plugin marketplace add anthropics/claude-plugins-official\nclaude plugin install frontend-design@claude-plugins-official"
     },
     {
-      "slug": "lotus-tower",
-      "type": "3d",
-      "name": "Lotus Tower, Colombo",
-      "summary": "Orbit it in your browser. Built with PlaceForge on OpenStreetMap data.",
-      "image": "previews/lotus-tower.webp",
-      "link": "https://bishrulhaq.com/demos/lotus-tower-3d.html",
-      "repo": "https://github.com/bishrulhaq/placeforge-landmark/tree/master/examples/lotus-tower"
+      "slug": "code-review",
+      "type": "plugin",
+      "name": "Code Review",
+      "by": "anthropics",
+      "license": "Apache-2.0",
+      "summary": "Reviews pull requests with several agents at once.",
+      "repo": "https://github.com/anthropics/claude-plugins-official",
+      "install": "claude plugin marketplace add anthropics/claude-plugins-official\nclaude plugin install code-review@claude-plugins-official"
     },
     {
-      "slug": "burj-khalifa",
-      "type": "3d",
-      "name": "Burj Khalifa, Dubai",
-      "summary": "Orbit it in your browser. Built with PlaceForge on OpenStreetMap data.",
-      "image": "previews/burj-khalifa.webp",
-      "link": "https://bishrulhaq.com/demos/burj-khalifa-3d.html",
-      "repo": "https://github.com/bishrulhaq/placeforge-landmark/tree/master/examples/burj-khalifa"
+      "slug": "caveman",
+      "type": "plugin",
+      "name": "Caveman",
+      "by": "JuliusBrussee",
+      "license": "Apache-2.0",
+      "summary": "Shorter answers and smaller tool output, so you spend fewer tokens.",
+      "repo": "https://github.com/JuliusBrussee/caveman",
+      "install": "claude plugin marketplace add JuliusBrussee/caveman\nclaude plugin install caveman@caveman"
     },
     {
-      "slug": "eiffel-tower",
-      "type": "3d",
-      "name": "Eiffel Tower, Paris",
-      "summary": "Orbit it in your browser. Built with PlaceForge on OpenStreetMap data.",
-      "image": "previews/eiffel-tower.webp",
-      "link": "https://bishrulhaq.com/demos/eiffel-tower-3d.html",
-      "repo": "https://github.com/bishrulhaq/placeforge-landmark/tree/master/examples/eiffel-tower"
+      "slug": "playwright",
+      "type": "mcp",
+      "name": "Playwright MCP",
+      "by": "microsoft",
+      "license": "Apache-2.0",
+      "summary": "Lets your agent drive a real browser: click, type and check pages.",
+      "repo": "https://github.com/microsoft/playwright-mcp",
+      "install": "claude mcp add playwright npx @playwright/mcp@latest"
     },
     {
-      "slug": "oriental-pearl",
-      "type": "3d",
-      "name": "Oriental Pearl, Shanghai",
-      "summary": "Orbit it in your browser. Built with PlaceForge on OpenStreetMap data.",
-      "image": "previews/oriental-pearl.webp",
-      "link": "https://bishrulhaq.com/demos/oriental-pearl-3d.html",
-      "repo": "https://github.com/bishrulhaq/placeforge-landmark/tree/master/examples/oriental-pearl"
+      "slug": "chrome-devtools",
+      "type": "mcp",
+      "name": "Chrome DevTools MCP",
+      "by": "ChromeDevTools",
+      "license": "BSD-3-Clause",
+      "summary": "Gives your agent the console, network and performance tools of Chrome.",
+      "repo": "https://github.com/ChromeDevTools/chrome-devtools-mcp",
+      "install": "claude plugin marketplace add ChromeDevTools/chrome-devtools-mcp\nclaude plugin install chrome-devtools-mcp@chrome-devtools-plugins"
     },
     {
-      "slug": "taj-mahal",
-      "type": "3d",
-      "name": "Taj Mahal, Agra",
-      "summary": "Orbit it in your browser. Built with PlaceForge on OpenStreetMap data.",
-      "image": "previews/taj-mahal.webp",
-      "link": "https://bishrulhaq.com/demos/taj-mahal-3d.html",
-      "repo": "https://github.com/bishrulhaq/placeforge-landmark/tree/master/examples/taj-mahal"
+      "slug": "context7",
+      "type": "mcp",
+      "name": "Context7",
+      "by": "upstash",
+      "license": "MIT",
+      "summary": "Pulls current library docs into the chat, so the code is not out of date.",
+      "repo": "https://github.com/upstash/context7",
+      "install": "npx ctx7 setup"
     },
     {
-      "slug": "golden-gate-bridge",
-      "type": "3d",
-      "name": "Golden Gate Bridge",
-      "summary": "Orbit it in your browser. Built with PlaceForge on OpenStreetMap data.",
-      "image": "previews/golden-gate-bridge.webp",
-      "link": "https://bishrulhaq.com/demos/golden-gate-bridge-3d.html",
-      "repo": "https://github.com/bishrulhaq/placeforge-landmark/tree/master/examples/golden-gate-bridge"
+      "slug": "desktop-commander",
+      "type": "mcp",
+      "name": "Desktop Commander",
+      "by": "wonderwhy-er",
+      "license": "MIT",
+      "summary": "Terminal control, file search and editing. It can run commands on your machine.",
+      "repo": "https://github.com/wonderwhy-er/DesktopCommanderMCP",
+      "install": "claude mcp add --scope user desktop-commander -- npx -y @wonderwhy-er/desktop-commander@latest"
     },
     {
-      "slug": "sydney-opera-house",
-      "type": "3d",
-      "name": "Sydney Opera House",
-      "summary": "Orbit it in your browser. Built with PlaceForge on OpenStreetMap data.",
-      "image": "previews/sydney-opera-house.webp",
-      "link": "https://bishrulhaq.com/demos/sydney-opera-house-3d.html",
-      "repo": "https://github.com/bishrulhaq/placeforge-landmark/tree/master/examples/sydney-opera-house"
+      "slug": "blender",
+      "type": "mcp",
+      "name": "MCP for Blender",
+      "by": "ahujasid",
+      "license": "GPL-3.0",
+      "summary": "Control Blender from your agent. Needs the Blender add-on too, and runs code inside Blender.",
+      "repo": "https://github.com/ahujasid/mcp-for-blender",
+      "install": "claude mcp add blender uvx mcp-for-blender"
     },
     {
-      "slug": "petronas-towers",
-      "type": "3d",
-      "name": "Petronas Towers, Kuala Lumpur",
-      "summary": "Orbit it in your browser. Built with PlaceForge on OpenStreetMap data.",
-      "image": "previews/petronas-towers.webp",
-      "link": "https://bishrulhaq.com/demos/petronas-towers-3d.html",
-      "repo": "https://github.com/bishrulhaq/placeforge-landmark/tree/master/examples/petronas-towers"
+      "slug": "shadcn",
+      "type": "ui",
+      "name": "shadcn/ui",
+      "by": "shadcn-ui",
+      "license": "MIT",
+      "summary": "Accessible components whose code lives in your project, yours to change.",
+      "repo": "https://github.com/shadcn-ui/ui",
+      "install": "npx shadcn@latest init"
     },
     {
-      "slug": "colosseum",
-      "type": "3d",
-      "name": "Colosseum, Rome",
-      "summary": "Orbit it in your browser. Built with PlaceForge on OpenStreetMap data.",
-      "image": "previews/colosseum.webp",
-      "link": "https://bishrulhaq.com/demos/colosseum-3d.html",
-      "repo": "https://github.com/bishrulhaq/placeforge-landmark/tree/master/examples/colosseum"
+      "slug": "magicui",
+      "type": "ui",
+      "name": "Magic UI",
+      "by": "magicuidesign",
+      "license": "MIT",
+      "summary": "Animated components and effects for landing pages.",
+      "repo": "https://github.com/magicuidesign/magicui",
+      "install": "npx shadcn@latest add @magicui/marquee"
     },
     {
-      "slug": "montreal-biosphere",
-      "type": "3d",
-      "name": "Montreal Biosphere",
-      "summary": "Orbit it in your browser. Built with PlaceForge on OpenStreetMap data.",
-      "image": "previews/montreal-biosphere.webp",
-      "link": "https://bishrulhaq.com/demos/montreal-biosphere-3d.html",
-      "repo": "https://github.com/bishrulhaq/placeforge-landmark/tree/master/examples/montreal-biosphere"
+      "slug": "react-bits",
+      "type": "ui",
+      "name": "React Bits",
+      "by": "DavidHDev",
+      "license": "MIT + Commons Clause",
+      "summary": "Animated text, backgrounds and interactive pieces for React.",
+      "repo": "https://github.com/DavidHDev/react-bits",
+      "install": "npx shadcn@latest add @react-bits/SplitText-TS-TW"
     },
     {
-      "slug": "kiyomizu-dera",
-      "type": "3d",
-      "name": "Kiyomizu-dera, Kyoto",
-      "summary": "Orbit it in your browser. Built with PlaceForge on OpenStreetMap data.",
-      "image": "previews/kiyomizu-dera.webp",
-      "link": "https://bishrulhaq.com/demos/kiyomizu-dera-3d.html",
-      "repo": "https://github.com/bishrulhaq/placeforge-landmark/tree/master/examples/kiyomizu-dera"
-    },
-    {
-      "slug": "machu-picchu",
-      "type": "3d",
-      "name": "Machu Picchu",
-      "summary": "Orbit it in your browser. Built with PlaceForge on OpenStreetMap data.",
-      "image": "previews/machu-picchu.webp",
-      "link": "https://bishrulhaq.com/demos/machu-picchu-3d.html",
-      "repo": "https://github.com/bishrulhaq/placeforge-landmark/tree/master/examples/machu-picchu"
+      "slug": "daisyui",
+      "type": "ui",
+      "name": "daisyUI",
+      "by": "saadeghi",
+      "license": "MIT",
+      "summary": "Ready-made component classes and themes for Tailwind CSS.",
+      "repo": "https://github.com/saadeghi/daisyui",
+      "install": "npm i -D daisyui@latest"
     }
   ]
 }

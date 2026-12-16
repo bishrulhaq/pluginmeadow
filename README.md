@@ -1,29 +1,30 @@
 # Workbench
 
-Skills, plugins and interactive 3D scenes I have built, shown live at [bishrulhaq.com/workbench](https://bishrulhaq.com/workbench).
+A hand-picked list of skills, plugins, MCP servers and UI kits for coding agents. Browse it at [bishrulhaq.com/workbench](https://bishrulhaq.com/workbench).
 
-The page reads `catalog.json` from the `main` branch of this repository and caches it for ten minutes, so a push here updates the site without a deploy.
+## Let your agent set it up
 
-## Add an item
+Paste this into Claude Code or another agent:
 
-1. Put a 1200 px wide WebP in `previews/`.
-2. Add an entry to `items` in `catalog.json`:
+```
+Read https://raw.githubusercontent.com/bishrulhaq/workbench/main/AGENT.md and help me choose and set up tools.
+```
+
+## Add a project
+
+Add an entry to `items` in `catalog.json`. The site picks it up within ten minutes, with no deploy.
 
 ```json
 {
   "slug": "my-thing",
   "type": "skill",
   "name": "My thing",
+  "by": "github-owner",
+  "license": "MIT",
   "summary": "One or two plain sentences.",
-  "image": "previews/my-thing.webp",
-  "repo": "https://github.com/bishrulhaq/my-thing",
-  "link": "https://bishrulhaq.com/posts/my-thing",
-  "install": "the command to install it"
+  "repo": "https://github.com/github-owner/my-thing",
+  "install": "the command from its README"
 }
 ```
 
-`repo`, `link` and `install` are optional. A new `type` also needs a label in `types`.
-
-## Credits
-
-Scene previews use map data © OpenStreetMap contributors.
+All projects belong to their authors and carry their own licences. Nothing is copied here; the list only links to them.
