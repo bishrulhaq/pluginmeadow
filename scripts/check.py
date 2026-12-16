@@ -76,6 +76,10 @@ for number, item in enumerate(catalog["items"], 1):
             errors.append(f"{label}: install line not allowed: {line}")
     if not valid_date(item["added"]):
         errors.append(f"{label}: added must be a date like 2026-12-31, not in the future")
+    if not set(item.get("needs", [])) <= {"key", "hooks", "local", "network"}:
+        errors.append(f"{label}: needs may only hold key, hooks, local, network")
+    if "updated" in item and not valid_date(item["updated"]):
+        errors.append(f"{label}: updated must be a date like 2026-12-31, not in the future")
     for agent, command in item.get("agents", {}).items():
         if agent not in AGENTS or not isinstance(command, str):
             errors.append(f"{label}: agents may only hold {', '.join(AGENTS)}")

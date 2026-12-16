@@ -55,6 +55,7 @@ for item in catalog["items"]:
         item["stars"] = None
     elif seen[repo]:
         item["stars"] = seen[repo]["stargazers_count"]
+        item["updated"] = seen[repo]["pushed_at"][:10]
 
 # The workflow turns this file into an issue
 if problems:

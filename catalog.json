@@ -121,7 +121,11 @@
         "cursor": "/add-plugin superpowers"
       },
       "added": "2026-12-16",
-      "stars": 338922
+      "stars": 338922,
+      "needs": [
+        "hooks"
+      ],
+      "updated": "2026-12-15"
     },
     {
       "slug": "anthropic-skills",
@@ -134,7 +138,11 @@
       "install": "claude plugin marketplace add anthropics/skills\nclaude plugin install document-skills@anthropic-agent-skills",
       "topic": "Writing and research",
       "added": "2026-12-16",
-      "stars": 208582
+      "stars": 208582,
+      "needs": [
+        "local"
+      ],
+      "updated": "2026-12-04"
     },
     {
       "slug": "vercel-skills",
@@ -147,7 +155,8 @@
       "install": "npx skills add vercel-labs/agent-skills",
       "topic": "Coding",
       "added": "2026-12-16",
-      "stars": 35993
+      "stars": 35993,
+      "updated": "2026-12-11"
     },
     {
       "slug": "remotion",
@@ -160,7 +169,8 @@
       "install": "npx skills add remotion-dev/skills",
       "topic": "Video and 3D",
       "added": "2026-12-16",
-      "stars": 9519
+      "stars": 9519,
+      "updated": "2026-12-14"
     },
     {
       "slug": "humanizer",
@@ -173,7 +183,8 @@
       "install": "npx skills add blader/humanizer",
       "topic": "Writing and research",
       "added": "2026-12-16",
-      "stars": 81284
+      "stars": 81284,
+      "updated": "2026-12-13"
     },
     {
       "slug": "frontend-design",
@@ -199,7 +210,11 @@
       "install": "claude plugin marketplace add anthropics/claude-plugins-official\nclaude plugin install code-review@claude-plugins-official",
       "topic": "Coding",
       "added": "2026-12-16",
-      "stars": null
+      "stars": null,
+      "needs": [
+        "key",
+        "network"
+      ]
     },
     {
       "slug": "caveman",
@@ -215,7 +230,11 @@
         "other": "npx skills add JuliusBrussee/caveman -g"
       },
       "added": "2026-12-16",
-      "stars": 126998
+      "stars": 126998,
+      "needs": [
+        "hooks"
+      ],
+      "updated": "2026-12-16"
     },
     {
       "slug": "playwright",
@@ -232,7 +251,11 @@
         "cursor": "{\"mcpServers\": {\"playwright\": {\"command\": \"npx\", \"args\": [\"@playwright/mcp@latest\"]}}}"
       },
       "added": "2026-12-16",
-      "stars": 41119
+      "stars": 41119,
+      "needs": [
+        "local"
+      ],
+      "updated": "2026-12-15"
     },
     {
       "slug": "chrome-devtools",
@@ -249,7 +272,12 @@
         "cursor": "{\"mcpServers\": {\"chrome-devtools\": {\"command\": \"npx\", \"args\": [\"-y\", \"chrome-devtools-mcp@latest\"]}}}"
       },
       "added": "2026-12-16",
-      "stars": 63779
+      "stars": 63779,
+      "needs": [
+        "local",
+        "network"
+      ],
+      "updated": "2026-12-15"
     },
     {
       "slug": "context7",
@@ -262,7 +290,13 @@
       "install": "npx ctx7 setup",
       "topic": "Coding",
       "added": "2026-12-16",
-      "stars": 66492
+      "stars": 66492,
+      "needs": [
+        "key",
+        "local",
+        "network"
+      ],
+      "updated": "2026-12-16"
     },
     {
       "slug": "desktop-commander",
@@ -279,7 +313,11 @@
         "cursor": "{\"mcpServers\": {\"desktop-commander\": {\"command\": \"npx\", \"args\": [\"-y\", \"@wonderwhy-er/desktop-commander@latest\"]}}}"
       },
       "added": "2026-12-16",
-      "stars": 10622
+      "stars": 10622,
+      "needs": [
+        "local"
+      ],
+      "updated": "2026-12-16"
     },
     {
       "slug": "blender",
@@ -296,7 +334,11 @@
         "cursor": "{\"mcpServers\": {\"blender\": {\"command\": \"uvx\", \"args\": [\"mcp-for-blender\"]}}}"
       },
       "added": "2026-12-16",
-      "stars": 39383
+      "stars": 39383,
+      "needs": [
+        "local"
+      ],
+      "updated": "2026-12-16"
     },
     {
       "slug": "shadcn",
@@ -309,7 +351,8 @@
       "install": "npx shadcn@latest init",
       "topic": "Design",
       "added": "2026-12-16",
-      "stars": 130746
+      "stars": 130746,
+      "updated": "2026-12-15"
     },
     {
       "slug": "magicui",
@@ -322,7 +365,8 @@
       "install": "npx shadcn@latest add @magicui/marquee",
       "topic": "Design",
       "added": "2026-12-16",
-      "stars": 24246
+      "stars": 24246,
+      "updated": "2026-12-15"
     },
     {
       "slug": "react-bits",
@@ -335,7 +379,8 @@
       "install": "npx shadcn@latest add @react-bits/SplitText-TS-TW",
       "topic": "Design",
       "added": "2026-12-16",
-      "stars": 54350
+      "stars": 54350,
+      "updated": "2026-12-16"
     },
     {
       "slug": "daisyui",
@@ -348,7 +393,8 @@
       "install": "npm i -D daisyui@latest",
       "topic": "Design",
       "added": "2026-12-16",
-      "stars": 43209
+      "stars": 43209,
+      "updated": "2026-12-10"
     },
     {
       "slug": "ui-ux-pro-max",
@@ -365,7 +411,11 @@
         "cursor": "npx ui-ux-pro-max-cli init --ai cursor"
       },
       "added": "2026-12-16",
-      "stars": 164336
+      "stars": 164336,
+      "needs": [
+        "local"
+      ],
+      "updated": "2026-12-16"
     },
     {
       "slug": "taste-skill",
@@ -378,7 +428,12 @@
       "install": "npx skills add https://github.com/Leonxlnx/taste-skill --skill \"design-taste-frontend\"",
       "topic": "Design",
       "added": "2026-12-16",
-      "stars": 129825
+      "stars": 129825,
+      "needs": [
+        "hooks",
+        "local"
+      ],
+      "updated": "2026-12-16"
     },
     {
       "slug": "last30days",
@@ -391,7 +446,12 @@
       "install": "npx skills add mvanhorn/last30days-skill -g",
       "topic": "Writing and research",
       "added": "2026-12-16",
-      "stars": 84927
+      "stars": 84927,
+      "needs": [
+        "local",
+        "network"
+      ],
+      "updated": "2026-12-16"
     },
     {
       "slug": "hyperframes",
@@ -404,7 +464,11 @@
       "install": "npx skills add heygen-com/hyperframes",
       "topic": "Video and 3D",
       "added": "2026-12-16",
-      "stars": 107767
+      "stars": 107767,
+      "needs": [
+        "local"
+      ],
+      "updated": "2026-12-16"
     },
     {
       "slug": "wshobson-agents",
@@ -420,7 +484,8 @@
         "codex": "codex plugin marketplace add wshobson/agents\ncodex plugin add python-development@claude-code-workflows"
       },
       "added": "2026-12-16",
-      "stars": 43793
+      "stars": 43793,
+      "updated": "2026-12-14"
     },
     {
       "slug": "agent-browser",
@@ -433,7 +498,11 @@
       "install": "npm install -g agent-browser\nagent-browser install",
       "topic": "Browser",
       "added": "2026-12-16",
-      "stars": 56369
+      "stars": 56369,
+      "needs": [
+        "local"
+      ],
+      "updated": "2026-12-16"
     },
     {
       "slug": "addy-agent-skills",
@@ -446,7 +515,8 @@
       "repo": "https://github.com/addyosmani/agent-skills",
       "install": "npx skills add addyosmani/agent-skills",
       "added": "2026-12-16",
-      "stars": 125175
+      "stars": 125175,
+      "updated": "2026-12-03"
     },
     {
       "slug": "emil-design-skills",
@@ -459,7 +529,8 @@
       "repo": "https://github.com/emilkowalski/skills",
       "install": "npx skills@latest add emilkowalski/skills",
       "added": "2026-12-16",
-      "stars": 65877
+      "stars": 65877,
+      "updated": "2026-12-13"
     },
     {
       "slug": "diagram-design",
@@ -472,7 +543,8 @@
       "repo": "https://github.com/cathrynlavery/diagram-design",
       "install": "npx skills add cathrynlavery/diagram-design",
       "added": "2026-12-16",
-      "stars": 82420
+      "stars": 82420,
+      "updated": "2026-12-16"
     },
     {
       "slug": "planning-with-files",
@@ -485,7 +557,11 @@
       "repo": "https://github.com/OthmanAdi/planning-with-files",
       "install": "npx skills add OthmanAdi/planning-with-files --skill planning-with-files -g",
       "added": "2026-12-16",
-      "stars": 28613
+      "stars": 28613,
+      "needs": [
+        "hooks"
+      ],
+      "updated": "2026-12-15"
     },
     {
       "slug": "obsidian-skills",
@@ -501,7 +577,8 @@
         "other": "npx skills add https://github.com/obsidianmd/obsidian-skills"
       },
       "added": "2026-12-16",
-      "stars": 59002
+      "stars": 59002,
+      "updated": "2026-12-14"
     },
     {
       "slug": "marketing-skills",
@@ -514,7 +591,8 @@
       "repo": "https://github.com/coreyhaines31/marketingskills",
       "install": "npx skills add coreyhaines31/marketingskills",
       "added": "2026-12-16",
-      "stars": 66646
+      "stars": 66646,
+      "updated": "2026-12-16"
     },
     {
       "slug": "supabase-skills",
@@ -527,7 +605,8 @@
       "repo": "https://github.com/supabase/agent-skills",
       "install": "npx skills add supabase/agent-skills",
       "added": "2026-12-16",
-      "stars": 3242
+      "stars": 3242,
+      "updated": "2026-12-13"
     },
     {
       "slug": "expo-skills",
@@ -540,7 +619,8 @@
       "repo": "https://github.com/expo/skills",
       "install": "npx skills@latest add expo/skills --skill '*'",
       "added": "2026-12-16",
-      "stars": 4412
+      "stars": 4412,
+      "updated": "2026-12-12"
     },
     {
       "slug": "claude-hud",
@@ -553,7 +633,12 @@
       "repo": "https://github.com/jarrodwatts/claude-hud",
       "install": "claude plugin marketplace add jarrodwatts/claude-hud\nclaude plugin install claude-hud@claude-hud",
       "added": "2026-12-16",
-      "stars": 29399
+      "stars": 29399,
+      "needs": [
+        "hooks",
+        "local"
+      ],
+      "updated": "2026-12-08"
     },
     {
       "slug": "compound-engineering",
@@ -570,7 +655,8 @@
         "cursor": "/add-plugin compound-engineering"
       },
       "added": "2026-12-16",
-      "stars": 26465
+      "stars": 26465,
+      "updated": "2026-12-15"
     },
     {
       "slug": "security-guidance",
@@ -583,7 +669,11 @@
       "repo": "https://github.com/anthropics/claude-plugins-official",
       "install": "claude plugin marketplace add anthropics/claude-plugins-official\nclaude plugin install security-guidance@claude-plugins-official",
       "added": "2026-12-16",
-      "stars": null
+      "stars": null,
+      "needs": [
+        "hooks",
+        "local"
+      ]
     },
     {
       "slug": "trailofbits-skills",
@@ -599,7 +689,8 @@
         "codex": "codex plugin marketplace add trailofbits/skills\ncodex plugin add differential-review@trailofbits"
       },
       "added": "2026-12-16",
-      "stars": 8965
+      "stars": 8965,
+      "updated": "2026-12-15"
     },
     {
       "slug": "impeccable",
@@ -612,7 +703,12 @@
       "repo": "https://github.com/pbakaus/impeccable",
       "install": "npx impeccable install",
       "added": "2026-12-16",
-      "stars": 127127
+      "stars": 127127,
+      "needs": [
+        "hooks",
+        "local"
+      ],
+      "updated": "2026-12-16"
     },
     {
       "slug": "notion",
@@ -629,7 +725,12 @@
         "cursor": "{\"mcpServers\": {\"notion\": {\"url\": \"https://mcp.notion.com/mcp\"}}}"
       },
       "added": "2026-12-16",
-      "stars": 4750
+      "stars": 4750,
+      "needs": [
+        "key",
+        "network"
+      ],
+      "updated": "2026-12-10"
     },
     {
       "slug": "figma",
@@ -646,7 +747,12 @@
         "cursor": "/add-plugin figma"
       },
       "added": "2026-12-16",
-      "stars": 2637
+      "stars": 2637,
+      "needs": [
+        "key",
+        "network"
+      ],
+      "updated": "2026-12-15"
     },
     {
       "slug": "heroui",
@@ -659,7 +765,8 @@
       "repo": "https://github.com/heroui-inc/heroui",
       "install": "npm install @heroui/styles @heroui/react",
       "added": "2026-12-16",
-      "stars": 31442
+      "stars": 31442,
+      "updated": "2026-12-15"
     },
     {
       "slug": "assistant-ui",
@@ -672,7 +779,8 @@
       "repo": "https://github.com/assistant-ui/assistant-ui",
       "install": "npx assistant-ui@latest init",
       "added": "2026-12-16",
-      "stars": 13658
+      "stars": 13658,
+      "updated": "2026-12-16"
     },
     {
       "slug": "ai-elements",
@@ -685,7 +793,8 @@
       "repo": "https://github.com/vercel/ai-elements",
       "install": "npx ai-elements@latest",
       "added": "2026-12-16",
-      "stars": 2551
+      "stars": 2551,
+      "updated": "2026-12-14"
     },
     {
       "slug": "coss-ui",
@@ -698,7 +807,8 @@
       "repo": "https://github.com/cosscom/ui",
       "install": "npx shadcn@latest add @coss/ui",
       "added": "2026-12-16",
-      "stars": 11348
+      "stars": 11348,
+      "updated": "2026-12-04"
     },
     {
       "slug": "mattpocock-skills",
@@ -715,7 +825,8 @@
         "other": "npx skills@latest add mattpocock/skills"
       },
       "added": "2026-12-16",
-      "stars": 348951
+      "stars": 348951,
+      "updated": "2026-12-16"
     },
     {
       "slug": "vercel-skills-cli",
@@ -728,7 +839,12 @@
       "install": "npx skills add vercel-labs/skills",
       "topic": "Workflow",
       "added": "2026-12-16",
-      "stars": 43878
+      "stars": 43878,
+      "needs": [
+        "local",
+        "network"
+      ],
+      "updated": "2026-12-16"
     },
     {
       "slug": "google-skills",
@@ -741,7 +857,8 @@
       "install": "npx skills add google/skills",
       "topic": "Coding",
       "added": "2026-12-16",
-      "stars": 26161
+      "stars": 26161,
+      "updated": "2026-12-16"
     },
     {
       "slug": "android-skills",
@@ -757,7 +874,8 @@
         "codex": "codex plugin marketplace add android/skills\ncodex plugin add android-skills@android-skills"
       },
       "added": "2026-12-16",
-      "stars": 11033
+      "stars": 11033,
+      "updated": "2026-12-14"
     },
     {
       "slug": "scientific-skills",
@@ -770,7 +888,8 @@
       "install": "npx skills add K-Dense-AI/scientific-agent-skills",
       "topic": "Writing and research",
       "added": "2026-12-16",
-      "stars": 60706
+      "stars": 60706,
+      "updated": "2026-12-14"
     },
     {
       "slug": "jakubkrehel-skills",
@@ -783,7 +902,8 @@
       "install": "npx skills add jakubkrehel/skills",
       "topic": "Design",
       "added": "2026-12-16",
-      "stars": 14214
+      "stars": 14214,
+      "updated": "2026-12-12"
     },
     {
       "slug": "stitch-skills",
@@ -796,7 +916,12 @@
       "install": "npx skills add google-labs-code/stitch-skills",
       "topic": "Design",
       "added": "2026-12-16",
-      "stars": 18241
+      "stars": 18241,
+      "needs": [
+        "key",
+        "network"
+      ],
+      "updated": "2026-12-15"
     },
     {
       "slug": "archify",
@@ -809,7 +934,11 @@
       "install": "npx skills add tt-a1i/archify",
       "topic": "Design",
       "added": "2026-12-16",
-      "stars": 111255
+      "stars": 111255,
+      "needs": [
+        "local"
+      ],
+      "updated": "2026-12-16"
     },
     {
       "slug": "skill-creator",
@@ -822,7 +951,10 @@
       "install": "claude plugin marketplace add anthropics/claude-plugins-official\nclaude plugin install skill-creator@claude-plugins-official",
       "topic": "Workflow",
       "added": "2026-12-16",
-      "stars": null
+      "stars": null,
+      "needs": [
+        "local"
+      ]
     },
     {
       "slug": "feature-dev",
@@ -851,7 +983,11 @@
         "codex": "codex plugin marketplace add DietrichGebert/ponytail\ncodex plugin add ponytail@ponytail"
       },
       "added": "2026-12-16",
-      "stars": 214330
+      "stars": 214330,
+      "needs": [
+        "hooks"
+      ],
+      "updated": "2026-12-14"
     },
     {
       "slug": "i-have-adhd",
@@ -864,7 +1000,11 @@
       "install": "claude plugin marketplace add ayghri/i-have-adhd\nclaude plugin install i-have-adhd@i-have-adhd",
       "topic": "Workflow",
       "added": "2026-12-16",
-      "stars": 66712
+      "stars": 66712,
+      "needs": [
+        "hooks"
+      ],
+      "updated": "2026-12-10"
     },
     {
       "slug": "claude-mem",
@@ -877,7 +1017,12 @@
       "install": "npx claude-mem install",
       "topic": "Workflow",
       "added": "2026-12-16",
-      "stars": 123075
+      "stars": 123075,
+      "needs": [
+        "hooks",
+        "local"
+      ],
+      "updated": "2026-12-16"
     },
     {
       "slug": "context-mode",
@@ -893,7 +1038,12 @@
         "codex": "codex plugin marketplace add mksglu/context-mode\ncodex plugin add context-mode@context-mode"
       },
       "added": "2026-12-16",
-      "stars": 41552
+      "stars": 41552,
+      "needs": [
+        "hooks",
+        "local"
+      ],
+      "updated": "2026-12-16"
     },
     {
       "slug": "codex-plugin",
@@ -906,7 +1056,14 @@
       "install": "claude plugin marketplace add openai/codex-plugin-cc\nclaude plugin install codex@openai-codex",
       "topic": "Coding",
       "added": "2026-12-16",
-      "stars": 35962
+      "stars": 35962,
+      "needs": [
+        "key",
+        "hooks",
+        "local",
+        "network"
+      ],
+      "updated": "2026-07-08"
     },
     {
       "slug": "pm-skills",
@@ -919,7 +1076,8 @@
       "install": "claude plugin marketplace add phuryn/pm-skills\nclaude plugin install pm-product-discovery@pm-skills",
       "topic": "Writing and research",
       "added": "2026-12-16",
-      "stars": 28790
+      "stars": 28790,
+      "updated": "2026-11-08"
     },
     {
       "slug": "github-mcp",
@@ -932,7 +1090,12 @@
       "install": "claude plugin marketplace add anthropics/claude-plugins-official\nclaude plugin install github@claude-plugins-official",
       "topic": "Coding",
       "added": "2026-12-16",
-      "stars": 35314
+      "stars": 35314,
+      "needs": [
+        "key",
+        "network"
+      ],
+      "updated": "2026-12-15"
     },
     {
       "slug": "serena",
@@ -945,7 +1108,11 @@
       "install": "claude plugin marketplace add anthropics/claude-plugins-official\nclaude plugin install serena@claude-plugins-official",
       "topic": "Coding",
       "added": "2026-12-16",
-      "stars": 32292
+      "stars": 32292,
+      "needs": [
+        "local"
+      ],
+      "updated": "2026-12-14"
     },
     {
       "slug": "supabase-mcp",
@@ -958,7 +1125,12 @@
       "install": "claude plugin marketplace add anthropics/claude-plugins-official\nclaude plugin install supabase@claude-plugins-official",
       "topic": "Coding",
       "added": "2026-12-16",
-      "stars": 3060
+      "stars": 3060,
+      "needs": [
+        "key",
+        "network"
+      ],
+      "updated": "2026-12-16"
     },
     {
       "slug": "sentry",
@@ -971,7 +1143,12 @@
       "install": "claude plugin marketplace add anthropics/claude-plugins-official\nclaude plugin install sentry@claude-plugins-official",
       "topic": "Coding",
       "added": "2026-12-16",
-      "stars": 4
+      "stars": 4,
+      "needs": [
+        "key",
+        "network"
+      ],
+      "updated": "2026-12-11"
     },
     {
       "slug": "stripe",
@@ -987,7 +1164,13 @@
         "codex": "codex plugin add stripe@openai-curated"
       },
       "added": "2026-12-16",
-      "stars": 2137
+      "stars": 2137,
+      "needs": [
+        "key",
+        "hooks",
+        "network"
+      ],
+      "updated": "2026-12-15"
     },
     {
       "slug": "cloudflare-mcp",
@@ -1000,7 +1183,12 @@
       "install": "claude mcp add --transport http cloudflare-api https://mcp.cloudflare.com/mcp",
       "topic": "Coding",
       "added": "2026-12-16",
-      "stars": 1270
+      "stars": 1270,
+      "needs": [
+        "key",
+        "network"
+      ],
+      "updated": "2026-12-16"
     },
     {
       "slug": "atlassian-mcp",
@@ -1013,7 +1201,12 @@
       "install": "claude plugin marketplace add anthropics/claude-plugins-official\nclaude plugin install atlassian@claude-plugins-official",
       "topic": "Workflow",
       "added": "2026-12-16",
-      "stars": 1218
+      "stars": 1218,
+      "needs": [
+        "key",
+        "network"
+      ],
+      "updated": "2026-12-01"
     },
     {
       "slug": "firecrawl",
@@ -1026,7 +1219,12 @@
       "install": "claude plugin marketplace add anthropics/claude-plugins-official\nclaude plugin install firecrawl@claude-plugins-official",
       "topic": "Browser",
       "added": "2026-12-16",
-      "stars": 8072
+      "stars": 8072,
+      "needs": [
+        "key",
+        "network"
+      ],
+      "updated": "2026-12-16"
     },
     {
       "slug": "exa",
@@ -1042,7 +1240,11 @@
         "codex": "codex mcp add exa --url https://mcp.exa.ai/mcp"
       },
       "added": "2026-12-16",
-      "stars": 5340
+      "stars": 5340,
+      "needs": [
+        "network"
+      ],
+      "updated": "2026-12-13"
     },
     {
       "slug": "mobile-mcp",
@@ -1058,7 +1260,11 @@
         "codex": "codex mcp add mobile-mcp npx @mobilenext/mobile-mcp@latest"
       },
       "added": "2026-12-16",
-      "stars": 11378
+      "stars": 11378,
+      "needs": [
+        "local"
+      ],
+      "updated": "2026-12-15"
     },
     {
       "slug": "mobilebuild-mcp",
@@ -1071,7 +1277,11 @@
       "install": "npm install -g mobilebuildmcp@latest",
       "topic": "Coding",
       "added": "2026-12-16",
-      "stars": 6656
+      "stars": 6656,
+      "needs": [
+        "local"
+      ],
+      "updated": "2026-12-12"
     },
     {
       "slug": "n8n-mcp",
@@ -1084,7 +1294,11 @@
       "install": "claude mcp add n8n-mcp -- npx n8n-mcp",
       "topic": "Workflow",
       "added": "2026-12-16",
-      "stars": 23409
+      "stars": 23409,
+      "needs": [
+        "local"
+      ],
+      "updated": "2026-12-14"
     },
     {
       "slug": "codebase-memory",
@@ -1097,7 +1311,11 @@
       "install": "claude plugin marketplace add DeusData/codebase-memory-mcp\nclaude plugin install codebase-memory@codebase-memory",
       "topic": "Coding",
       "added": "2026-12-16",
-      "stars": 50073
+      "stars": 50073,
+      "needs": [
+        "local"
+      ],
+      "updated": "2026-12-15"
     },
     {
       "slug": "mantine",
@@ -1110,7 +1328,8 @@
       "install": "npm install @mantine/core @mantine/hooks",
       "topic": "Design",
       "added": "2026-12-16",
-      "stars": 32122
+      "stars": 32122,
+      "updated": "2026-12-15"
     },
     {
       "slug": "chakra-ui",
@@ -1123,7 +1342,8 @@
       "install": "npm i @chakra-ui/react @emotion/react",
       "topic": "Design",
       "added": "2026-12-16",
-      "stars": 40803
+      "stars": 40803,
+      "updated": "2026-12-16"
     },
     {
       "slug": "shadcn-vue",
@@ -1136,7 +1356,8 @@
       "install": "npx shadcn-vue@latest init",
       "topic": "Design",
       "added": "2026-12-16",
-      "stars": 10915
+      "stars": 10915,
+      "updated": "2026-12-16"
     },
     {
       "slug": "shadcn-svelte",
@@ -1149,7 +1370,8 @@
       "install": "npx shadcn-svelte@latest init",
       "topic": "Design",
       "added": "2026-12-16",
-      "stars": 9289
+      "stars": 9289,
+      "updated": "2026-12-15"
     },
     {
       "slug": "rn-reusables",
@@ -1162,7 +1384,8 @@
       "install": "npx @react-native-reusables/cli@latest init",
       "topic": "Design",
       "added": "2026-12-16",
-      "stars": 8761
+      "stars": 8761,
+      "updated": "2026-11-17"
     },
     {
       "slug": "cult-ui",
@@ -1175,7 +1398,8 @@
       "install": "npx shadcn@latest add @cult-ui/shift-card",
       "topic": "Design",
       "added": "2026-12-16",
-      "stars": 8042
+      "stars": 8042,
+      "updated": "2026-10-29"
     },
     {
       "slug": "prompt-kit",
@@ -1188,7 +1412,8 @@
       "install": "npx shadcn@latest add prompt-kit/prompt-input",
       "topic": "Coding",
       "added": "2026-12-16",
-      "stars": 3211
+      "stars": 3211,
+      "updated": "2026-09-28"
     },
     {
       "slug": "elevenlabs-ui",
@@ -1201,7 +1426,8 @@
       "install": "npx @elevenlabs/cli@latest components add orb",
       "topic": "Coding",
       "added": "2026-12-16",
-      "stars": 2511
+      "stars": 2511,
+      "updated": "2026-12-11"
     }
   ]
 }
