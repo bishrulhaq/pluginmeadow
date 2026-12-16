@@ -18,6 +18,7 @@ Thank you for adding to the list.
      "slug": "my-thing",
      "type": "skill",
      "topic": "Coding",
+     "tags": ["testing", "browser"],
      "name": "My thing",
      "by": "github-owner",
      "license": "MIT",
@@ -29,7 +30,7 @@ Thank you for adding to the list.
    }
    ```
 
-   `type` is `skill`, `plugin`, `mcp` or `ui`. Reuse an existing `topic` if one fits. `added` is today's date. Put the entry at the end of the list. Optionally add `needs`, a list of what using it involves: `key` (needs an API key or account), `hooks` (runs hooks), `local` (runs a program on your computer), `network` (sends your data out). Only list what the project's README or files show.
+   `type` is `skill`, `plugin`, `mcp` or `ui`. Reuse an existing `topic` if one fits. `added` is today's date. Put the entry at the end of the list. Add 1 to 4 `tags` (lowercase, such as `browser` or `react`), and reuse existing tags before inventing one. Optionally add `needs`, a list of what using it involves: `key` (needs an API key or account), `hooks` (runs hooks), `local` (runs a program on your computer), `network` (sends your data out). Only list what the project's README or files show.
 3. Run `python3 scripts/check.py --write` to update the README, then `python3 scripts/check.py`.
 4. Open a pull request. One project per pull request.
 

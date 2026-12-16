@@ -10,10 +10,12 @@ import sys
 
 REQUIRED = ("slug", "type", "topic", "name", "by", "license", "summary", "repo", "install", "added")
 COMMANDS = ("claude plugin marketplace add ", "claude plugin install ", "claude mcp add ",
-            "npx ", "npm install ", "npm i ", "agent-browser install")
+            "npx ", "npm install ", "npm i ", "agent-browser install",
+            "uvx mcp-for-blender install-addon")
 # Commands for other agents. "other" is for an installer that asks which agent you use.
 AGENTS = {
-    "codex": ("codex plugin marketplace add ", "codex plugin add ", "codex mcp add ", "npx "),
+    "codex": ("codex plugin marketplace add ", "codex plugin add ", "codex mcp add ", "npx ",
+              "uvx mcp-for-blender install-addon"),
     "cursor": ("/add-plugin ", "npx "),
     "other": ("npx ",),
 }
@@ -80,6 +82,10 @@ for number, item in enumerate(catalog["items"], 1):
         errors.append(f"{label}: needs may only hold key, hooks, local, network")
     if "updated" in item and not valid_date(item["updated"]):
         errors.append(f"{label}: updated must be a date like 2026-12-31, not in the future")
+    tags = item.get("tags")
+    if (not isinstance(tags, list) or not 1 <= len(tags) <= 4
+            or any(not isinstance(t, str) or not re.fullmatch(r"[a-z0-9-]{2,24}", t) for t in tags)):
+        errors.append(f"{label}: give 1 to 4 tags, using a-z, 0-9 and hyphens")
     for agent, command in item.get("agents", {}).items():
         if agent not in AGENTS or not isinstance(command, str):
             errors.append(f"{label}: agents may only hold {', '.join(AGENTS)}")
@@ -102,7 +108,7 @@ lines += [f"- **{kit['name']}:** {', '.join(str(names.get(slug, slug)) for slug 
 lines.append("")
 for key, title in catalog["types"].items():
     lines += [f"### {title}", "", "| Project | What it does | Topic | Licence |", "| --- | --- | --- | --- |"]
-    lines += [f"| [{i['name']}]({i['repo']}) by {i['by']} | {i['summary']} | {i['topic']} | {i['license']} |"
+    lines += [f"| [{i['name']}]({i['repo']}) by {i['by']} | {i['summary']}<br><sub>{' '.join(f'`{t}`' for t in i.get('tags', []))}</sub> | {i['topic']} | {i['license']} |"
               for i in catalog["items"] if i.get("type") == key and not [k for k in REQUIRED if not i.get(k)]]
     lines.append("")
 head, rest = readme.split(START)

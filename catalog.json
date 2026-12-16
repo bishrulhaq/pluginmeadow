@@ -125,7 +125,12 @@
       "needs": [
         "hooks"
       ],
-      "updated": "2026-12-15"
+      "updated": "2026-12-15",
+      "tags": [
+        "planning",
+        "testing",
+        "code-review"
+      ]
     },
     {
       "slug": "anthropic-skills",
@@ -142,7 +147,13 @@
       "needs": [
         "local"
       ],
-      "updated": "2026-12-04"
+      "updated": "2026-12-04",
+      "tags": [
+        "documents",
+        "pdf",
+        "slides",
+        "spreadsheets"
+      ]
     },
     {
       "slug": "vercel-skills",
@@ -156,7 +167,11 @@
       "topic": "Coding",
       "added": "2026-12-16",
       "stars": 35993,
-      "updated": "2026-12-11"
+      "updated": "2026-12-11",
+      "tags": [
+        "web",
+        "react"
+      ]
     },
     {
       "slug": "remotion",
@@ -170,7 +185,12 @@
       "topic": "Video and 3D",
       "added": "2026-12-16",
       "stars": 9519,
-      "updated": "2026-12-14"
+      "updated": "2026-12-14",
+      "tags": [
+        "video",
+        "react",
+        "animation"
+      ]
     },
     {
       "slug": "humanizer",
@@ -184,7 +204,11 @@
       "topic": "Writing and research",
       "added": "2026-12-16",
       "stars": 81284,
-      "updated": "2026-12-13"
+      "updated": "2026-12-13",
+      "tags": [
+        "writing",
+        "editing"
+      ]
     },
     {
       "slug": "frontend-design",
@@ -197,7 +221,11 @@
       "install": "claude plugin marketplace add anthropics/claude-plugins-official\nclaude plugin install frontend-design@claude-plugins-official",
       "topic": "Design",
       "added": "2026-12-16",
-      "stars": null
+      "stars": null,
+      "tags": [
+        "ui",
+        "frontend"
+      ]
     },
     {
       "slug": "code-review",
@@ -214,6 +242,10 @@
       "needs": [
         "key",
         "network"
+      ],
+      "tags": [
+        "code-review",
+        "pull-requests"
       ]
     },
     {
@@ -234,7 +266,11 @@
       "needs": [
         "hooks"
       ],
-      "updated": "2026-12-16"
+      "updated": "2026-12-16",
+      "tags": [
+        "tokens",
+        "context"
+      ]
     },
     {
       "slug": "playwright",
@@ -255,7 +291,12 @@
       "needs": [
         "local"
       ],
-      "updated": "2026-12-15"
+      "updated": "2026-12-15",
+      "tags": [
+        "browser",
+        "testing",
+        "automation"
+      ]
     },
     {
       "slug": "chrome-devtools",
@@ -277,7 +318,12 @@
         "local",
         "network"
       ],
-      "updated": "2026-12-15"
+      "updated": "2026-12-15",
+      "tags": [
+        "browser",
+        "debugging",
+        "performance"
+      ]
     },
     {
       "slug": "context7",
@@ -296,7 +342,11 @@
         "local",
         "network"
       ],
-      "updated": "2026-12-16"
+      "updated": "2026-12-16",
+      "tags": [
+        "docs",
+        "context"
+      ]
     },
     {
       "slug": "desktop-commander",
@@ -317,7 +367,12 @@
       "needs": [
         "local"
       ],
-      "updated": "2026-12-16"
+      "updated": "2026-12-16",
+      "tags": [
+        "terminal",
+        "files",
+        "automation"
+      ]
     },
     {
       "slug": "blender",
@@ -325,12 +380,12 @@
       "name": "MCP for Blender",
       "by": "ahujasid",
       "license": "GPL-3.0",
-      "summary": "Control Blender from your agent. Needs the Blender add-on too, and runs code inside Blender.",
+      "summary": "Control Blender from your agent; it runs code inside Blender. Install uv first, then add the add-on: uvx mcp-for-blender install-addon",
       "repo": "https://github.com/ahujasid/mcp-for-blender",
-      "install": "claude mcp add blender uvx mcp-for-blender",
+      "install": "claude mcp add blender uvx mcp-for-blender\nuvx mcp-for-blender install-addon",
       "topic": "Video and 3D",
       "agents": {
-        "codex": "codex mcp add blender -- uvx mcp-for-blender",
+        "codex": "codex mcp add blender -- uvx mcp-for-blender\nuvx mcp-for-blender install-addon",
         "cursor": "{\"mcpServers\": {\"blender\": {\"command\": \"uvx\", \"args\": [\"mcp-for-blender\"]}}}"
       },
       "added": "2026-12-16",
@@ -338,7 +393,12 @@
       "needs": [
         "local"
       ],
-      "updated": "2026-12-16"
+      "updated": "2026-12-16",
+      "tags": [
+        "blender",
+        "3d",
+        "rendering"
+      ]
     },
     {
       "slug": "shadcn",
@@ -352,7 +412,12 @@
       "topic": "Design",
       "added": "2026-12-16",
       "stars": 130746,
-      "updated": "2026-12-15"
+      "updated": "2026-12-15",
+      "tags": [
+        "components",
+        "react",
+        "tailwind"
+      ]
     },
     {
       "slug": "magicui",
@@ -366,7 +431,12 @@
       "topic": "Design",
       "added": "2026-12-16",
       "stars": 24246,
-      "updated": "2026-12-15"
+      "updated": "2026-12-15",
+      "tags": [
+        "components",
+        "animation",
+        "landing-pages"
+      ]
     },
     {
       "slug": "react-bits",
@@ -380,7 +450,12 @@
       "topic": "Design",
       "added": "2026-12-16",
       "stars": 54350,
-      "updated": "2026-12-16"
+      "updated": "2026-12-16",
+      "tags": [
+        "components",
+        "animation",
+        "react"
+      ]
     },
     {
       "slug": "daisyui",
@@ -394,7 +469,12 @@
       "topic": "Design",
       "added": "2026-12-16",
       "stars": 43209,
-      "updated": "2026-12-10"
+      "updated": "2026-12-10",
+      "tags": [
+        "components",
+        "tailwind",
+        "themes"
+      ]
     },
     {
       "slug": "ui-ux-pro-max",
@@ -415,7 +495,12 @@
       "needs": [
         "local"
       ],
-      "updated": "2026-12-16"
+      "updated": "2026-12-16",
+      "tags": [
+        "ui",
+        "ux",
+        "frontend"
+      ]
     },
     {
       "slug": "taste-skill",
@@ -433,7 +518,12 @@
         "hooks",
         "local"
       ],
-      "updated": "2026-12-16"
+      "updated": "2026-12-16",
+      "tags": [
+        "ui",
+        "frontend",
+        "browser"
+      ]
     },
     {
       "slug": "last30days",
@@ -451,7 +541,11 @@
         "local",
         "network"
       ],
-      "updated": "2026-12-16"
+      "updated": "2026-12-16",
+      "tags": [
+        "research",
+        "social"
+      ]
     },
     {
       "slug": "hyperframes",
@@ -468,7 +562,12 @@
       "needs": [
         "local"
       ],
-      "updated": "2026-12-16"
+      "updated": "2026-12-16",
+      "tags": [
+        "video",
+        "html",
+        "animation"
+      ]
     },
     {
       "slug": "wshobson-agents",
@@ -485,7 +584,11 @@
       },
       "added": "2026-12-16",
       "stars": 43793,
-      "updated": "2026-12-14"
+      "updated": "2026-12-14",
+      "tags": [
+        "agents",
+        "collection"
+      ]
     },
     {
       "slug": "agent-browser",
@@ -502,7 +605,12 @@
       "needs": [
         "local"
       ],
-      "updated": "2026-12-16"
+      "updated": "2026-12-16",
+      "tags": [
+        "browser",
+        "automation",
+        "cli"
+      ]
     },
     {
       "slug": "addy-agent-skills",
@@ -516,7 +624,12 @@
       "install": "npx skills add addyosmani/agent-skills",
       "added": "2026-12-16",
       "stars": 125175,
-      "updated": "2026-12-03"
+      "updated": "2026-12-03",
+      "tags": [
+        "planning",
+        "testing",
+        "code-review"
+      ]
     },
     {
       "slug": "emil-design-skills",
@@ -530,7 +643,11 @@
       "install": "npx skills@latest add emilkowalski/skills",
       "added": "2026-12-16",
       "stars": 65877,
-      "updated": "2026-12-13"
+      "updated": "2026-12-13",
+      "tags": [
+        "ui",
+        "animation"
+      ]
     },
     {
       "slug": "diagram-design",
@@ -544,7 +661,11 @@
       "install": "npx skills add cathrynlavery/diagram-design",
       "added": "2026-12-16",
       "stars": 82420,
-      "updated": "2026-12-16"
+      "updated": "2026-12-16",
+      "tags": [
+        "diagrams",
+        "docs"
+      ]
     },
     {
       "slug": "planning-with-files",
@@ -561,7 +682,12 @@
       "needs": [
         "hooks"
       ],
-      "updated": "2026-12-15"
+      "updated": "2026-12-15",
+      "tags": [
+        "planning",
+        "memory",
+        "context"
+      ]
     },
     {
       "slug": "obsidian-skills",
@@ -578,7 +704,12 @@
       },
       "added": "2026-12-16",
       "stars": 59002,
-      "updated": "2026-12-14"
+      "updated": "2026-12-14",
+      "tags": [
+        "notes",
+        "obsidian",
+        "markdown"
+      ]
     },
     {
       "slug": "marketing-skills",
@@ -592,7 +723,12 @@
       "install": "npx skills add coreyhaines31/marketingskills",
       "added": "2026-12-16",
       "stars": 66646,
-      "updated": "2026-12-16"
+      "updated": "2026-12-16",
+      "tags": [
+        "marketing",
+        "seo",
+        "copywriting"
+      ]
     },
     {
       "slug": "supabase-skills",
@@ -606,7 +742,12 @@
       "install": "npx skills add supabase/agent-skills",
       "added": "2026-12-16",
       "stars": 3242,
-      "updated": "2026-12-13"
+      "updated": "2026-12-13",
+      "tags": [
+        "supabase",
+        "postgres",
+        "database"
+      ]
     },
     {
       "slug": "expo-skills",
@@ -620,7 +761,12 @@
       "install": "npx skills@latest add expo/skills --skill '*'",
       "added": "2026-12-16",
       "stars": 4412,
-      "updated": "2026-12-12"
+      "updated": "2026-12-12",
+      "tags": [
+        "mobile",
+        "react-native",
+        "expo"
+      ]
     },
     {
       "slug": "claude-hud",
@@ -638,7 +784,11 @@
         "hooks",
         "local"
       ],
-      "updated": "2026-12-08"
+      "updated": "2026-12-08",
+      "tags": [
+        "context",
+        "status-line"
+      ]
     },
     {
       "slug": "compound-engineering",
@@ -656,7 +806,12 @@
       },
       "added": "2026-12-16",
       "stars": 26465,
-      "updated": "2026-12-15"
+      "updated": "2026-12-15",
+      "tags": [
+        "planning",
+        "code-review",
+        "memory"
+      ]
     },
     {
       "slug": "security-guidance",
@@ -673,6 +828,10 @@
       "needs": [
         "hooks",
         "local"
+      ],
+      "tags": [
+        "security",
+        "code-review"
       ]
     },
     {
@@ -690,7 +849,11 @@
       },
       "added": "2026-12-16",
       "stars": 8965,
-      "updated": "2026-12-15"
+      "updated": "2026-12-15",
+      "tags": [
+        "security",
+        "code-review"
+      ]
     },
     {
       "slug": "impeccable",
@@ -708,7 +871,11 @@
         "hooks",
         "local"
       ],
-      "updated": "2026-12-16"
+      "updated": "2026-12-16",
+      "tags": [
+        "ui",
+        "code-review"
+      ]
     },
     {
       "slug": "notion",
@@ -730,7 +897,12 @@
         "key",
         "network"
       ],
-      "updated": "2026-12-10"
+      "updated": "2026-12-10",
+      "tags": [
+        "notion",
+        "docs",
+        "notes"
+      ]
     },
     {
       "slug": "figma",
@@ -752,7 +924,11 @@
         "key",
         "network"
       ],
-      "updated": "2026-12-15"
+      "updated": "2026-12-15",
+      "tags": [
+        "figma",
+        "design"
+      ]
     },
     {
       "slug": "heroui",
@@ -766,7 +942,12 @@
       "install": "npm install @heroui/styles @heroui/react",
       "added": "2026-12-16",
       "stars": 31442,
-      "updated": "2026-12-15"
+      "updated": "2026-12-15",
+      "tags": [
+        "components",
+        "react",
+        "tailwind"
+      ]
     },
     {
       "slug": "assistant-ui",
@@ -780,7 +961,12 @@
       "install": "npx assistant-ui@latest init",
       "added": "2026-12-16",
       "stars": 13658,
-      "updated": "2026-12-16"
+      "updated": "2026-12-16",
+      "tags": [
+        "components",
+        "chat",
+        "react"
+      ]
     },
     {
       "slug": "ai-elements",
@@ -794,7 +980,12 @@
       "install": "npx ai-elements@latest",
       "added": "2026-12-16",
       "stars": 2551,
-      "updated": "2026-12-14"
+      "updated": "2026-12-14",
+      "tags": [
+        "components",
+        "chat",
+        "react"
+      ]
     },
     {
       "slug": "coss-ui",
@@ -808,7 +999,11 @@
       "install": "npx shadcn@latest add @coss/ui",
       "added": "2026-12-16",
       "stars": 11348,
-      "updated": "2026-12-04"
+      "updated": "2026-12-04",
+      "tags": [
+        "components",
+        "tailwind"
+      ]
     },
     {
       "slug": "mattpocock-skills",
@@ -826,7 +1021,12 @@
       },
       "added": "2026-12-16",
       "stars": 348951,
-      "updated": "2026-12-16"
+      "updated": "2026-12-16",
+      "tags": [
+        "planning",
+        "testing",
+        "debugging"
+      ]
     },
     {
       "slug": "vercel-skills-cli",
@@ -844,7 +1044,11 @@
         "local",
         "network"
       ],
-      "updated": "2026-12-16"
+      "updated": "2026-12-16",
+      "tags": [
+        "cli",
+        "skills"
+      ]
     },
     {
       "slug": "google-skills",
@@ -858,7 +1062,11 @@
       "topic": "Coding",
       "added": "2026-12-16",
       "stars": 26161,
-      "updated": "2026-12-16"
+      "updated": "2026-12-16",
+      "tags": [
+        "google",
+        "cloud"
+      ]
     },
     {
       "slug": "android-skills",
@@ -875,7 +1083,11 @@
       },
       "added": "2026-12-16",
       "stars": 11033,
-      "updated": "2026-12-14"
+      "updated": "2026-12-14",
+      "tags": [
+        "android",
+        "mobile"
+      ]
     },
     {
       "slug": "scientific-skills",
@@ -889,7 +1101,12 @@
       "topic": "Writing and research",
       "added": "2026-12-16",
       "stars": 60706,
-      "updated": "2026-12-14"
+      "updated": "2026-12-14",
+      "tags": [
+        "science",
+        "research",
+        "data-analysis"
+      ]
     },
     {
       "slug": "jakubkrehel-skills",
@@ -903,7 +1120,12 @@
       "topic": "Design",
       "added": "2026-12-16",
       "stars": 14214,
-      "updated": "2026-12-12"
+      "updated": "2026-12-12",
+      "tags": [
+        "ui",
+        "design",
+        "animation"
+      ]
     },
     {
       "slug": "stitch-skills",
@@ -921,7 +1143,11 @@
         "key",
         "network"
       ],
-      "updated": "2026-12-15"
+      "updated": "2026-12-15",
+      "tags": [
+        "design",
+        "ui"
+      ]
     },
     {
       "slug": "archify",
@@ -938,7 +1164,11 @@
       "needs": [
         "local"
       ],
-      "updated": "2026-12-16"
+      "updated": "2026-12-16",
+      "tags": [
+        "diagrams",
+        "planning"
+      ]
     },
     {
       "slug": "skill-creator",
@@ -954,6 +1184,10 @@
       "stars": null,
       "needs": [
         "local"
+      ],
+      "tags": [
+        "skills",
+        "testing"
       ]
     },
     {
@@ -967,7 +1201,11 @@
       "install": "claude plugin marketplace add anthropics/claude-plugins-official\nclaude plugin install feature-dev@claude-plugins-official",
       "topic": "Coding",
       "added": "2026-12-16",
-      "stars": null
+      "stars": null,
+      "tags": [
+        "planning",
+        "code-review"
+      ]
     },
     {
       "slug": "ponytail",
@@ -987,7 +1225,11 @@
       "needs": [
         "hooks"
       ],
-      "updated": "2026-12-14"
+      "updated": "2026-12-14",
+      "tags": [
+        "simplicity",
+        "code-quality"
+      ]
     },
     {
       "slug": "i-have-adhd",
@@ -1004,7 +1246,11 @@
       "needs": [
         "hooks"
       ],
-      "updated": "2026-12-10"
+      "updated": "2026-12-10",
+      "tags": [
+        "writing",
+        "focus"
+      ]
     },
     {
       "slug": "claude-mem",
@@ -1022,7 +1268,11 @@
         "hooks",
         "local"
       ],
-      "updated": "2026-12-16"
+      "updated": "2026-12-16",
+      "tags": [
+        "memory",
+        "context"
+      ]
     },
     {
       "slug": "context-mode",
@@ -1043,7 +1293,11 @@
         "hooks",
         "local"
       ],
-      "updated": "2026-12-16"
+      "updated": "2026-12-16",
+      "tags": [
+        "context",
+        "tokens"
+      ]
     },
     {
       "slug": "codex-plugin",
@@ -1063,7 +1317,11 @@
         "local",
         "network"
       ],
-      "updated": "2026-07-08"
+      "updated": "2026-07-08",
+      "tags": [
+        "codex",
+        "code-review"
+      ]
     },
     {
       "slug": "pm-skills",
@@ -1077,7 +1335,11 @@
       "topic": "Writing and research",
       "added": "2026-12-16",
       "stars": 28790,
-      "updated": "2026-11-08"
+      "updated": "2026-11-08",
+      "tags": [
+        "product",
+        "research"
+      ]
     },
     {
       "slug": "github-mcp",
@@ -1095,7 +1357,12 @@
         "key",
         "network"
       ],
-      "updated": "2026-12-15"
+      "updated": "2026-12-15",
+      "tags": [
+        "github",
+        "git",
+        "pull-requests"
+      ]
     },
     {
       "slug": "serena",
@@ -1112,7 +1379,11 @@
       "needs": [
         "local"
       ],
-      "updated": "2026-12-14"
+      "updated": "2026-12-14",
+      "tags": [
+        "code-search",
+        "refactoring"
+      ]
     },
     {
       "slug": "supabase-mcp",
@@ -1130,7 +1401,12 @@
         "key",
         "network"
       ],
-      "updated": "2026-12-16"
+      "updated": "2026-12-16",
+      "tags": [
+        "supabase",
+        "postgres",
+        "database"
+      ]
     },
     {
       "slug": "sentry",
@@ -1148,7 +1424,12 @@
         "key",
         "network"
       ],
-      "updated": "2026-12-11"
+      "updated": "2026-12-11",
+      "tags": [
+        "errors",
+        "debugging",
+        "monitoring"
+      ]
     },
     {
       "slug": "stripe",
@@ -1170,7 +1451,10 @@
         "hooks",
         "network"
       ],
-      "updated": "2026-12-15"
+      "updated": "2026-12-15",
+      "tags": [
+        "payments"
+      ]
     },
     {
       "slug": "cloudflare-mcp",
@@ -1188,7 +1472,12 @@
         "key",
         "network"
       ],
-      "updated": "2026-12-16"
+      "updated": "2026-12-16",
+      "tags": [
+        "cloudflare",
+        "cloud",
+        "deployment"
+      ]
     },
     {
       "slug": "atlassian-mcp",
@@ -1206,7 +1495,11 @@
         "key",
         "network"
       ],
-      "updated": "2026-12-01"
+      "updated": "2026-12-01",
+      "tags": [
+        "jira",
+        "confluence"
+      ]
     },
     {
       "slug": "firecrawl",
@@ -1224,7 +1517,12 @@
         "key",
         "network"
       ],
-      "updated": "2026-12-16"
+      "updated": "2026-12-16",
+      "tags": [
+        "scraping",
+        "search",
+        "web"
+      ]
     },
     {
       "slug": "exa",
@@ -1244,7 +1542,12 @@
       "needs": [
         "network"
       ],
-      "updated": "2026-12-13"
+      "updated": "2026-12-13",
+      "tags": [
+        "search",
+        "web",
+        "research"
+      ]
     },
     {
       "slug": "mobile-mcp",
@@ -1264,7 +1567,12 @@
       "needs": [
         "local"
       ],
-      "updated": "2026-12-15"
+      "updated": "2026-12-15",
+      "tags": [
+        "mobile",
+        "testing",
+        "automation"
+      ]
     },
     {
       "slug": "mobilebuild-mcp",
@@ -1281,7 +1589,12 @@
       "needs": [
         "local"
       ],
-      "updated": "2026-12-12"
+      "updated": "2026-12-12",
+      "tags": [
+        "ios",
+        "macos",
+        "mobile"
+      ]
     },
     {
       "slug": "n8n-mcp",
@@ -1298,7 +1611,12 @@
       "needs": [
         "local"
       ],
-      "updated": "2026-12-14"
+      "updated": "2026-12-14",
+      "tags": [
+        "n8n",
+        "automation",
+        "workflows"
+      ]
     },
     {
       "slug": "codebase-memory",
@@ -1315,7 +1633,12 @@
       "needs": [
         "local"
       ],
-      "updated": "2026-12-15"
+      "updated": "2026-12-15",
+      "tags": [
+        "code-search",
+        "context",
+        "memory"
+      ]
     },
     {
       "slug": "mantine",
@@ -1329,7 +1652,11 @@
       "topic": "Design",
       "added": "2026-12-16",
       "stars": 32122,
-      "updated": "2026-12-15"
+      "updated": "2026-12-15",
+      "tags": [
+        "components",
+        "react"
+      ]
     },
     {
       "slug": "chakra-ui",
@@ -1343,7 +1670,11 @@
       "topic": "Design",
       "added": "2026-12-16",
       "stars": 40803,
-      "updated": "2026-12-16"
+      "updated": "2026-12-16",
+      "tags": [
+        "components",
+        "react"
+      ]
     },
     {
       "slug": "shadcn-vue",
@@ -1357,7 +1688,11 @@
       "topic": "Design",
       "added": "2026-12-16",
       "stars": 10915,
-      "updated": "2026-12-16"
+      "updated": "2026-12-16",
+      "tags": [
+        "components",
+        "vue"
+      ]
     },
     {
       "slug": "shadcn-svelte",
@@ -1371,7 +1706,11 @@
       "topic": "Design",
       "added": "2026-12-16",
       "stars": 9289,
-      "updated": "2026-12-15"
+      "updated": "2026-12-15",
+      "tags": [
+        "components",
+        "svelte"
+      ]
     },
     {
       "slug": "rn-reusables",
@@ -1385,7 +1724,12 @@
       "topic": "Design",
       "added": "2026-12-16",
       "stars": 8761,
-      "updated": "2026-11-17"
+      "updated": "2026-11-17",
+      "tags": [
+        "components",
+        "react-native",
+        "mobile"
+      ]
     },
     {
       "slug": "cult-ui",
@@ -1399,7 +1743,12 @@
       "topic": "Design",
       "added": "2026-12-16",
       "stars": 8042,
-      "updated": "2026-10-29"
+      "updated": "2026-10-29",
+      "tags": [
+        "components",
+        "react",
+        "animation"
+      ]
     },
     {
       "slug": "prompt-kit",
@@ -1413,7 +1762,11 @@
       "topic": "Coding",
       "added": "2026-12-16",
       "stars": 3211,
-      "updated": "2026-09-28"
+      "updated": "2026-09-28",
+      "tags": [
+        "components",
+        "chat"
+      ]
     },
     {
       "slug": "elevenlabs-ui",
@@ -1427,7 +1780,12 @@
       "topic": "Coding",
       "added": "2026-12-16",
       "stars": 2511,
-      "updated": "2026-12-11"
+      "updated": "2026-12-11",
+      "tags": [
+        "components",
+        "audio",
+        "voice"
+      ]
     },
     {
       "slug": "career-ops",
@@ -1444,7 +1802,11 @@
       "needs": [
         "local"
       ],
-      "updated": "2026-12-16"
+      "updated": "2026-12-16",
+      "tags": [
+        "jobs",
+        "cv"
+      ]
     },
     {
       "slug": "avoid-ai-writing",
@@ -1461,7 +1823,11 @@
       },
       "added": "2026-12-16",
       "stars": 6755,
-      "updated": "2026-12-16"
+      "updated": "2026-12-16",
+      "tags": [
+        "writing",
+        "editing"
+      ]
     },
     {
       "slug": "vibesec",
@@ -1475,7 +1841,11 @@
       "topic": "Security",
       "added": "2026-12-16",
       "stars": 1459,
-      "updated": "2026-11-26"
+      "updated": "2026-11-26",
+      "tags": [
+        "security",
+        "web"
+      ]
     },
     {
       "slug": "hashicorp-agent-skills",
@@ -1492,7 +1862,12 @@
       },
       "added": "2026-12-16",
       "stars": 956,
-      "updated": "2026-11-04"
+      "updated": "2026-11-04",
+      "tags": [
+        "terraform",
+        "devops",
+        "cloud"
+      ]
     },
     {
       "slug": "qdrant-skills",
@@ -1506,7 +1881,11 @@
       "topic": "Data",
       "added": "2026-12-16",
       "stars": 273,
-      "updated": "2026-12-16"
+      "updated": "2026-12-16",
+      "tags": [
+        "database",
+        "vector-search"
+      ]
     }
   ]
 }
