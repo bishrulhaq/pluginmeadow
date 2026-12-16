@@ -10,6 +10,8 @@
 
 A community list of good skills, plugins, MCP servers and UI kits for coding agents. **Pull requests are welcome.** Browse it at [bishrulhaq.com/pluginmeadow](https://bishrulhaq.com/pluginmeadow).
 
+[![Ready-made kits on the Pluginmeadow page, with two tools ticked](assets/screenshot.jpg)](https://bishrulhaq.com/pluginmeadow)
+
 ## Let your agent set it up
 
 Paste this into Claude Code or another agent:
