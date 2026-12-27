@@ -22,6 +22,8 @@ AGENTS = {
     "cursor": ("/add-plugin ", "npx "),
     "other": ("npx ",),
 }
+# What using a project involves, as shown in the README
+NEEDS = {"key": "needs a key or account", "hooks": "runs hooks", "local": "runs on your computer", "network": "sends data out"}
 UNSAFE = r"[;&|`$<>\\]"
 START, END = "<!-- list:start -->", "<!-- list:end -->"
 
@@ -113,7 +115,7 @@ for number, item in enumerate(catalog["items"], 1):
         errors.append(f"{label}: added must be a date like 2026-12-31, not in the future")
     if "needs" not in item:
         errors.append(f"{label}: add needs, or [] if you checked and it needs nothing")
-    elif not isinstance(item["needs"], list) or any(n not in ("key", "hooks", "local", "network") for n in item["needs"]):
+    elif not isinstance(item["needs"], list) or any(n not in NEEDS for n in item["needs"]):
         errors.append(f"{label}: needs may only hold key, hooks, local, network")
     if "updated" in item and not valid_date(item["updated"]):
         errors.append(f"{label}: updated must be a date like 2026-12-31, not in the future")
@@ -143,15 +145,29 @@ for kit in catalog["kits"]:
     if unknown or len(kit["tools"]) < 2:
         errors.append(f"kit {kit['slug']}: needs two or more listed projects, unknown: {', '.join(unknown) or 'none'}")
 
-names = {i.get("slug"): i.get("name") for i in catalog["items"]}
-lines = ["### Kits", "", "Small sets that work well together.", ""]
-lines += [f"- **{kit['name']}:** {', '.join(str(names.get(slug, slug)) for slug in kit['tools'])}" for kit in catalog["kits"]]
+projects = {i["slug"]: i for i in catalog["items"] if not [k for k in REQUIRED if not i.get(k)]}
+
+
+def link(slug):
+    return f"[{projects[slug]['name']}]({projects[slug]['repo']})" if slug in projects else slug
+
+
+def row(item):
+    needs = ", ".join(text for need, text in NEEDS.items() if need in item.get("needs", []))
+    note = f"<br><sub>{needs[0].upper() + needs[1:]}</sub>" if needs else ""
+    return f"| {link(item['slug'])}<br><sub>by {item['by']}</sub> | {item['summary']}{note} | {item['topic']} | {item['license']} |"
+
+
+groups = {title: [i for i in projects.values() if i["type"] == key] for key, title in catalog["types"].items()}
+jump = [f"[{title}](#{title.lower().replace(' ', '-')}) ({len(items)})" for title, items in groups.items()]
+lines = [" · ".join(["[Kits](#kits)"] + jump), "",
+         "### Kits", "", "Small sets that work well together.", "", "| You want to | Use these |", "| --- | --- |"]
+lines += [f"| **{kit['name']}**<br><sub>{kit['summary']}</sub> | {', '.join(link(slug) for slug in kit['tools'])} |" for kit in catalog["kits"]]
 lines.append("")
-for key, title in catalog["types"].items():
+for title, items in groups.items():
     lines += [f"### {title}", "", "| Project | What it does | Topic | Licence |", "| --- | --- | --- | --- |"]
-    lines += [f"| [{i['name']}]({i['repo']}) by {i['by']} | {i['summary']}<br><sub>{' '.join(f'`{t}`' for t in i.get('tags', []))}</sub> | {i['topic']} | {i['license']} |"
-              for i in catalog["items"] if i.get("type") == key and not [k for k in REQUIRED if not i.get(k)]]
-    lines.append("")
+    lines += [row(item) for item in items]
+    lines += ["", "<sub>[Back to the list](#the-list)</sub>", ""]
 head, rest = readme.split(START)
 updated = head + START + "\n" + "\n".join(lines) + END + rest.split(END)[1]
 
