@@ -1,0 +1,16 @@
+{
+  "slug": "getsentry-skills",
+  "type": "skill",
+  "topic": "Coding",
+  "tags": [
+    "testing"
+  ],
+  "name": "Sentry Skills (test)",
+  "by": "getsentry",
+  "license": "Apache-2.0",
+  "summary": "A test of the suggestion form. This will be closed, not merged.",
+  "repo": "https://github.com/getsentry/skills",
+  "install": "npx skills add getsentry/skills",
+  "needs": [],
+  "added": "2026-12-27"
+}
