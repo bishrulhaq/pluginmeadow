@@ -1,0 +1,58 @@
+name: Suggestions
+# Checks a suggestion made with the issue form. When a maintainer adds the "approved" label,
+# it turns the suggestion into a pull request. The issue text is only ever read by scripts/suggest.py.
+on:
+  issues:
+    types: [opened, edited, labeled]
+permissions: {}
+jobs:
+  check:
+    if: github.event.action != 'labeled' && contains(github.event.issue.body, '### Project link')
+    runs-on: ubuntu-latest
+    concurrency: suggestion-${{ github.event.issue.number }}
+    permissions:
+      contents: read
+      issues: write
+    env:
+      GH_TOKEN: ${{ github.token }}
+      GITHUB_TOKEN: ${{ github.token }}
+      NUMBER: ${{ github.event.issue.number }}
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 scripts/suggest.py
+      - if: always()
+        run: test ! -f comment.md || gh issue comment "$NUMBER" --body-file comment.md --edit-last --create-if-none
+
+  pull-request:
+    if: github.event.action == 'labeled' && github.event.label.name == 'approved' && contains(github.event.issue.body, '### Project link')
+    runs-on: ubuntu-latest
+    concurrency: suggestion-${{ github.event.issue.number }}
+    permissions:
+      contents: write
+      issues: write
+      pull-requests: write
+    env:
+      GH_TOKEN: ${{ github.token }}
+      GITHUB_TOKEN: ${{ github.token }}
+      NUMBER: ${{ github.event.issue.number }}
+      BRANCH: suggestion-${{ github.event.issue.number }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - run: python3 scripts/suggest.py
+      # Approve again after the problems are fixed
+      - if: failure()
+        run: |
+          test ! -f comment.md || gh issue comment "$NUMBER" --body-file comment.md --edit-last --create-if-none
+          gh issue edit "$NUMBER" --remove-label approved
+      - run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git switch -c "$BRANCH"
+          git add items
+          git commit -F commit.txt
+          git push --force origin "$BRANCH"
+          if [ -z "$(gh pr list --head "$BRANCH" --state open --json number --jq '.[].number')" ]; then
+            gh pr create --base main --head "$BRANCH" --title "$(head -n 1 commit.txt)" --body-file pr.md
+          fi

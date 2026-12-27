@@ -1,0 +1,94 @@
+name: Suggest a project
+description: Add a skill, plugin, MCP server or UI kit. No pull request needed. Your own project is welcome.
+title: "Add: "
+body:
+  - type: markdown
+    attributes:
+      value: Fill this in and send it. A check replies in a minute or two. Once a person approves it, the pull request is made for you, with you as co-author.
+  - type: input
+    id: link
+    attributes:
+      label: Project link
+      placeholder: https://github.com/owner/name
+    validations:
+      required: true
+  - type: input
+    id: name
+    attributes:
+      label: Name
+      description: As it should appear on the list.
+    validations:
+      required: true
+  - type: input
+    id: what
+    attributes:
+      label: What it does
+      description: One or two plain sentences, up to 160 characters.
+    validations:
+      required: true
+  - type: dropdown
+    id: type
+    attributes:
+      label: Type
+      options: [Skill, Plugin, MCP server or tool, UI kit]
+    validations:
+      required: true
+  - type: dropdown
+    id: topic
+    attributes:
+      label: Topic
+      options:
+        - AI chat and voice
+        - Backend and cloud
+        - Browser
+        - Business and career
+        - Coding
+        - Design
+        - Docs and code search
+        - Mobile
+        - Security
+        - Video and 3D
+        - Workflow
+        - Writing and research
+    validations:
+      required: true
+  - type: input
+    id: tags
+    attributes:
+      label: Tags
+      description: 1 to 4, separated by commas.
+      placeholder: testing, browser
+    validations:
+      required: true
+  - type: textarea
+    id: install
+    attributes:
+      label: Install command
+      description: Copied from the project's README, one command per line. It must start with `claude plugin`, `claude mcp add`, `npx` or `npm install`. No pipes, chaining or keys.
+      placeholder: npx skills add owner/name
+      render: text
+    validations:
+      required: true
+  - type: checkboxes
+    id: needs
+    attributes:
+      label: What using it involves
+      description: Tick all that apply. Leave empty if none do.
+      options:
+        - label: Needs an API key or account
+        - label: Runs hooks
+        - label: Runs a program on your computer
+        - label: Sends your data out
+  - type: textarea
+    id: why
+    attributes:
+      label: Why it is good
+    validations:
+      required: true
+  - type: dropdown
+    id: mine
+    attributes:
+      label: Is it yours?
+      options: ["No, I use it", "Yes, I made it"]
+    validations:
+      required: true

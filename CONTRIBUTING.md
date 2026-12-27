@@ -8,7 +8,11 @@ Thank you for adding to the list.
 - Public on GitHub, with a README that says how to install it.
 - Maintained, and something you have used. Your own project is welcome; say that it is yours.
 
-## Add a project
+## The easy way
+
+[Fill in the form](https://github.com/bishrulhaq/pluginmeadow/issues/new?template=suggest.yml). A check replies on the issue and says what to fix, if anything. Once a person approves it, the pull request is made for you, with you as co-author.
+
+## Add a project by pull request
 
 1. Fork the repository and make a branch.
 2. Add one file, `items/my-thing.json`, named after its `slug`:

@@ -8,7 +8,7 @@
 [![Check](https://github.com/bishrulhaq/pluginmeadow/actions/workflows/check.yml/badge.svg)](https://github.com/bishrulhaq/pluginmeadow/actions/workflows/check.yml)
 [![PRs welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](CONTRIBUTING.md)
 
-A community list of good skills, plugins, MCP servers and UI kits for coding agents. **Pull requests are welcome.** Browse it at [pluginmeadow.com](https://pluginmeadow.com).
+A community list of good skills, plugins, MCP servers and UI kits for coding agents. **[Add your project with a short form](https://github.com/bishrulhaq/pluginmeadow/issues/new?template=suggest.yml)**, or send a pull request. Browse it at [pluginmeadow.com](https://pluginmeadow.com).
 
 [![Ready-made kits on the Pluginmeadow page, with two tools ticked](assets/screenshot.webp)](https://pluginmeadow.com)
 
@@ -144,7 +144,7 @@ Small sets that work well together.
 
 ## Contribute
 
-Add your project, or one you use and rate. See [CONTRIBUTING.md](CONTRIBUTING.md). Not comfortable with a pull request? [Open a suggestion](https://github.com/bishrulhaq/pluginmeadow/issues/new/choose).
+Add your project, or one you use and rate: **[fill in the form](https://github.com/bishrulhaq/pluginmeadow/issues/new?template=suggest.yml)**. Once it is approved, the pull request is made for you, with you as co-author. Rather write it yourself? See [CONTRIBUTING.md](CONTRIBUTING.md).
 
 ## Licence
 
