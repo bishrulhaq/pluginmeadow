@@ -1,0 +1,27 @@
+{
+  "slug": "health-vietnam",
+  "type": "mcp",
+  "topic": "Writing and research",
+  "tags": [
+    "health",
+    "medical",
+    "research",
+    "mcp"
+  ],
+  "name": "Health Vietnam",
+  "by": "healthvietnam",
+  "license": "CC-BY-4.0",
+  "summary": "Zero-auth clinical MCP server and 5 SKILL.md modules for 60 evidence-based calculators, 52 health quizzes, and 134,700+ Vietnam clinics. Educational only.",
+  "repo": "https://github.com/healthvietnam/healthvietnam.com",
+  "install": "claude mcp add --transport http health-vietnam https://healthvietnam.com/mcp",
+  "agents": {
+    "codex": "codex mcp add health-vietnam --url https://healthvietnam.com/mcp",
+    "cursor": "{\"mcpServers\": {\"health-vietnam\": {\"url\": \"https://healthvietnam.com/mcp\"}}}",
+    "other": "npx skills add healthvietnam/healthvietnam.com"
+  },
+  "needs": [
+    "network"
+  ],
+  "try": "Calculate eGFR with CKD-EPI 2021 and list Health Vietnam clinical tools",
+  "added": "2026-12-28"
+}
