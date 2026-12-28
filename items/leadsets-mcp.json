@@ -1,0 +1,21 @@
+{
+  "slug": "leadsets-mcp",
+  "type": "mcp",
+  "topic": "Business and career",
+  "tags": [
+    "b2b",
+    "leads",
+    "scraping"
+  ],
+  "name": "Leadsets",
+  "by": "leadsets",
+  "license": "MIT",
+  "summary": "Remote MCP server giving AI agents B2B people and company search, contact enrichment, email verification, and website scraping.",
+  "repo": "https://github.com/leadsets/leadsets-mcp",
+  "install": "claude mcp add --transport http leadsets https://mcp.leadsets.ai",
+  "needs": [
+    "key",
+    "network"
+  ],
+  "added": "2026-12-28"
+}
