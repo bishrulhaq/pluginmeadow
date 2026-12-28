@@ -130,8 +130,8 @@
       ],
       "try": "Let's make a react todo list",
       "added": "2026-12-16",
-      "stars": 341538,
-      "updated": "2026-12-18"
+      "stars": 344767,
+      "updated": "2026-12-25"
     },
     {
       "slug": "anthropic-skills",
@@ -154,8 +154,8 @@
       ],
       "try": "Use the PDF skill to extract the form fields from path/to/some-file.pdf",
       "added": "2026-12-16",
-      "stars": 210390,
-      "updated": "2026-12-17"
+      "stars": 212963,
+      "updated": "2026-12-22"
     },
     {
       "slug": "vercel-skills",
@@ -178,7 +178,7 @@
       ],
       "try": "Review this React component for performance issues",
       "added": "2026-12-16",
-      "stars": 36183,
+      "stars": 36465,
       "updated": "2026-12-11"
     },
     {
@@ -201,8 +201,8 @@
       ],
       "try": "/remotion-create Make a promo video for a record store",
       "added": "2026-12-16",
-      "stars": 9903,
-      "updated": "2026-12-14"
+      "stars": 10466,
+      "updated": "2026-12-28"
     },
     {
       "slug": "humanizer",
@@ -221,8 +221,8 @@
       "needs": [],
       "try": "Review this for AI writing patterns. Don't rewrite it.",
       "added": "2026-12-16",
-      "stars": 83068,
-      "updated": "2026-12-19"
+      "stars": 85195,
+      "updated": "2026-12-24"
     },
     {
       "slug": "frontend-design",
@@ -286,8 +286,8 @@
         "hooks"
       ],
       "added": "2026-12-16",
-      "stars": 127960,
-      "updated": "2026-12-16"
+      "stars": 129134,
+      "updated": "2026-12-23"
     },
     {
       "slug": "playwright",
@@ -312,8 +312,8 @@
         "local"
       ],
       "added": "2026-12-16",
-      "stars": 41294,
-      "updated": "2026-12-21"
+      "stars": 41580,
+      "updated": "2026-12-28"
     },
     {
       "slug": "chrome-devtools",
@@ -340,8 +340,8 @@
       ],
       "try": "Check the performance of https://developers.chrome.com",
       "added": "2026-12-16",
-      "stars": 64030,
-      "updated": "2026-12-21"
+      "stars": 64888,
+      "updated": "2026-12-28"
     },
     {
       "slug": "context7",
@@ -364,8 +364,8 @@
       ],
       "try": "Configure a Cloudflare Worker script to cache JSON API responses for five minutes. use context7",
       "added": "2026-12-16",
-      "stars": 66766,
-      "updated": "2026-12-21"
+      "stars": 67056,
+      "updated": "2026-12-28"
     },
     {
       "slug": "desktop-commander",
@@ -391,8 +391,8 @@
       ],
       "try": "Show me Desktop Commander examples",
       "added": "2026-12-16",
-      "stars": 10672,
-      "updated": "2026-12-21"
+      "stars": 10712,
+      "updated": "2026-12-24"
     },
     {
       "slug": "blender",
@@ -421,7 +421,7 @@
       },
       "try": "Create a low poly scene in a dungeon, with a dragon guarding a pot of gold",
       "added": "2026-12-16",
-      "stars": 40413,
+      "stars": 42043,
       "updated": "2026-12-21"
     },
     {
@@ -441,8 +441,8 @@
       "install": "npx shadcn@latest init",
       "needs": [],
       "added": "2026-12-16",
-      "stars": 131174,
-      "updated": "2026-12-19"
+      "stars": 131832,
+      "updated": "2026-12-28"
     },
     {
       "slug": "magicui",
@@ -461,8 +461,8 @@
       "install": "npx shadcn@latest add @magicui/marquee",
       "needs": [],
       "added": "2026-12-16",
-      "stars": 24391,
-      "updated": "2026-12-20"
+      "stars": 24613,
+      "updated": "2026-12-28"
     },
     {
       "slug": "react-bits",
@@ -481,8 +481,8 @@
       "install": "npx shadcn@latest add @react-bits/SplitText-TS-TW",
       "needs": [],
       "added": "2026-12-16",
-      "stars": 54699,
-      "updated": "2026-12-20"
+      "stars": 55238,
+      "updated": "2026-12-26"
     },
     {
       "slug": "daisyui",
@@ -501,7 +501,7 @@
       "install": "npm i -D daisyui@latest",
       "needs": [],
       "added": "2026-12-16",
-      "stars": 43230,
+      "stars": 43292,
       "updated": "2026-12-10"
     },
     {
@@ -528,8 +528,8 @@
       ],
       "try": "Build a landing page for my SaaS product",
       "added": "2026-12-16",
-      "stars": 166253,
-      "updated": "2026-12-21"
+      "stars": 174261,
+      "updated": "2026-12-27"
     },
     {
       "slug": "taste-skill",
@@ -551,8 +551,8 @@
         "local"
       ],
       "added": "2026-12-16",
-      "stars": 131865,
-      "updated": "2026-12-21"
+      "stars": 134415,
+      "updated": "2026-12-28"
     },
     {
       "slug": "last30days",
@@ -574,8 +574,8 @@
       ],
       "try": "/last30days Peter Steinberger",
       "added": "2026-12-16",
-      "stars": 86321,
-      "updated": "2026-12-21"
+      "stars": 88283,
+      "updated": "2026-12-28"
     },
     {
       "slug": "hyperframes",
@@ -597,8 +597,8 @@
       ],
       "try": "Using /hyperframes, create a 10-second product intro with a fade-in title, a background video, and subtle background music.",
       "added": "2026-12-16",
-      "stars": 111298,
-      "updated": "2026-12-21"
+      "stars": 115311,
+      "updated": "2026-12-28"
     },
     {
       "slug": "wshobson-agents",
@@ -620,8 +620,8 @@
       "needs": [],
       "try": "/python-development:python-scaffold Create a FastAPI service with tests",
       "added": "2026-12-16",
-      "stars": 43997,
-      "updated": "2026-12-21"
+      "stars": 44202,
+      "updated": "2026-12-28"
     },
     {
       "slug": "agent-browser",
@@ -642,8 +642,8 @@
         "local"
       ],
       "added": "2026-12-16",
-      "stars": 56625,
-      "updated": "2026-12-21"
+      "stars": 56954,
+      "updated": "2026-12-28"
     },
     {
       "slug": "addy-agent-skills",
@@ -662,8 +662,8 @@
       "install": "npx skills add addyosmani/agent-skills",
       "needs": [],
       "added": "2026-12-16",
-      "stars": 126004,
-      "updated": "2026-12-19"
+      "stars": 127092,
+      "updated": "2026-12-23"
     },
     {
       "slug": "emil-design-skills",
@@ -681,8 +681,8 @@
       "install": "npx skills@latest add emilkowalski/skills",
       "needs": [],
       "added": "2026-12-16",
-      "stars": 67080,
-      "updated": "2026-12-17"
+      "stars": 68870,
+      "updated": "2026-12-28"
     },
     {
       "slug": "diagram-design",
@@ -703,8 +703,8 @@
       ],
       "try": "Make me an architecture diagram of my app: frontend, backend, database, Redis cache.",
       "added": "2026-12-16",
-      "stars": 83313,
-      "updated": "2026-12-19"
+      "stars": 84426,
+      "updated": "2026-12-26"
     },
     {
       "slug": "planning-with-files",
@@ -726,8 +726,8 @@
       ],
       "try": "Use Planning with Files for this task.",
       "added": "2026-12-16",
-      "stars": 28706,
-      "updated": "2026-12-19"
+      "stars": 28843,
+      "updated": "2026-12-27"
     },
     {
       "slug": "obsidian-skills",
@@ -752,7 +752,7 @@
         "local"
       ],
       "added": "2026-12-16",
-      "stars": 59486,
+      "stars": 60115,
       "updated": "2026-12-14"
     },
     {
@@ -774,8 +774,8 @@
         "local"
       ],
       "added": "2026-12-16",
-      "stars": 67516,
-      "updated": "2026-12-17"
+      "stars": 68935,
+      "updated": "2026-12-25"
     },
     {
       "slug": "supabase-skills",
@@ -799,7 +799,7 @@
       ],
       "try": "Review my schema for performance issues",
       "added": "2026-12-16",
-      "stars": 3263,
+      "stars": 3302,
       "updated": "2026-12-17"
     },
     {
@@ -823,7 +823,7 @@
       ],
       "try": "Build a native-feeling Expo Router screen with tabs, modals, and animations.",
       "added": "2026-12-16",
-      "stars": 4432,
+      "stars": 4477,
       "updated": "2026-12-18"
     },
     {
@@ -849,7 +849,7 @@
         "run": "/hud"
       },
       "added": "2026-12-16",
-      "stars": 29426,
+      "stars": 29455,
       "updated": "2026-12-17"
     },
     {
@@ -880,8 +880,8 @@
       },
       "try": "/ce-brainstorm make background job retries safer",
       "added": "2026-12-16",
-      "stars": 26536,
-      "updated": "2026-12-21"
+      "stars": 26574,
+      "updated": "2026-12-28"
     },
     {
       "slug": "security-guidance",
@@ -924,8 +924,8 @@
       },
       "needs": [],
       "added": "2026-12-16",
-      "stars": 9072,
-      "updated": "2026-12-17"
+      "stars": 9195,
+      "updated": "2026-12-23"
     },
     {
       "slug": "impeccable",
@@ -951,8 +951,8 @@
       },
       "try": "/impeccable critique the pricing cards",
       "added": "2026-12-16",
-      "stars": 129044,
-      "updated": "2026-12-21"
+      "stars": 131947,
+      "updated": "2026-12-28"
     },
     {
       "slug": "notion",
@@ -978,7 +978,7 @@
         "network"
       ],
       "added": "2026-12-16",
-      "stars": 4758,
+      "stars": 4761,
       "updated": "2026-12-18"
     },
     {
@@ -1005,7 +1005,7 @@
       ],
       "try": "Get the variable names and values used in this frame.",
       "added": "2026-12-16",
-      "stars": 2649,
+      "stars": 2674,
       "updated": "2026-12-17"
     },
     {
@@ -1025,8 +1025,8 @@
       "install": "npm install @heroui/styles @heroui/react",
       "needs": [],
       "added": "2026-12-16",
-      "stars": 31466,
-      "updated": "2026-12-18"
+      "stars": 31496,
+      "updated": "2026-12-28"
     },
     {
       "slug": "assistant-ui",
@@ -1045,8 +1045,8 @@
       "install": "npx assistant-ui@latest init",
       "needs": [],
       "added": "2026-12-16",
-      "stars": 13710,
-      "updated": "2026-12-21"
+      "stars": 13810,
+      "updated": "2026-12-28"
     },
     {
       "slug": "ai-elements",
@@ -1065,7 +1065,7 @@
       "install": "npx ai-elements@latest",
       "needs": [],
       "added": "2026-12-16",
-      "stars": 2554,
+      "stars": 2556,
       "updated": "2026-12-16"
     },
     {
@@ -1084,7 +1084,7 @@
       "install": "npx shadcn@latest add @coss/ui",
       "needs": [],
       "added": "2026-12-16",
-      "stars": 11367,
+      "stars": 11400,
       "updated": "2026-12-04"
     },
     {
@@ -1112,8 +1112,8 @@
         "run": "/setup-matt-pocock-skills"
       },
       "added": "2026-12-16",
-      "stars": 354216,
-      "updated": "2026-12-19"
+      "stars": 358965,
+      "updated": "2026-12-27"
     },
     {
       "slug": "vercel-skills-cli",
@@ -1134,8 +1134,8 @@
         "network"
       ],
       "added": "2026-12-16",
-      "stars": 44504,
-      "updated": "2026-12-21"
+      "stars": 45449,
+      "updated": "2026-12-23"
     },
     {
       "slug": "google-skills",
@@ -1156,8 +1156,8 @@
         "local"
       ],
       "added": "2026-12-16",
-      "stars": 26406,
-      "updated": "2026-12-21"
+      "stars": 27877,
+      "updated": "2026-12-28"
     },
     {
       "slug": "android-skills",
@@ -1181,8 +1181,8 @@
       ],
       "try": "Make my app UI edge-to-edge.",
       "added": "2026-12-16",
-      "stars": 11091,
-      "updated": "2026-12-17"
+      "stars": 11201,
+      "updated": "2026-12-24"
     },
     {
       "slug": "scientific-skills",
@@ -1204,8 +1204,8 @@
         "network"
       ],
       "added": "2026-12-16",
-      "stars": 61180,
-      "updated": "2026-12-21"
+      "stars": 61992,
+      "updated": "2026-12-28"
     },
     {
       "slug": "jakubkrehel-skills",
@@ -1224,8 +1224,8 @@
       "install": "npx skills add jakubkrehel/skills",
       "needs": [],
       "added": "2026-12-16",
-      "stars": 14360,
-      "updated": "2026-12-19"
+      "stars": 14679,
+      "updated": "2026-12-26"
     },
     {
       "slug": "stitch-skills",
@@ -1249,8 +1249,8 @@
         "say": "Create a Stitch API key and add the stitch MCP server to your agent. The skills need it."
       },
       "added": "2026-12-16",
-      "stars": 18609,
-      "updated": "2026-12-16"
+      "stars": 19109,
+      "updated": "2026-12-22"
     },
     {
       "slug": "archify",
@@ -1271,8 +1271,8 @@
       ],
       "try": "Use Archify to diagram a web request: Browser calls the API, the API checks Redis, and a cache miss queries PostgreSQL and fills the cache.",
       "added": "2026-12-16",
-      "stars": 112861,
-      "updated": "2026-12-21"
+      "stars": 114845,
+      "updated": "2026-12-28"
     },
     {
       "slug": "skill-creator",
@@ -1334,7 +1334,7 @@
         "hooks"
       ],
       "added": "2026-12-16",
-      "stars": 217470,
+      "stars": 220825,
       "updated": "2026-12-14"
     },
     {
@@ -1360,7 +1360,7 @@
         "hooks"
       ],
       "added": "2026-12-16",
-      "stars": 67286,
+      "stars": 68014,
       "updated": "2026-12-10"
     },
     {
@@ -1387,8 +1387,8 @@
         "run": "/learn-codebase"
       },
       "added": "2026-12-16",
-      "stars": 123662,
-      "updated": "2026-12-21"
+      "stars": 124388,
+      "updated": "2026-12-28"
     },
     {
       "slug": "context-mode",
@@ -1417,8 +1417,8 @@
       },
       "try": "Call ctx_stats and show me the report.",
       "added": "2026-12-16",
-      "stars": 43500,
-      "updated": "2026-12-21"
+      "stars": 44943,
+      "updated": "2026-12-28"
     },
     {
       "slug": "codex-plugin",
@@ -1446,7 +1446,7 @@
       },
       "try": "/codex:review --background",
       "added": "2026-12-16",
-      "stars": 36078,
+      "stars": 36248,
       "updated": "2026-07-08"
     },
     {
@@ -1469,7 +1469,7 @@
       "needs": [],
       "try": "/discover AI-powered meeting summarizer for remote teams",
       "added": "2026-12-16",
-      "stars": 28878,
+      "stars": 29054,
       "updated": "2026-11-08"
     },
     {
@@ -1495,8 +1495,8 @@
         "network"
       ],
       "added": "2026-12-16",
-      "stars": 35445,
-      "updated": "2026-12-21"
+      "stars": 35608,
+      "updated": "2026-12-24"
     },
     {
       "slug": "serena",
@@ -1517,8 +1517,8 @@
       ],
       "try": "Activate the current dir as project using serena",
       "added": "2026-12-16",
-      "stars": 32418,
-      "updated": "2026-12-14"
+      "stars": 32579,
+      "updated": "2026-12-27"
     },
     {
       "slug": "supabase-mcp",
@@ -1540,8 +1540,8 @@
         "network"
       ],
       "added": "2026-12-16",
-      "stars": 3069,
-      "updated": "2026-12-21"
+      "stars": 3076,
+      "updated": "2026-12-24"
     },
     {
       "slug": "sentry",
@@ -1593,8 +1593,8 @@
         "network"
       ],
       "added": "2026-12-16",
-      "stars": 2151,
-      "updated": "2026-12-19"
+      "stars": 2175,
+      "updated": "2026-12-24"
     },
     {
       "slug": "cloudflare-mcp",
@@ -1617,8 +1617,8 @@
       ],
       "try": "List all my Workers",
       "added": "2026-12-16",
-      "stars": 1294,
-      "updated": "2026-12-19"
+      "stars": 1324,
+      "updated": "2026-12-27"
     },
     {
       "slug": "atlassian-mcp",
@@ -1647,8 +1647,8 @@
       },
       "try": "Find all open bugs in Project Alpha.",
       "added": "2026-12-16",
-      "stars": 1221,
-      "updated": "2026-12-18"
+      "stars": 1229,
+      "updated": "2026-12-21"
     },
     {
       "slug": "firecrawl",
@@ -1671,8 +1671,8 @@
       ],
       "try": "List all URLs on example.com.",
       "added": "2026-12-16",
-      "stars": 8120,
-      "updated": "2026-12-20"
+      "stars": 8154,
+      "updated": "2026-12-28"
     },
     {
       "slug": "exa",
@@ -1697,7 +1697,7 @@
         "network"
       ],
       "added": "2026-12-16",
-      "stars": 5359,
+      "stars": 5376,
       "updated": "2026-12-19"
     },
     {
@@ -1724,8 +1724,8 @@
       ],
       "try": "list available devices",
       "added": "2026-12-16",
-      "stars": 11489,
-      "updated": "2026-12-21"
+      "stars": 11640,
+      "updated": "2026-12-26"
     },
     {
       "slug": "mobilebuild-mcp",
@@ -1746,8 +1746,8 @@
         "local"
       ],
       "added": "2026-12-16",
-      "stars": 6678,
-      "updated": "2026-12-17"
+      "stars": 6695,
+      "updated": "2026-12-23"
     },
     {
       "slug": "n8n-mcp",
@@ -1768,8 +1768,8 @@
         "local"
       ],
       "added": "2026-12-16",
-      "stars": 23436,
-      "updated": "2026-12-21"
+      "stars": 23468,
+      "updated": "2026-12-28"
     },
     {
       "slug": "codebase-memory",
@@ -1791,8 +1791,8 @@
       ],
       "try": "Index this project",
       "added": "2026-12-16",
-      "stars": 50222,
-      "updated": "2026-12-21"
+      "stars": 50426,
+      "updated": "2026-12-27"
     },
     {
       "slug": "mantine",
@@ -1810,8 +1810,8 @@
       "install": "npm install @mantine/core @mantine/hooks",
       "needs": [],
       "added": "2026-12-16",
-      "stars": 32135,
-      "updated": "2026-12-20"
+      "stars": 32150,
+      "updated": "2026-12-28"
     },
     {
       "slug": "chakra-ui",
@@ -1829,8 +1829,8 @@
       "install": "npm i @chakra-ui/react @emotion/react",
       "needs": [],
       "added": "2026-12-16",
-      "stars": 40810,
-      "updated": "2026-12-21"
+      "stars": 40844,
+      "updated": "2026-12-28"
     },
     {
       "slug": "shadcn-vue",
@@ -1848,7 +1848,7 @@
       "install": "npx shadcn-vue@latest init",
       "needs": [],
       "added": "2026-12-16",
-      "stars": 10927,
+      "stars": 10945,
       "updated": "2026-12-16"
     },
     {
@@ -1867,7 +1867,7 @@
       "install": "npx shadcn-svelte@latest init",
       "needs": [],
       "added": "2026-12-16",
-      "stars": 9296,
+      "stars": 9306,
       "updated": "2026-12-21"
     },
     {
@@ -1887,7 +1887,7 @@
       "install": "npx @react-native-reusables/cli@latest init",
       "needs": [],
       "added": "2026-12-16",
-      "stars": 8767,
+      "stars": 8776,
       "updated": "2026-11-17"
     },
     {
@@ -1907,7 +1907,7 @@
       "install": "npx shadcn@latest add @cult-ui/shift-card",
       "needs": [],
       "added": "2026-12-16",
-      "stars": 8139,
+      "stars": 8267,
       "updated": "2026-10-29"
     },
     {
@@ -1926,7 +1926,7 @@
       "install": "npx shadcn@latest add prompt-kit/prompt-input",
       "needs": [],
       "added": "2026-12-16",
-      "stars": 3220,
+      "stars": 3235,
       "updated": "2026-09-28"
     },
     {
@@ -1946,7 +1946,7 @@
       "install": "npx @elevenlabs/cli@latest components add orb",
       "needs": [],
       "added": "2026-12-16",
-      "stars": 2518,
+      "stars": 2524,
       "updated": "2026-12-11"
     },
     {
@@ -1971,8 +1971,8 @@
         "say": "Open your AI CLI inside the career-ops folder. It sets up your profile by chat."
       },
       "added": "2026-12-16",
-      "stars": 89775,
-      "updated": "2026-12-21"
+      "stars": 91223,
+      "updated": "2026-12-28"
     },
     {
       "slug": "avoid-ai-writing",
@@ -1995,8 +1995,8 @@
         "local"
       ],
       "added": "2026-12-16",
-      "stars": 6851,
-      "updated": "2026-12-21"
+      "stars": 7080,
+      "updated": "2026-12-28"
     },
     {
       "slug": "vibesec",
@@ -2015,7 +2015,7 @@
       "needs": [],
       "try": "Add a webhook callback endpoint and profile avatar upload. Follow VibeSec rules.",
       "added": "2026-12-16",
-      "stars": 1468,
+      "stars": 1473,
       "updated": "2026-11-26"
     },
     {
@@ -2040,7 +2040,7 @@
         "local"
       ],
       "added": "2026-12-16",
-      "stars": 958,
+      "stars": 963,
       "updated": "2026-11-04"
     },
     {
@@ -2060,8 +2060,8 @@
       "needs": [],
       "try": "I have 50M vectors on a single node and search is slow, should I add more nodes?",
       "added": "2026-12-16",
-      "stars": 276,
-      "updated": "2026-12-21"
+      "stars": 278,
+      "updated": "2026-12-23"
     },
     {
       "slug": "leadsets-mcp",
@@ -2087,7 +2087,8 @@
         "run": "/mcp"
       },
       "added": "2026-12-28",
-      "stars": null
+      "stars": 0,
+      "updated": "2026-12-07"
     }
   ]
 }
