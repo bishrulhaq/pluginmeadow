@@ -17,5 +17,9 @@
     "key",
     "network"
   ],
+  "next": {
+    "say": "Sign in with your Leadsets API key from inside a session.",
+    "run": "/mcp"
+  },
   "added": "2026-12-28"
 }
