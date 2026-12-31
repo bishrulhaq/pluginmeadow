@@ -1,0 +1,26 @@
+{
+  "slug": "corpusiq",
+  "type": "mcp",
+  "topic": "Business and career",
+  "tags": [
+    "business",
+    "analytics",
+    "oauth"
+  ],
+  "name": "CorpusIQ",
+  "by": "CorpusIQ",
+  "license": "Proprietary",
+  "summary": "Remote MCP server for read-only access to 40+ business systems like QuickBooks, Stripe, Shopify and GA4, with every answer citing its source.",
+  "repo": "https://github.com/CorpusIQ/corpusiq-docs",
+  "install": "claude mcp add --transport http corpusiq https://mcp2.corpusiq.io/mcp",
+  "needs": [
+    "key",
+    "network"
+  ],
+  "next": {
+    "say": "Approve the browser OAuth prompt for your CorpusIQ account, then return to the session.",
+    "run": "/mcp"
+  },
+  "try": "What was revenue last month across Stripe and Shopify?",
+  "added": "2026-12-31"
+}
