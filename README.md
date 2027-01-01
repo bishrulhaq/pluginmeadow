@@ -145,7 +145,7 @@ Small sets that work well together.
 | [MobileBuild MCP](https://github.com/getsentry/MobileBuildMCP)<br><sub>by getsentry</sub> | Builds, runs and debugs iOS and macOS apps from your agent. Needs a Mac with Xcode.<br><sub>Runs on your computer</sub> | Mobile | MIT |
 | [n8n MCP](https://github.com/czlonkowski/n8n-mcp)<br><sub>by czlonkowski</sub> | Helps your agent build and check n8n workflows. It can edit live workflows if you connect them.<br><sub>Runs on your computer</sub> | Workflow | MIT |
 | [Codebase Memory](https://github.com/DeusData/codebase-memory-mcp)<br><sub>by DeusData</sub> | Indexes your code into a local graph, so your agent can look things up without reading every file.<br><sub>Runs on your computer</sub> | Docs and code search | MIT |
-| [Leadsets](https://github.com/leadsets/leadsets-mcp)<br><sub>by leadsets</sub> | Remote MCP server giving AI agents B2B people and company search, contact enrichment, email verification, and website scraping.<br><sub>Needs a key or account, sends data out</sub> | Business and career | MIT |
+| [Leadsets](https://github.com/leadsets/leadsets-mcp)<br><sub>by leadsets</sub> | Paid hosted service, closed source, with a small free allowance. Searches B2B people and companies, enriches contacts, verifies emails and scrapes websites.<br><sub>Needs a key or account, sends data out</sub> | Business and career | Proprietary service, MIT docs |
 
 <sub>[Back to the list](#the-list)</sub>
 
