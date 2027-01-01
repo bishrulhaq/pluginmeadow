@@ -1,0 +1,20 @@
+{
+  "slug": "eventtia-mcp",
+  "type": "mcp",
+  "topic": "Business and career",
+  "tags": [
+    "automation"
+  ],
+  "name": "Eventtia MCP",
+  "by": "Eventtia",
+  "license": "Proprietary service, MIT docs",
+  "summary": "Manage events, attendees, registrations, agendas, check-ins and payments on Eventtia from any AI assistant. Proprietary hosted service.",
+  "repo": "https://github.com/Eventtia/connect-mcp-server",
+  "install": "claude mcp add --transport http eventtia https://connect-mcp.eventtia.com/mcp",
+  "needs": [
+    "key",
+    "network"
+  ],
+  "try": "List my upcoming Eventtia events.",
+  "added": "2027-01-01"
+}
