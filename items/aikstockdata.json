@@ -8,8 +8,8 @@
   ],
   "name": "aikstockdata",
   "by": "na77tech-creator",
-  "license": "aiksd-public-1.2",
-  "summary": "Korean stock data for AI agents: prior-day settled closes for 2,780 stocks and DART disclosure timestamps, no key.",
+  "license": "MIT code, non-commercial data",
+  "summary": "Korean stock data for AI agents: prior-day closes for 2,780 stocks and DART disclosures, no key. Data is for non-commercial use.",
   "repo": "https://github.com/na77tech-creator/aikstockdata",
   "install": "claude mcp add --transport http aikstockdata https://mcp.aikstockdata.com/mcp",
   "needs": [
