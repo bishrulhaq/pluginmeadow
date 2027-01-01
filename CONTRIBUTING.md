@@ -7,6 +7,7 @@ Thank you for adding to the list.
 - A skill, plugin, MCP server, tool or UI kit that helps people who work with coding agents.
 - Public on GitHub, with a README that says how to install it.
 - Maintained, and something you have used. Your own project is welcome; say that it is yours.
+- Paid services with closed source are allowed if the entry says so. Put it in the `summary`, such as "Paid hosted service, closed source". If the repository only holds docs or setup files, `license` must describe the service too, such as `Proprietary service, MIT docs`.
 
 ## The easy way
 
