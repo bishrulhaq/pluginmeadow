@@ -9,8 +9,8 @@
   ],
   "name": "Leadsets",
   "by": "leadsets",
-  "license": "MIT",
-  "summary": "Remote MCP server giving AI agents B2B people and company search, contact enrichment, email verification, and website scraping.",
+  "license": "Proprietary service, MIT docs",
+  "summary": "Paid hosted service, closed source, with a small free allowance. Searches B2B people and companies, enriches contacts, verifies emails and scrapes websites.",
   "repo": "https://github.com/leadsets/leadsets-mcp",
   "install": "claude mcp add --transport http leadsets https://mcp.leadsets.ai",
   "needs": [
