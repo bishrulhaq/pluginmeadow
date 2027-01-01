@@ -10,7 +10,7 @@
   "name": "CorpusIQ",
   "by": "CorpusIQ",
   "license": "Proprietary",
-  "summary": "Remote MCP server for read-only access to 40+ business systems like QuickBooks, Stripe, Shopify and GA4, with every answer citing its source.",
+  "summary": "Paid hosted service, closed source, 30-day trial. Read-only access to 40+ business systems like QuickBooks, Stripe and GA4, with every answer citing its source.",
   "repo": "https://github.com/CorpusIQ/corpusiq-docs",
   "install": "claude mcp add --transport http corpusiq https://mcp2.corpusiq.io/mcp",
   "needs": [
