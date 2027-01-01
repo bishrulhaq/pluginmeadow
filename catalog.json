@@ -2089,6 +2089,27 @@
       "added": "2026-12-28",
       "stars": 0,
       "updated": "2026-12-07"
+    },
+    {
+      "slug": "aikstockdata",
+      "type": "mcp",
+      "topic": "Writing and research",
+      "tags": [
+        "research",
+        "search"
+      ],
+      "name": "aikstockdata",
+      "by": "na77tech-creator",
+      "license": "MIT code, non-commercial data",
+      "summary": "Korean stock data for AI agents: prior-day closes for 2,780 stocks and DART disclosures, no key. Data is for non-commercial use.",
+      "repo": "https://github.com/na77tech-creator/aikstockdata",
+      "install": "claude mcp add --transport http aikstockdata https://mcp.aikstockdata.com/mcp",
+      "needs": [
+        "network"
+      ],
+      "try": "Show the prior-day settled close for Samsung Electronics (005930) and its latest DART filings.",
+      "added": "2027-01-01",
+      "stars": null
     }
   ]
 }
