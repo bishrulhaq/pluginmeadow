@@ -1,0 +1,21 @@
+{
+  "slug": "shelf-travel",
+  "type": "mcp",
+  "topic": "Workflow",
+  "tags": [
+    "travel",
+    "planning",
+    "mcp"
+  ],
+  "name": "Shelf Travel",
+  "by": "CYSCYS14",
+  "license": "Proprietary service, MIT docs",
+  "summary": "Hosted MCP server for day-by-day trip plans in Korea and 21 other countries, with cost estimates, travel times, duty-free rules and booking links.",
+  "repo": "https://github.com/CYSCYS14/seoulshelf-mcp",
+  "install": "claude mcp add --transport http shelf-travel https://tripshelf.pages.dev/mcp/all",
+  "needs": [
+    "network"
+  ],
+  "try": "Plan 3 days in Seoul for a first visit.",
+  "added": "2027-01-02"
+}
