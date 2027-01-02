@@ -1,0 +1,21 @@
+{
+  "slug": "improvado-mcp",
+  "type": "mcp",
+  "topic": "Business and career",
+  "tags": [
+    "business",
+    "analytics",
+    "oauth"
+  ],
+  "name": "Improvado MCP",
+  "by": "Improvado",
+  "license": "Proprietary service, MIT setup files",
+  "summary": "Closed-source hosted service with paid plans. Query connected ad and web analytics data using OAuth. An Improvado account is required.",
+  "repo": "https://github.com/tekliner/improvado-mcp",
+  "install": "claude mcp add --transport http improvado https://ai.improvado.io/experimental/agent/api/mcp-customer/v1/invoke/",
+  "needs": [
+    "key",
+    "network"
+  ],
+  "added": "2027-01-02"
+}
