@@ -1,0 +1,27 @@
+{
+  "slug": "martllm",
+  "type": "plugin",
+  "topic": "Video and 3D",
+  "tags": [
+    "video",
+    "images",
+    "audio",
+    "3d"
+  ],
+  "name": "MartLLM",
+  "by": "AL-Global-Org",
+  "license": "Proprietary service, MIT plugin",
+  "summary": "Paid hosted service, closed source. Make pictures, videos, speech and music from Claude with one prepaid MartLLM account; prices shown before anything is made.",
+  "repo": "https://github.com/AL-Global-Org/martllm-claude-plugin",
+  "install": "claude plugin install martllm --marketplace AL-Global-Org/martllm-claude-plugin",
+  "needs": [
+    "key",
+    "local",
+    "network"
+  ],
+  "next": {
+    "say": "The first time it needs your account, press Connect in the browser that opens and sign in to MartLLM."
+  },
+  "try": "What does an 8-second Veo 3.1 clip cost on MartLLM?",
+  "added": "2027-01-02"
+}
