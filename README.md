@@ -41,7 +41,7 @@ Rather pick them yourself? Tick the tools you want on [pluginmeadow.com](https:/
 ## The list
 
 <!-- list:start -->
-[Kits](#kits) · [Skills](#skills) (30) · [Plugins](#plugins) (17) · [MCP and tools](#mcp-and-tools) (23) · [UI kits](#ui-kits) (16)
+[Kits](#kits) · [Skills](#skills) (30) · [Plugins](#plugins) (17) · [MCP and tools](#mcp-and-tools) (24) · [UI kits](#ui-kits) (16)
 
 ### Kits
 
@@ -147,6 +147,7 @@ Small sets that work well together.
 | [Codebase Memory](https://github.com/DeusData/codebase-memory-mcp)<br><sub>by DeusData</sub> | Indexes your code into a local graph, so your agent can look things up without reading every file.<br><sub>Runs on your computer</sub> | Docs and code search | MIT |
 | [Leadsets](https://github.com/leadsets/leadsets-mcp)<br><sub>by leadsets</sub> | Paid hosted service, closed source, with a small free allowance. Searches B2B people and companies, enriches contacts, verifies emails and scrapes websites.<br><sub>Needs a key or account, sends data out</sub> | Business and career | Proprietary service, MIT docs |
 | [aikstockdata](https://github.com/na77tech-creator/aikstockdata)<br><sub>by na77tech-creator</sub> | Korean stock data for AI agents: prior-day closes for 2,780 stocks and DART disclosures, no key. Data is for non-commercial use.<br><sub>Sends data out</sub> | Writing and research | MIT code, non-commercial data |
+| [CorpusIQ](https://github.com/CorpusIQ/corpusiq-docs)<br><sub>by CorpusIQ</sub> | Paid hosted service, closed source, 30-day trial. Read-only access to 40+ business systems like QuickBooks, Stripe and GA4, with every answer citing its source.<br><sub>Needs a key or account, sends data out</sub> | Business and career | Proprietary |
 
 <sub>[Back to the list](#the-list)</sub>
 
