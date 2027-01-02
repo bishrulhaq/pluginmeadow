@@ -11,7 +11,7 @@
   "name": "MartLLM",
   "by": "AL-Global-Org",
   "license": "Proprietary service, MIT plugin",
-  "summary": "Paid hosted service, closed source. Make pictures, videos, speech and music from Claude with one prepaid MartLLM account; prices shown before anything is made.",
+  "summary": "Paid hosted service, closed source. Make pictures, videos, speech and music with a prepaid MartLLM account. Requests are sent to third-party providers.",
   "repo": "https://github.com/AL-Global-Org/martllm-claude-plugin",
   "install": "claude plugin install martllm --marketplace AL-Global-Org/martllm-claude-plugin",
   "needs": [
